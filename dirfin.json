@@ -5,11 +5,11 @@
     "simNombre": "Simulacro",
     "simPreguntas": 20,
     "simMinutos": 30,
-    "simBloque": "Dirección Financiera",
-    "sim2Nombre": "Test de todos los temas",
-    "sim2Preguntas": 40,
-    "sim2Minutos": 60,
-    "sim2Bloque": "Dirección Financiera",
+    "simBloque": "",
+    "sim2Nombre": "Simulacro de cálculo",
+    "sim2Preguntas": 15,
+    "sim2Minutos": 45,
+    "sim2Bloque": "Dirección Financiera · Cálculo",
     "dailyGoal": 30
   },
   "preguntas": [
@@ -23,7 +23,7 @@
       "correcta": 1,
       "explicacion": "El tema define el objetivo de la gestión financiera del circulante como garantizar la óptima continuidad del ciclo operativo; maximizar el CC no es el objetivo (lo óptimo es trabajar con las NOF mínimas necesarias).",
       "referencia": "Test Tema 1, pregunta 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -36,7 +36,7 @@
       "correcta": 2,
       "explicacion": "⚠️ Dudosa: el CC es la parte del activo corriente financiada con financiación permanente (o la parte de la FP destinada a financiar AC). La opción b habla de «inversiones operativas» (ACO), lo que corresponde más bien a las NOF, porque el AC incluye también el ACNO; por eso se elige «Ninguna», aunque un corrector laxo podría aceptar la b.",
       "referencia": "Test Tema 1, pregunta 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -49,7 +49,7 @@
       "correcta": 1,
       "explicacion": "El PCNO son los créditos a corto plazo (deuda financiera a corto, principalmente bancaria). Proveedores y acreedores son PCO y la tesorería es ACNO.",
       "referencia": "Test Tema 1, pregunta 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -62,7 +62,7 @@
       "correcta": 0,
       "explicacion": "NOF = ACO − PCO: parte de las inversiones operativas no financiada con pasivo operativo. AC − PC es el Capital Circulante, no las NOF.",
       "referencia": "Test Tema 1, pregunta 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -75,7 +75,7 @@
       "correcta": 1,
       "explicacion": "NOF < 0 implica PCO > ACO: la financiación operativa cubre las inversiones operativas necesarias y sobra (caso de las grandes superficies).",
       "referencia": "Test Tema 1, pregunta 5",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -88,7 +88,7 @@
       "correcta": 2,
       "explicacion": "Un ratio corriente > 1 implica fondo de maniobra positivo, no negativo (a es falsa), y un ratio < 1 no implica necesariamente problemas de liquidez, porque comparar AC y PC sin el tiempo es una visión incompleta (b es falsa).",
       "referencia": "Test Tema 1, pregunta 6",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -101,7 +101,7 @@
       "correcta": 0,
       "explicacion": "Sin clientes ni proveedores, NOF = existencias previstas = (coste de ventas/360) × plazo de almacenamiento. La deuda financiera no es operativa y el PMMe es el plazo de almacenamiento, que es mayor que cero.",
       "referencia": "Test Tema 1, pregunta 7",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -114,7 +114,7 @@
       "correcta": 1,
       "explicacion": "Más plazo de almacenamiento implica más NOF, así que a es falsa. Conceder crédito a clientes crea inversión en clientes y aumenta las NOF, así que b es cierta.",
       "referencia": "Test Tema 1, pregunta 8",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -127,7 +127,7 @@
       "correcta": 2,
       "explicacion": "El plazo de cobro forma parte del PMMe, y el PMMf es PMMe − Pp, así que suben los dos. El plazo de pago a proveedores no afecta al PMMe, y la deuda bancaria no es operativa, por lo que no afecta ni al PMMf ni a las NOF.",
       "referencia": "Test Tema 1, pregunta 9",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -140,7 +140,7 @@
       "correcta": 1,
       "explicacion": "Sin existencias ni clientes, ACO = 0 y NOF = −PROV < 0: la financiación operativa sobra y puede destinarse a otras inversiones. La c es la definición para NOF positivas, y aquí no hay inversión operativa.",
       "referencia": "Test Tema 1, pregunta 10",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -153,7 +153,7 @@
       "correcta": 2,
       "explicacion": "Ninguna es cierta: las NOF positivas representan inversiones operativas (no «no operativas») sin financiación operativa, y los créditos bancarios son PCNO, por lo que no afectan a las NOF.",
       "referencia": "Test Tema 1, pregunta 11",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -166,7 +166,7 @@
       "correcta": 1,
       "explicacion": "CC = NOF + ACNO − PCNO, de modo que la a omite el ACNO y es falsa. Más plazo de cobro supone más inversión en clientes y más NOF, así que la b es cierta.",
       "referencia": "Test Tema 1, pregunta 12",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -180,7 +180,7 @@
       "correcta": 0,
       "explicacion": "Como CC = NOF + (ACNO − PCNO), si CC > NOF entonces ACNO > PCNO. En el segundo caso el PMMe sube 30 días y el Pp también 30, así que el PMMf no cambia.",
       "referencia": "Test Tema 1, pregunta 13",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -194,7 +194,7 @@
       "correcta": 0,
       "explicacion": "Si CC < NOF, entonces ACNO < PCNO. Con los mismos plazos, más producción eleva los productos en curso previstos (P/360 × Pf), así que el ACO aumenta, no disminuye.",
       "referencia": "Test Tema 1, pregunta 14",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1 · Test"
     },
     {
@@ -208,7 +208,7 @@
       "correcta": 1,
       "explicacion": "La gestión del circulante se ocupa de las decisiones de inversión y financiación a corto plazo ligadas al ciclo operativo (finanzas operativas).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -222,7 +222,7 @@
       "correcta": 2,
       "explicacion": "Las decisiones de inversión y financiación a largo plazo son decisiones estructurales, propias de las finanzas corporativas.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -236,7 +236,7 @@
       "correcta": 3,
       "explicacion": "Con tesorería mínima operativa = 0, ACO = Existencias + Clientes.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -250,7 +250,7 @@
       "correcta": 0,
       "explicacion": "El ACNO lo forman la tesorería y los títulos líquidos (inversiones financieras temporales).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -264,7 +264,7 @@
       "correcta": 1,
       "explicacion": "El PCO son los proveedores y acreedores a corto, es decir, la financiación que nace de la propia operativa.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -278,7 +278,7 @@
       "correcta": 2,
       "explicacion": "La financiación permanente está formada por el patrimonio neto y el pasivo no corriente.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -292,7 +292,7 @@
       "correcta": 3,
       "explicacion": "De ANC + AC = FP + PC se deduce que AC − PC = FP − ANC, y por tanto CC = FM.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -306,7 +306,7 @@
       "correcta": 0,
       "explicacion": "El FM es la parte de la financiación permanente destinada a financiar el activo corriente.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -320,7 +320,7 @@
       "correcta": 2,
       "explicacion": "Con CC < 0, el pasivo corriente financia todo el AC y además una parte del ANC. Eso no implica por sí solo un desequilibrio.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -334,7 +334,7 @@
       "correcta": 1,
       "explicacion": "CC = 0 significa AC = PC: todo el activo corriente está financiado con pasivo corriente (y el ratio corriente vale 1).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -348,7 +348,7 @@
       "correcta": 3,
       "explicacion": "NOF = ACO − PCO: parte de las inversiones operativas no financiada con pasivo operativo.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -362,7 +362,7 @@
       "correcta": 0,
       "explicacion": "CC = ACO + ACNO − PCO − PCNO = NOF + (ACNO − PCNO).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -376,7 +376,7 @@
       "correcta": 1,
       "explicacion": "CC > NOF implica ACNO > PCNO, es decir, más tesorería y títulos líquidos que deuda financiera a corto.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -390,7 +390,7 @@
       "correcta": 2,
       "explicacion": "CC = NOF + ACNO − PCNO = 30.000 + 10.000 − 25.000 = 15.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -404,7 +404,7 @@
       "correcta": 3,
       "explicacion": "NOF de balance = Existencias + Clientes − Proveedores = 40.000 + 60.000 − 70.000 = 30.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -418,7 +418,7 @@
       "correcta": 0,
       "explicacion": "FM = CC = AC − PC = 500.000 − 350.000 = 150.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -432,7 +432,7 @@
       "correcta": 1,
       "explicacion": "FM = FP − ANC = 800.000 − 650.000 = 150.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -446,7 +446,7 @@
       "correcta": 2,
       "explicacion": "El balance da las NOF en un momento concreto; lo relevante es estimar las NOF mínimas o necesarias de explotación para la óptima continuidad del ciclo operativo.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -460,7 +460,7 @@
       "correcta": 3,
       "explicacion": "MPprev = (consumo de MP año / 360) × periodo de almacenamiento de MP.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -474,7 +474,7 @@
       "correcta": 0,
       "explicacion": "PCprev = (coste de producción año / 360) × periodo de fabricación.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -488,7 +488,7 @@
       "correcta": 1,
       "explicacion": "PTprev = (coste de ventas año / 360) × periodo de almacenamiento de PT.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -502,7 +502,7 @@
       "correcta": 2,
       "explicacion": "CLIprev = (ventas año / 360) × periodo de cobro: los clientes se valoran a precio de venta.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -516,7 +516,7 @@
       "correcta": 0,
       "explicacion": "MPprev = 72.000/360 × 20 = 200 × 20 = 4.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -530,7 +530,7 @@
       "correcta": 1,
       "explicacion": "CLIprev = 180.000/360 × 40 = 500 × 40 = 20.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -544,7 +544,7 @@
       "correcta": 2,
       "explicacion": "PROVprev = 90.000/360 × 60 = 250 × 60 = 15.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -558,7 +558,7 @@
       "correcta": 3,
       "explicacion": "PCprev = 144.000/360 × 5 = 400 × 5 = 2.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -572,7 +572,7 @@
       "correcta": 0,
       "explicacion": "Existencias = 108.000/360 × 10 = 3.000; Clientes = 144.000/360 × 30 = 12.000; Proveedores = 108.000/360 × 45 = 13.500. NOF = 3.000 + 12.000 − 13.500 = 1.500 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -586,7 +586,7 @@
       "correcta": 1,
       "explicacion": "Ventas = coste de ventas × 1,25 = 200.000 × 1,25 = 250.000 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -600,7 +600,7 @@
       "correcta": 2,
       "explicacion": "Más plazo de pago supone más saldo de proveedores (PCO) y, por tanto, menos NOF.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -614,7 +614,7 @@
       "correcta": 3,
       "explicacion": "Las ventas diarias son 1.000 €; 15 días más de cobro suponen 15.000 € más de clientes y, por tanto, de NOF.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -628,7 +628,7 @@
       "correcta": 0,
       "explicacion": "Las compras diarias son 500 €; 30 días más de pago suponen 15.000 € más de proveedores, lo que reduce las NOF en esa cantidad.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -642,7 +642,7 @@
       "correcta": 1,
       "explicacion": "Las NOF dependen tanto del volumen (ventas, compras) como de los plazos; con NOF positivas, más actividad con los mismos plazos implica más NOF.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -656,7 +656,7 @@
       "correcta": 2,
       "explicacion": "Es la tesorería estrictamente necesaria para la gestión eficiente del día a día, no el saldo de tesorería de balance en un momento concreto.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -670,7 +670,7 @@
       "correcta": 3,
       "explicacion": "Tesorería operativa = 0,02 × 200.000 = 4.000 €; NOF + tesorería operativa = 7.500 + 4.000 = 11.500 €.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -684,7 +684,7 @@
       "correcta": 0,
       "explicacion": "Lo óptimo es trabajar con las NOF mínimas necesarias, reduciéndolas de forma eficiente sin poner en peligro la supervivencia de la empresa.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -698,7 +698,7 @@
       "correcta": 1,
       "explicacion": "En las grandes superficies el plazo de pago a proveedores supera al de almacenamiento más el de cobro, y la financiación operativa cubre la inversión operativa y sobra.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -712,7 +712,7 @@
       "correcta": 2,
       "explicacion": "Ratio corriente (o circulante) = AC / PC; la diferencia AC − PC es el capital circulante.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -726,7 +726,7 @@
       "correcta": 3,
       "explicacion": "Ratio corriente = AC / PC = 300.000 / 200.000 = 1,5.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -740,7 +740,7 @@
       "correcta": 0,
       "explicacion": "AC y PC no son homogéneos en cuanto al tiempo; por eso el diagnóstico de liquidez debe incluir el tiempo (los periodos de maduración).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -754,7 +754,7 @@
       "correcta": 1,
       "explicacion": "Con el mismo CC la liquidez puede diferir: si los stocks no se venden o los clientes no pagan, A puede tener problemas de liquidez.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -768,7 +768,7 @@
       "correcta": 2,
       "explicacion": "El PMMe es el periodo de tiempo que se tarda en completar el ciclo operativo.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -782,7 +782,7 @@
       "correcta": 3,
       "explicacion": "PMMf = PMMe − Pp (periodo de pago a proveedores).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -796,7 +796,7 @@
       "correcta": 0,
       "explicacion": "PMMe = Pa + Pf + Pv + Pc en una empresa transformadora.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -810,7 +810,7 @@
       "correcta": 1,
       "explicacion": "PMMe = 20 + 10 + 15 + 45 = 90 días; PMMf = 90 − 60 = 30 días.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -824,7 +824,7 @@
       "correcta": 2,
       "explicacion": "PMMe = 15 + 0 = 15 días; PMMf = 15 − 60 = −45 días.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -838,7 +838,7 @@
       "correcta": 3,
       "explicacion": "Con PMMf negativo los proveedores financian incluso inversiones a largo plazo, y un CC o unas NOF negativos no suponen desequilibrio.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -852,7 +852,7 @@
       "correcta": 0,
       "explicacion": "El plazo de pago no forma parte del PMMe; como PMMf = PMMe − Pp, el PMMf disminuye.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -866,7 +866,7 @@
       "correcta": 1,
       "explicacion": "Pf = PC / (P/360), con PC las existencias medias de productos en curso y P la producción anual a precio de coste.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -880,7 +880,7 @@
       "correcta": 2,
       "explicacion": "Pc = CLI / (V/360) = 48.000 / (240.000/360) = 48.000 / 666,67 = 72 días.",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -894,7 +894,7 @@
       "correcta": 3,
       "explicacion": "Si se vende lo que se produce, la producción valorada a coste coincide con el coste de ventas (P = CV).",
       "referencia": "Tema 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 1. Gestión financiera del circulante"
     },
     {
@@ -907,7 +907,7 @@
       "correcta": 2,
       "explicacion": "B0 = 75.000; B1 = 675.000 − 13.500 − 573.750 = 87.750, ΔB = 12.750; ΔC = 0,08·675.000·120/360 = 18.000, luego ΔBN = −5.250 < 0. El plazo máximo (ΔB = ΔC) sería 12.750·360/(0,08·675.000) = 85 días < 120.",
       "referencia": "Test Tema 2, pregunta 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2 · Test"
     },
     {
@@ -920,7 +920,7 @@
       "correcta": 1,
       "explicacion": "B0 = 160.000; B1 = 960.000 − 19.200 − 768.000 = 172.800, un aumento del 8% (< 20%). Además ΔC = 0,1·960.000·90/360 = 24.000 > ΔB = 12.800, así que el beneficio neto varía negativamente.",
       "referencia": "Test Tema 2, pregunta 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2 · Test"
     },
     {
@@ -933,7 +933,7 @@
       "correcta": 0,
       "explicacion": "Igualando ΔB = ΔC: 960.000·0,2 − f·960.000 − 160.000 = 24.000 → 32.000 − 960.000f = 24.000 → f = 0,83%.",
       "referencia": "Test Tema 2, pregunta 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -946,7 +946,7 @@
       "correcta": 2,
       "explicacion": "VAN = −2.400 + 0,7·3.000/1,1^(60/360) ≈ −2.400 + 2.067 = −333 < 0, así que no interesa; pero la razón de a) es falsa: la probabilidad mínima es ≈ 81,3% y la del cliente (70%) es menor, no mayor.",
       "referencia": "Test Tema 2, pregunta 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2 · Test"
     },
     {
@@ -959,7 +959,7 @@
       "correcta": 2,
       "explicacion": "El tema dice que tradicionalmente los plazos se aplicaban por costumbre del sector y que la política debe valorarse con el VAN o, de forma aproximada, con beneficios y costes (ΔB > ΔC).",
       "referencia": "Test Tema 2, pregunta 5",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -972,7 +972,7 @@
       "correcta": 1,
       "explicacion": "Más plazo suele traer más ventas, pero también más coste financiero e impagos; solo interesa si ΔB > ΔC. Los fondos propios también tienen coste (se recoge en k).",
       "referencia": "Test Tema 2, pregunta 6",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -985,7 +985,7 @@
       "correcta": 0,
       "explicacion": "Las desventajas son el cobro diferido y el riesgo de impago. Que aumenten las NOF supone más inversión que financiar, no un beneficio.",
       "referencia": "Test Tema 2, pregunta 7",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -998,7 +998,7 @@
       "correcta": 1,
       "explicacion": "El cliente acepta el descuento si k < r. No aceptar el pronto pago es justo lo que le hace soportar el coste r del aplazamiento, así que a) es falsa.",
       "referencia": "Test Tema 2, pregunta 8",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1011,7 +1011,7 @@
       "correcta": 2,
       "explicacion": "Con descuento, aplazar el pago cuesta r; los clientes con k < r prefieren pagar con descuento, es decir, no les interesa nuestra financiación.",
       "referencia": "Test Tema 2, pregunta 9",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1024,7 +1024,7 @@
       "correcta": 0,
       "explicacion": "a) reproduce el tema. Las entidades financieras tienen mucha información, pero con restricciones para suministrarla.",
       "referencia": "Test Tema 2, pregunta 10",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1037,7 +1037,7 @@
       "correcta": 2,
       "explicacion": "Las 5 Cs sirven para clasificar a los clientes, pero son subjetivas para estimar p. El credit scoring (estadístico) lo aplican prestamistas y empresas especializadas.",
       "referencia": "Test Tema 2, pregunta 11",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1050,7 +1050,7 @@
       "correcta": 1,
       "explicacion": "El tema señala la fecha de factura como inicio más habitual. El PMC da días, no porcentajes (eso lo da la antigüedad del saldo), y una diferencia pequeña indica poca flotación.",
       "referencia": "Test Tema 2, pregunta 12",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1063,7 +1063,7 @@
       "correcta": 2,
       "explicacion": "Las dos son falsas: la flotación va del vencimiento al cobro real, y lo subjetivo es el test de las 5 Cs, no el credit scoring, que es estadístico.",
       "referencia": "Test Tema 2, pregunta 13",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1076,7 +1076,7 @@
       "correcta": 1,
       "explicacion": "El tiempo desde la venta hasta el cobro incluye el suministro y los días de crédito, no solo la flotación. Que pague en el periodo de descuento si k < r es cierto.",
       "referencia": "Test Tema 2, pregunta 14",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1089,7 +1089,7 @@
       "correcta": 0,
       "explicacion": "En el esquema del tema la flotación va del vencimiento al cobro real. El cheque es un documento de pago a la vista, no aplazado.",
       "referencia": "Test Tema 2, pregunta 15",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1103,7 +1103,7 @@
       "correcta": 0,
       "explicacion": "Si k > r, la financiación que le damos es más barata y el cliente aplaza el pago. Pagaré y letra son de pago aplazado; solo el cheque es a la vista.",
       "referencia": "Test Tema 2, pregunta 16",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2 · Test"
     },
     {
@@ -1117,7 +1117,7 @@
       "correcta": 0,
       "explicacion": "El tema distingue tres formas: cobro anticipado, al contado y a crédito.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1131,7 +1131,7 @@
       "correcta": 1,
       "explicacion": "Para el cliente es mejor pagar tarde, así que el crédito permite captar más ventas y más flujos de caja.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1145,7 +1145,7 @@
       "correcta": 2,
       "explicacion": "El cobro futuro tiene coste de oportunidad (valor del dinero en el tiempo) y además el flujo es incierto por el impago.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1159,7 +1159,7 @@
       "correcta": 3,
       "explicacion": "Hay que valorar los flujos de caja y decidir con el criterio de maximizar el VAN.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1173,7 +1173,7 @@
       "correcta": 0,
       "explicacion": "El VAN recoge el efecto en las ventas, en el riesgo asociado a los flujos y en el momento de cobro.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1187,7 +1187,7 @@
       "correcta": 1,
       "explicacion": "El aumento de beneficio por vender más, descontados los impagados, debe superar el aumento del coste financiero (equivale a ΔVAN > 0).",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1201,7 +1201,7 @@
       "correcta": 2,
       "explicacion": "720.000 · 60/360 = 120.000 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1215,7 +1215,7 @@
       "correcta": 3,
       "explicacion": "C = k · S · d/360 = 0,08 · 720.000 · 60/360 = 9.600 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1229,7 +1229,7 @@
       "correcta": 0,
       "explicacion": "f es la tasa de fallidos y F = fS el importe impagado; el coste de ventas es v, el descuento x y la proporción con descuento q.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1243,7 +1243,7 @@
       "correcta": 1,
       "explicacion": "B0 = 400.000 − 300.000 = 100.000; B1 = 480.000 − 14.400 − 360.000 = 105.600; ΔB = 5.600 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1257,7 +1257,7 @@
       "correcta": 2,
       "explicacion": "ΔC = 0,12 · 480.000 · 30/360 = 4.800 (C0 = 0); ΔBN = 5.600 − 4.800 = 800 > 0.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1271,7 +1271,7 @@
       "correcta": 3,
       "explicacion": "ΔB = ΔC → 12.000 = 0,10 · 600.000 · d/360 → d = 72 días.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1285,7 +1285,7 @@
       "correcta": 0,
       "explicacion": "qS(1 − x) + (1 − q)S = S − qSx.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1299,7 +1299,7 @@
       "correcta": 1,
       "explicacion": "La tasa de fallidos solo se aplica a las ventas aplazadas, (1 − q)S.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1313,7 +1313,7 @@
       "correcta": 2,
       "explicacion": "La parte q se cobra en el momento 0; solo la parte (1 − q) queda invertida d días.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1327,7 +1327,7 @@
       "correcta": 3,
       "explicacion": "La parte q se cobra el día y minorada por el descuento; la parte (1 − q) se cobra íntegra el día d.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1341,7 +1341,7 @@
       "correcta": 0,
       "explicacion": "El formato es «x/y neto d»: x% de descuento hasta el día y, o el importe completo el día d.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1355,7 +1355,7 @@
       "correcta": 1,
       "explicacion": "r = x/(1 − x) · 360/(d − y) = 0,01/0,99 · 360/30 ≈ 12,1%.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1369,7 +1369,7 @@
       "correcta": 2,
       "explicacion": "Si k > r, la financiación que le ofrecemos es más barata que la suya y prefiere aplazar el pago.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1383,7 +1383,7 @@
       "correcta": 3,
       "explicacion": "Si k < r, aplazar le cuesta más que su financiación alternativa y prefiere pagar con descuento.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1397,7 +1397,7 @@
       "correcta": 0,
       "explicacion": "Primero se estima r y después qué parte de las ventas corresponde a clientes con k < r.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1411,7 +1411,7 @@
       "correcta": 1,
       "explicacion": "r crece con x/(1 − x); con un r mayor, más clientes cumplen k < r.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1425,7 +1425,7 @@
       "correcta": 2,
       "explicacion": "r = x/(1 − x) · 360/(d − y): al dividir entre menos días, la tasa anual sube.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1439,7 +1439,7 @@
       "correcta": 3,
       "explicacion": "180.000 · 30/360 · 0,12 + 180.000 · 60/360 · 0,12 = 1.800 + 3.600 = 5.400 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1453,7 +1453,7 @@
       "correcta": 0,
       "explicacion": "Dto = S · q · x = 500.000 · 0,3 · 0,02 = 3.000 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1467,7 +1467,7 @@
       "correcta": 1,
       "explicacion": "F = f(1 − q)S = 0,02 · 0,7 · 500.000 = 7.000 €.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1481,7 +1481,7 @@
       "correcta": 2,
       "explicacion": "El albarán justifica la entrega y su fecha; el importe y las condiciones de pago van en la factura.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1495,7 +1495,7 @@
       "correcta": 3,
       "explicacion": "La fecha de factura no coincide con la entrega, y eso afecta al día desde el que se cuentan los días de crédito.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1509,7 +1509,7 @@
       "correcta": 0,
       "explicacion": "Tras recibir la mercancía, el cliente emite el pagaré prometiendo pagar al proveedor un importe en una fecha pactada.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1523,7 +1523,7 @@
       "correcta": 1,
       "explicacion": "Hace falta la denominación expresa; no se admite al portador y la firma debe ser manual.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1537,7 +1537,7 @@
       "correcta": 2,
       "explicacion": "El proveedor emite la letra y el cliente la acepta y firma, reconociendo la obligación de pago.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1551,7 +1551,7 @@
       "correcta": 3,
       "explicacion": "Su manejo es costoso en papel timbrado y en tiempo de aceptación, y ha quedado relegada a algunos sectores.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1565,7 +1565,7 @@
       "correcta": 0,
       "explicacion": "El cheque es a la vista y se emite al vencimiento; pagaré y letra son de pago aplazado. Los tres son títulos ejecutivos según la Ley Cambiaria y del Cheque.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1579,7 +1579,7 @@
       "correcta": 1,
       "explicacion": "Que no estén auditados o que no haya voluntad de facilitarlos se considera una mala señal.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1593,7 +1593,7 @@
       "correcta": 2,
       "explicacion": "La información del propio cliente puede estar sesgada, así que se completa con otras fuentes (registros, proveedores, bancos, empresas de calificación).",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1607,7 +1607,7 @@
       "correcta": 3,
       "explicacion": "Se les puede pedir, por ejemplo, listados de efectos devueltos o si aceptarían papel del cliente al descuento.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1621,7 +1621,7 @@
       "correcta": 0,
       "explicacion": "El carácter se valora con el historial de pagos e información de proveedores, bancos o compañías de calificación.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1635,7 +1635,7 @@
       "correcta": 1,
       "explicacion": "Colateral = activos como garantía; capacidad = posibilidad de pago futuro; condiciones = entorno.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1649,7 +1649,7 @@
       "correcta": 2,
       "explicacion": "Sirve para clasificar o descartar clientes muy arriesgados, pero asignar una p a cada combinación de F y D es subjetivo.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1663,7 +1663,7 @@
       "correcta": 3,
       "explicacion": "El scoring estima con base estadística C = W1X1 + … + WnXn y lo relaciona con la probabilidad de pago.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1677,7 +1677,7 @@
       "correcta": 0,
       "explicacion": "VAN = −1.500 + 0,9 · 2.000/1,1 = −1.500 + 1.636,4 ≈ 136,4 > 0.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1691,7 +1691,7 @@
       "correcta": 1,
       "explicacion": "VAN = 0 → p = C(1 + k)^(d/360)/N = 1.500 · 1,1/2.000 = 82,5%.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1705,7 +1705,7 @@
       "correcta": 2,
       "explicacion": "VAN(sí) = −C + qN(1 − x)/(1 + k)^(y/360) + (1 − q)pN/(1 + k)^(d/360): el riesgo afecta al cobro aplazado.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1719,7 +1719,7 @@
       "correcta": 3,
       "explicacion": "PMC = 150.000 · 360/900.000 = 60 días.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1733,7 +1733,7 @@
       "correcta": 0,
       "explicacion": "Con ventas inestables el saldo medio no representa bien las ventas diarias y el PMC sale sesgado.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1747,7 +1747,7 @@
       "correcta": 1,
       "explicacion": "Lo que supera los 2 meses está retrasado: (15.000 + 5.000)/200.000 = 10%.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1761,7 +1761,7 @@
       "correcta": 2,
       "explicacion": "Los retrasos respecto al vencimiento se deben al instrumento (p. ej., cheques), a la valoración bancaria, a ineficiencias internas o a la impuntualidad.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1775,7 +1775,7 @@
       "correcta": 3,
       "explicacion": "Primero se comprueba la factura y la conformidad; después se negocia, se corta el suministro, se insiste y, en último término, se reclama por vía legal.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1789,7 +1789,7 @@
       "correcta": 0,
       "explicacion": "Σ(I·P)/ΣI = (300.000 + 1.800.000)/30.000 = 70 días.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1803,7 +1803,7 @@
       "correcta": 1,
       "explicacion": "La fecha de vencimiento no suele coincidir con el cobro real; esa diferencia es la flotación.",
       "referencia": "Tema 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 2. Gestión de clientes"
     },
     {
@@ -1816,7 +1816,7 @@
       "correcta": 2,
       "explicacion": "Z y H se obtienen minimizando costes de oportunidad y transacción (suponiendo FNC normales). Ante exceso se compran títulos, no se venden, y lo que se fija subjetivamente es L.",
       "referencia": "Test Tema 3, pregunta 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1829,7 +1829,7 @@
       "correcta": 0,
       "explicacion": "A mayor k, menor tesorería y menor límite. Mayores costes de transacción o mayor volatilidad elevan tanto Z como H, así que b y c fallan en el límite.",
       "referencia": "Test Tema 3, pregunta 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1842,7 +1842,7 @@
       "correcta": 2,
       "explicacion": "Stone consulta las previsiones antes de ajustar. En la situación de exceso, el tema indica que si hay una salida prevista importante no se ajusta (m queda por debajo de H1), así que ambas son ciertas.",
       "referencia": "Test Tema 3, pregunta 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1855,7 +1855,7 @@
       "correcta": 1,
       "explicacion": "Tocar L2 solo es una alerta: se calcula m = tesorería + previsión y únicamente si m ≤ L1 se venden títulos por Z − m.",
       "referencia": "Test Tema 3, pregunta 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1868,7 +1868,7 @@
       "correcta": 1,
       "explicacion": "Si m ≥ H1 se compran títulos por m − Z. Si en la alerta de defecto resulta m > L1, no se hace nada.",
       "referencia": "Test Tema 3, pregunta 5",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1881,7 +1881,7 @@
       "correcta": 0,
       "explicacion": "La flotación en el cobro es negativa y conviene agilizar los cobros. El lock box consiste en apartados por zonas geográficas que gestiona un banco local, no en pedir sin más que el cheque llegue por correo.",
       "referencia": "Test Tema 3, pregunta 6",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1894,7 +1894,7 @@
       "correcta": 0,
       "explicacion": "Las cuentas de saldo cero no alargan la flotación: permiten rentabilizar los fondos mientras dura (en IFT o rebajando la cuenta de crédito).",
       "referencia": "Test Tema 3, pregunta 7",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1907,7 +1907,7 @@
       "correcta": 2,
       "explicacion": "Con recibos, el acreedor soporta la flotación de compensación bancaria (abono a 2-3 días hábiles). El lock box sirve para agilizar cobros, no para aumentar la flotación de los pagos.",
       "referencia": "Test Tema 3, pregunta 8",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1920,7 +1920,7 @@
       "correcta": 1,
       "explicacion": "En los documentos de pago aplazado se carga al deudor el día de vencimiento, sin flotación positiva. Al acreedor solo le afecta la compensación; correo y proceso son propios del cheque.",
       "referencia": "Test Tema 3, pregunta 9",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1933,7 +1933,7 @@
       "correcta": 1,
       "explicacion": "Mayor volatilidad implica mayor Z y mayor H. Mayor coste de transacción también aumenta Z y H, así que a es falsa.",
       "referencia": "Test Tema 3, pregunta 10",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1946,7 +1946,7 @@
       "correcta": 1,
       "explicacion": "En Stone, superar H2 es solo una alerta y antes de comprar hay que consultar las previsiones (a es la lógica de Miller-Orr). Si m ≤ L1 se venden títulos por Z − m.",
       "referencia": "Test Tema 3, pregunta 11",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1960,7 +1960,7 @@
       "correcta": 0,
       "explicacion": "21.400 > H = 20.000, así que se compran títulos por 21.400 − 12.000 = 9.400 €. Más incertidumbre (σ) aumenta Z, no la reduce.",
       "referencia": "Test Tema 3, pregunta 12.1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1974,7 +1974,7 @@
       "correcta": 1,
       "explicacion": "m = 21.400 − 4.700 = 16.700 < H1 = 18.000, por lo que no se ajusta (y nunca se venderían títulos ante un exceso). Stone no supone FNC normales.",
       "referencia": "Test Tema 3, pregunta 12.2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3 · Test"
     },
     {
@@ -1988,7 +1988,7 @@
       "correcta": 0,
       "explicacion": "La tesorería garantiza la liquidez, pero los fondos ociosos tienen un coste de oportunidad.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2002,7 +2002,7 @@
       "correcta": 1,
       "explicacion": "Las IFT forman la reserva de liquidez. Dan rentabilidad y se convierten rápido en efectivo, pero comprarlas y venderlas cuesta.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2016,7 +2016,7 @@
       "correcta": 2,
       "explicacion": "La decisión de cuánto mantener en tesorería y cuánto en IFT equilibra coste de oportunidad y coste de transacción.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2030,7 +2030,7 @@
       "correcta": 3,
       "explicacion": "Con costes por cada compra o venta, no interesa tenerlo todo en IFT, porque los costes de transacción se disparan.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2044,7 +2044,7 @@
       "correcta": 0,
       "explicacion": "Más efectivo ocioso supone más coste de oportunidad y menos operaciones con títulos. El óptimo Z* minimiza el coste total.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2058,7 +2058,7 @@
       "correcta": 1,
       "explicacion": "Baumol aplica a la tesorería la lógica de los modelos de stocks para estimar Z*. Los modelos de control-límite son extensiones posteriores.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2072,7 +2072,7 @@
       "correcta": 2,
       "explicacion": "La tesorería se mueve libremente entre los límites. Solo al rebasarlos se compran o venden IFT.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2086,7 +2086,7 @@
       "correcta": 3,
       "explicacion": "Ante un exceso, se invierte en títulos la diferencia a − Z y el saldo vuelve al nivel deseado.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2100,7 +2100,7 @@
       "correcta": 0,
       "explicacion": "Ante un defecto, se venden IFT por Z − b para devolver el saldo a Z.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2114,7 +2114,7 @@
       "correcta": 1,
       "explicacion": "Tanto al comprar como al vender títulos, el ajuste devuelve el saldo a Z.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2128,7 +2128,7 @@
       "correcta": 2,
       "explicacion": "L es un margen de seguridad fijado subjetivamente. Z y H salen de la minimización de costes.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2142,7 +2142,7 @@
       "correcta": 3,
       "explicacion": "La fórmula del modelo es H = 3Z − 2L.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2156,7 +2156,7 @@
       "correcta": 0,
       "explicacion": "H = 3·8.000 − 2·2.000 = 20.000 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2170,7 +2170,7 @@
       "correcta": 1,
       "explicacion": "Hay exceso porque se supera H, así que se compran títulos por 11.000 − 5.000 = 6.000 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2184,7 +2184,7 @@
       "correcta": 2,
       "explicacion": "Hay defecto porque el saldo cae por debajo de L, así que se venden títulos por 5.000 − 600 = 4.400 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2198,7 +2198,7 @@
       "correcta": 3,
       "explicacion": "La minimización de costes del modelo se basa en suponer FNC diarios aleatorios y normales.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2212,7 +2212,7 @@
       "correcta": 0,
       "explicacion": "Z = ∛(3·CT·σ²/4k) + L, donde k es el coste de capital diario.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2226,7 +2226,7 @@
       "correcta": 1,
       "explicacion": "σ² está en el numerador de Z: a más variabilidad, más tesorería deseada y un límite de control más alto.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2240,7 +2240,7 @@
       "correcta": 2,
       "explicacion": "k está en el denominador de Z: un efectivo más caro implica mantener menos y reducir el límite de control.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2254,7 +2254,7 @@
       "correcta": 3,
       "explicacion": "Con transacciones más caras interesa operar menos, así que se mantiene más tesorería y un límite más amplio.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2268,7 +2268,7 @@
       "correcta": 0,
       "explicacion": "Los FNC diarios no son completamente aleatorios: muchos pagos y cobros son previsibles.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2282,7 +2282,7 @@
       "correcta": 1,
       "explicacion": "3·50·2.000.000/(4·0,0006) = 1,25·10¹¹, cuya raíz cúbica es 5.000. Z = 5.000 + 1.000 = 6.000 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2296,7 +2296,7 @@
       "correcta": 2,
       "explicacion": "Reduce mucho la flotación de correo y de proceso porque los cheques no pasan por la empresa. Interesa si el ahorro supera la comisión bancaria.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2310,7 +2310,7 @@
       "correcta": 3,
       "explicacion": "Al consultar las previsiones antes de ajustar, Stone evita muchas transacciones innecesarias y su coste.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2324,7 +2324,7 @@
       "correcta": 0,
       "explicacion": "Los límites externos (H2, L2) activan la alerta. Después se compara m con los límites internos (H1, L1).",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2338,7 +2338,7 @@
       "correcta": 1,
       "explicacion": "El ajuste en Stone se hace sobre m (tesorería más previsión): se compran títulos por m − Z.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2352,7 +2352,7 @@
       "correcta": 2,
       "explicacion": "Se venden IFT por Z − m, teniendo en cuenta los flujos previstos.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2366,7 +2366,7 @@
       "correcta": 3,
       "explicacion": "m es la tesorería del día de alerta más los flujos netos previstos para los próximos N días.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2380,7 +2380,7 @@
       "correcta": 0,
       "explicacion": "El ajuste se calcula sobre m, así que el saldo se separa de Z en el importe de la previsión hasta que esta se cumple.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2394,7 +2394,7 @@
       "correcta": 1,
       "explicacion": "m = 23.000 ≥ H1, así que se compran títulos por 23.000 − 12.000 = 11.000 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2408,7 +2408,7 @@
       "correcta": 2,
       "explicacion": "m = 16.000 < H1: la salida prevista devolverá el saldo a valores normales, así que no se ajusta.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2422,7 +2422,7 @@
       "correcta": 3,
       "explicacion": "m = 2.000 ≤ L1, así que se venden títulos por 12.000 − 2.000 = 10.000 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2436,7 +2436,7 @@
       "correcta": 0,
       "explicacion": "m = 7.500 > L1: la entrada prevista recupera el saldo, así que no se hace nada.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2450,7 +2450,7 @@
       "correcta": 1,
       "explicacion": "Como no supone FNC aleatorios normales, el modelo propone usar simulación.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2464,7 +2464,7 @@
       "correcta": 0,
       "explicacion": "Por eso el que cobra en efectivo puede soportar flotación si lo ingresa en el banco.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2478,7 +2478,7 @@
       "correcta": 3,
       "explicacion": "Interesan títulos de renta fija a corto plazo con un mercado secundario desarrollado.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2492,7 +2492,7 @@
       "correcta": 0,
       "explicacion": "Son renta fija estatal a corto plazo que se puede liquidar antes del vencimiento en el mercado secundario.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2506,7 +2506,7 @@
       "correcta": 1,
       "explicacion": "El banco vende los títulos con compromiso de recomprarlos en la fecha que se ajusta al excedente.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2520,7 +2520,7 @@
       "correcta": 2,
       "explicacion": "Tienen un mercado secundario muy desarrollado, por lo que son aptos para la reserva de liquidez.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2534,7 +2534,7 @@
       "correcta": 3,
       "explicacion": "El cargo se hace en la fecha pactada. Suele aceptarse por comodidad, por ejemplo para pagar suministros.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2548,7 +2548,7 @@
       "correcta": 0,
       "explicacion": "La póliza sustituye a la cartera de IFT como reserva de liquidez y solo cobra una pequeña comisión por lo no dispuesto.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2562,7 +2562,7 @@
       "correcta": 1,
       "explicacion": "1.000·8 % + 4.000·1 % = 80 + 40 = 120 €.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2576,7 +2576,7 @@
       "correcta": 2,
       "explicacion": "Permiten rentabilizar los fondos durante la flotación a cambio de una comisión de servicio.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2590,7 +2590,7 @@
       "correcta": 3,
       "explicacion": "Si luego hay que financiarse a k, el pronto pago compensa solo cuando k < r.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2604,7 +2604,7 @@
       "correcta": 0,
       "explicacion": "r = 0,02/0,98 · 360/(60 − 10) = 0,0204 · 7,2 ≈ 14,69 %.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2618,7 +2618,7 @@
       "correcta": 1,
       "explicacion": "Se despeja x en 0,10 = x/(1 − x) · 360/85, de donde x ≈ 2,31 %.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2632,7 +2632,7 @@
       "correcta": 2,
       "explicacion": "El dinero entregado al proveedor no se puede recuperar. Ante necesidades de liquidez habría que financiarse.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2646,7 +2646,7 @@
       "correcta": 3,
       "explicacion": "El pagador da la orden, pero el efectivo puede tardar en salir. Ese retraso le beneficia, mientras que al que cobra le cuesta.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2660,7 +2660,7 @@
       "correcta": 0,
       "explicacion": "B = 100.000 · 0,08 · 10/360 ≈ 222,2 €, a lo que hay que restar la comisión de la cuenta de saldo cero.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2674,7 +2674,7 @@
       "correcta": 1,
       "explicacion": "Al acreedor le perjudican las tres etapas. Al deudor solo le benefician correo y proceso, porque se le carga al presentarse el cheque.",
       "referencia": "Tema 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 3. Gestión de tesorería"
     },
     {
@@ -2687,7 +2687,7 @@
       "correcta": 2,
       "explicacion": "Ambas son ciertas: la financiación operativa nace del pago aplazado de bienes y servicios, y su volumen se estima como (compras del año / 360) × días de aplazamiento.",
       "referencia": "Test Tema 4, pregunta 1",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2700,7 +2700,7 @@
       "correcta": 2,
       "explicacion": "Si r > k aceptamos el pronto pago y no queremos el aplazamiento. Las otras son falsas: con descuento por pronto pago el aplazamiento sí tiene coste implícito.",
       "referencia": "Test Tema 4, pregunta 2",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2713,7 +2713,7 @@
       "correcta": 1,
       "explicacion": "El plazo del descuento va desde que se descuenta hasta el vencimiento, así que puede ser menor que el crédito concedido. Los títulos que emiten las grandes empresas son pagarés financieros, y el seguro de crédito no da anticipo, así que no es financiación.",
       "referencia": "Test Tema 4, pregunta 3",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2726,7 +2726,7 @@
       "correcta": 1,
       "explicacion": "El tema señala como principal inconveniente de la póliza que exige más garantías que otra financiación, como el descuento. El factoring con recurso es el que no cubre la insolvencia, y el descuento es «con recurso».",
       "referencia": "Test Tema 4, pregunta 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2739,7 +2739,7 @@
       "correcta": 2,
       "explicacion": "Ambas son ciertas: la entidad de confirming ofrece anticipo a los proveedores, y el tema destaca la relevancia especial del factoring en la exportación (evaluación, cobro, insolvencia y riesgo de cambio).",
       "referencia": "Test Tema 4, pregunta 5",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2752,7 +2752,7 @@
       "correcta": 1,
       "explicacion": "Es la ventaja que cita el tema. Sin endoso de títulos ejecutivos el único garante es el cedente, así que se exigen más garantías: no es más fácil de conseguir.",
       "referencia": "Test Tema 4, pregunta 6",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2765,7 +2765,7 @@
       "correcta": 1,
       "explicacion": "La comisión del 0,5% a 60 días equivale a unos 3 puntos anuales (0,5% × 360/60), así que el coste es ≈9,5-9,7%, no 7%. Como 11% > ≈9,6%, conviene aceptar el pronto pago y financiarse con factoring.",
       "referencia": "Test Tema 4, pregunta 7",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2778,7 +2778,7 @@
       "correcta": 2,
       "explicacion": "⚠️ Dudosa: la a) es falsa (con recurso el banco no asume el impago). La b) también parece falsa: el confirming sirve sobre todo para delegar la gestión de pagos, y la financiación (pagar después del vencimiento) no es necesariamente más barata. Por tanto, ninguna es cierta. Si el profesor considera que el confirming da financiación barata, la respuesta sería la b).",
       "referencia": "Test Tema 4, pregunta 8",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2791,7 +2791,7 @@
       "correcta": 1,
       "explicacion": "El confirming delega en una entidad la gestión de los pagos a proveedores. El descuento comercial es siempre «con recurso», y lo de la a) describe el factoring sin recurso.",
       "referencia": "Test Tema 4, pregunta 9",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2804,7 +2804,7 @@
       "correcta": 2,
       "explicacion": "Ambas son ciertas: el factoring sin recurso cubre la insolvencia pero no los litigios, y tener las ventas aseguradas es una garantía que, con menos riesgo, facilita financiarse mejor.",
       "referencia": "Test Tema 4, pregunta 10",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4 · Test"
     },
     {
@@ -2818,7 +2818,7 @@
       "correcta": 0,
       "explicacion": "La financiación operativa nace del pago aplazado, crece con la actividad y su coste, si lo hay, es implícito.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2832,7 +2832,7 @@
       "correcta": 1,
       "explicacion": "El coste implícito ligado al pronto pago es propio de la financiación operativa; la no operativa siempre tiene coste.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2846,7 +2846,7 @@
       "correcta": 2,
       "explicacion": "Más actividad supone más compras y más proveedores, y por tanto más financiación operativa.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2860,7 +2860,7 @@
       "correcta": 3,
       "explicacion": "El tema señala la financiación bancaria como la más importante; las demás son menos habituales.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2874,7 +2874,7 @@
       "correcta": 0,
       "explicacion": "Son títulos a corto plazo emitidos por grandes empresas (eléctricas, banca); no son la vía habitual de las pymes.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2888,7 +2888,7 @@
       "correcta": 1,
       "explicacion": "Financiación = compras/360 × d = 720.000/360 × 60 = 120.000 €.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2902,7 +2902,7 @@
       "correcta": 2,
       "explicacion": "La financiación es proporcional a los días de aplazamiento (compras/360 × d), así que se duplica.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2916,7 +2916,7 @@
       "correcta": 3,
       "explicacion": "Si no pagamos más por pagar el día d no hay coste; lo hay cuando renunciamos a un descuento por pronto pago.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2930,7 +2930,7 @@
       "correcta": 0,
       "explicacion": "x es el descuento, y el plazo para pagar con descuento y d el plazo máximo de pago (neto).",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2944,7 +2944,7 @@
       "correcta": 1,
       "explicacion": "Se paga N(1−x) tanto el día 0 como el día y, así que esos y días son financiación sin coste.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2958,7 +2958,7 @@
       "correcta": 2,
       "explicacion": "Se pagan x por cada (1−x) durante los (d−y) días de aplazamiento adicional, y se anualiza con 360.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2972,7 +2972,7 @@
       "correcta": 3,
       "explicacion": "r = 0,02/0,98 × 360/30 = 24,49%.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -2986,7 +2986,7 @@
       "correcta": 0,
       "explicacion": "r = 0,01/0,99 × 360/60 ≈ 6,06%; como r < k, queremos el aplazamiento.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3000,7 +3000,7 @@
       "correcta": 1,
       "explicacion": "Si r > k el aplazamiento es más caro que nuestra financiación, así que aprovechamos el descuento.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3014,7 +3014,7 @@
       "correcta": 2,
       "explicacion": "En r = x/(1−x) · 360/(d−y), un mayor (d−y) reduce el coste anual.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3028,7 +3028,7 @@
       "correcta": 3,
       "explicacion": "El cobro anticipado a clientes con descuento, o el mayor aplazamiento a proveedores, son alternativas operativas excepcionales.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3042,7 +3042,7 @@
       "correcta": 0,
       "explicacion": "Lo habitual es no pagar intereses por la demora: son los proveedores quienes soportan la falta de liquidez.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3056,7 +3056,7 @@
       "correcta": 1,
       "explicacion": "El préstamo encaja con necesidades identificadas y con un horizonte previsto; ante la incertidumbre conviene la póliza.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3070,7 +3070,7 @@
       "correcta": 2,
       "explicacion": "i12 = j/12 = 12%/12 = 1% mensual.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3084,7 +3084,7 @@
       "correcta": 3,
       "explicacion": "r = (1 + 0,01)^12 − 1 ≈ 12,68%.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3098,7 +3098,7 @@
       "correcta": 0,
       "explicacion": "Efectivo = nominal − gastos iniciales; en el ejemplo, 10.000 − 200 = 9.800.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3112,7 +3112,7 @@
       "correcta": 1,
       "explicacion": "Los gastos adicionales a los intereses penalizan el coste real, que se calcula con los flujos efectivos.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3126,7 +3126,7 @@
       "correcta": 2,
       "explicacion": "Es la definición de tipos equivalentes: (1 + ik)^k = 1 + i.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3140,7 +3140,7 @@
       "correcta": 3,
       "explicacion": "Solo se pagan intereses por lo utilizado; lo no dispuesto suele pagar una comisión de disponibilidad.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3154,7 +3154,7 @@
       "correcta": 0,
       "explicacion": "Es un porcentaje sobre el capital no dispuesto en el momento de la liquidación.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3168,7 +3168,7 @@
       "correcta": 1,
       "explicacion": "Se aplica sobre el límite disponible, y se evita si la póliza se renueva tácitamente.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3182,7 +3182,7 @@
       "correcta": 2,
       "explicacion": "Se adapta a plazos y cantidades necesarios; su inconveniente es que exige más garantías.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3196,7 +3196,7 @@
       "correcta": 3,
       "explicacion": "Sin vencimientos periódicos el banco soporta más incertidumbre y pide avales o hipotecas.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3210,7 +3210,7 @@
       "correcta": 0,
       "explicacion": "Sm = Números × 100 / Σdi = 18.000 × 100 / 90 = 20.000 €.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3224,7 +3224,7 @@
       "correcta": 1,
       "explicacion": "I = Números × (i·100)/360 = 18.000 × 4/360 = 200 €.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3238,7 +3238,7 @@
       "correcta": 2,
       "explicacion": "Lo no dispuesto actúa como reserva de liquidez, cuyo coste es la comisión de disponibilidad.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3252,7 +3252,7 @@
       "correcta": 3,
       "explicacion": "Se anticipa el nominal deduciendo intereses y gastos en el momento de la cesión.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3266,7 +3266,7 @@
       "correcta": 0,
       "explicacion": "El descuento comercial es un anticipo «con recurso»: el banco no cubre la insolvencia.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3280,7 +3280,7 @@
       "correcta": 1,
       "explicacion": "El banco, como tenedor legítimo del efecto, puede actuar con fuerza ejecutiva contra ambos.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3294,7 +3294,7 @@
       "correcta": 2,
       "explicacion": "Una vez descontada la remesa no se retroceden los costes, y los efectos no se ajustan exactamente a las necesidades.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3308,7 +3308,7 @@
       "correcta": 3,
       "explicacion": "Intereses = 60.000 × 0,06 × 60/360 = 600 €.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3322,7 +3322,7 @@
       "correcta": 0,
       "explicacion": "La línea de descuento, la más habitual, es continua y tiene un límite y unas condiciones; el simple se negocia efecto a efecto.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3336,7 +3336,7 @@
       "correcta": 1,
       "explicacion": "Se anticipan facturas o recibos sin títulos ejecutivos; por eso, en caso de impago, cuesta más recobrar.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3350,7 +3350,7 @@
       "correcta": 2,
       "explicacion": "El factor anticipa el crédito, gestiona su cobro y asume la insolvencia.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3364,7 +3364,7 @@
       "correcta": 3,
       "explicacion": "Con recurso no cubre la insolvencia; el «sin anticipo» es el que no adelanta fondos.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3378,7 +3378,7 @@
       "correcta": 0,
       "explicacion": "A = (100.000 − 2.000) × 0,9 = 88.200 €; los 9.800 € restantes se abonan al vencimiento.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3392,7 +3392,7 @@
       "correcta": 1,
       "explicacion": "El factor nacional anticipa y contrata a un factor del país importador para cobrar y cubrir el riesgo; las operaciones son sin recurso.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3406,7 +3406,7 @@
       "correcta": 2,
       "explicacion": "Indemniza entre el 70% y el 90% de la pérdida por impago, pero no anticipa dinero.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3420,7 +3420,7 @@
       "correcta": 3,
       "explicacion": "La empresa «confirmadora» entrega las facturas de sus proveedores a la entidad, que se encarga del pago.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3434,7 +3434,7 @@
       "correcta": 0,
       "explicacion": "Puede anticipar el cobro (normalmente sin recurso) sin usar sus propias líneas bancarias.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3448,7 +3448,7 @@
       "correcta": 1,
       "explicacion": "r = (50.000 − 49.000)/49.000 × 360/90 ≈ 8,16%.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3462,7 +3462,7 @@
       "correcta": 2,
       "explicacion": "r = (10.000 − 9.800)/9.800 × 360/72 ≈ 10,20%.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3476,7 +3476,7 @@
       "correcta": 3,
       "explicacion": "El factor anticipa entre el 80% y el 100%; el resto se abona al vencimiento.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3490,7 +3490,7 @@
       "correcta": 0,
       "explicacion": "El factor califica a los clientes y les asigna un límite; no cubre litigios ni discrepancias.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Teoría",
       "tema": "Tema 4. Financiación a corto"
     },
     {
@@ -3504,7 +3504,7 @@
       "correcta": 1,
       "explicacion": "r = 120/20.000 × 360/90 = 2,40%.",
       "referencia": "Tema 4",
-      "bloque": "Dirección Financiera",
+      "bloque": "Dirección Financiera · Cálculo",
       "tema": "Tema 4. Financiación a corto"
     }
   ]
