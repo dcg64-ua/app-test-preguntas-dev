@@ -477,12 +477,25 @@ const ENV = LOCAL && new URLSearchParams(location.search).get('env') === 'prod' 
 const PROD_FEATURES = ['flash', 'articulos', 'audio', 'vf', 'recall', 'notas', 'confusion', 'cuenta'];
 const ALL_FEATURES = ['flash', 'articulos', 'audio', 'vf', 'recall', 'notas', 'confusion', 'cuenta'];
 const feat = name => ENV === 'dev' || PROD_FEATURES.includes(name);
-const P = ENV === 'dev' ? 'quizdev.' : 'quiz.';
+// Temarios (solo en desarrollo): cada uno con su archivo de preguntas y su progreso aparte
+// (en este dispositivo con otro prefijo y en la nube en users/{uid}/dev-<id>).
+const TEMARIOS = ENV === 'dev' ? [
+  { id: '', archivo: 'preguntas.json', nombre: 'Oposición Auxiliar de Bibliotecas' },
+  { id: 'dirfin', archivo: 'dirfin.json', nombre: 'Dirección Financiera' }
+] : [];
+const TEMARIO = (() => { try { const t = localStorage.getItem('quizdev.temario') || ''; return TEMARIOS.some(x => x.id === t) ? t : ''; } catch { return ''; } })();
+const ARCHIVO = TEMARIOS.find(x => x.id === TEMARIO)?.archivo || 'preguntas.json';
+const SYNC_ENV = TEMARIO ? ENV + '-' + TEMARIO : ENV;
+const P = (ENV === 'dev' ? 'quizdev.' : 'quiz.') + (TEMARIO ? TEMARIO + '.' : '');
+function cambiarTemario(id) {
+  try { localStorage.setItem('quizdev.temario', id); } catch {}
+  location.reload();
+}
 const K = Object.fromEntries(Object.entries({
   set: 'set', stats: 'stats', marks: 'marks', hist: 'history', run: 'run',
   srs: 'srs', daily: 'daily', settings: 'settings', pomo: 'pomo', water: 'waterSecs',
   theme: 'theme', photo: 'photo', gh: 'github', notes: 'notes', arts: 'articulos', vf: 'vf', dailyq: 'dailyq', dailyt: 'dailyt'
-}).map(([k, v]) => [k, P + v]));
+}).map(([k, v]) => [k, (['theme', 'photo', 'gh', 'pomo', 'water'].includes(k) && TEMARIO ? P.slice(0, -(TEMARIO.length + 1)) : P) + v]));  // tema, foto, GitHub y bienestar, comunes a todos los temarios
 if (ENV === 'dev') {
   document.title = 'Tests (DEV)';
   document.querySelector('meta[name=apple-mobile-web-app-title]').content = 'Tests DEV';
@@ -625,7 +638,7 @@ async function fbLoad() {
 
 // Pone de acuerdo un dato local con el de la nube. Devuelve true si ha cambiado algo en este dispositivo.
 async function syncKey(name, remote) {
-  const ref = fb.doc(fb.db, 'users', fbUser.uid, ENV, name);
+  const ref = fb.doc(fb.db, 'users', fbUser.uid, SYNC_ENV, name);
   if (remote === undefined) { const s = await fb.getDoc(ref); remote = s.exists() ? s.data() : null; }
   const m = syncMeta(), L = localStorage.getItem(P + name), lt = m.t?.[name] || 0, lg = m.g?.[name] || 0;
   const put = (v, t, g) => fb.setDoc(ref, { v, t, g });
@@ -666,7 +679,7 @@ function syncNow(keys = null) {
       if (keys) {
         for (const k of uniq(keys)) changed = await syncKey(k) || changed;
       } else {
-        const snap = await fb.getDocs(fb.collection(fb.db, 'users', fbUser.uid, ENV));
+        const snap = await fb.getDocs(fb.collection(fb.db, 'users', fbUser.uid, SYNC_ENV));
         const remote = Object.fromEntries(snap.docs.map(d => [d.id, d.data()]));
         // Ficha del usuario (para el panel admin): email y último uso en cada entorno
         await fb.setDoc(fb.doc(fb.db, 'users', fbUser.uid), { email: fbUser.email, seen: { [ENV]: Date.now() } }, { merge: true });
@@ -1543,7 +1556,7 @@ function guardarSet() {
 }
 
 function fetchServerSet() {
-  const pages = () => fetch('preguntas.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject());
+  const pages = () => fetch(ARCHIVO, { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject());
   // Con GitHub conectado se lee directamente del repositorio (al instante, sin esperar a que se publique la web)
   return ghConnected() ? ghPull().catch(pages) : pages();
 }
@@ -2418,6 +2431,7 @@ function showHome(error) {
 
   app.innerHTML = `
     <h1>${set ? esc(set.titulo) : 'Test de preguntas'}</h1>
+    ${TEMARIOS.length ? `<div class="set-row" style="margin:-4px 0 10px"><span class="muted">📚 Temario</span><select id="temarioSel">${TEMARIOS.map(t => `<option value="${t.id}" ${t.id === TEMARIO ? 'selected' : ''}>${esc(t.nombre)}</option>`).join('')}</select></div>` : ''}
     ${set?.preguntas?.length ? `<div class="row" style="margin:-6px 0 12px">${puntosChipHTML()}<button class="chip" id="goAyuda" title="Qué es cada cosa">❓ Ayuda</button></div>` : ''}
     <div class="homenav"><button id="goStats">📊 Progreso</button><button id="goEditor">✏️ Editor</button><button id="goTheme">🎨 Tema</button><button id="goSettings">⚙️ Ajustes</button>${isAdmin() ? '<button id="goAdmin">📊 Admin</button>' : ''}</div>
     ${error ? `<div class="card error">${esc(error)}</div>` : ''}
@@ -2514,6 +2528,7 @@ function showHome(error) {
   const confirmDiscard = () => !saved || confirm('Se descartará el test a medias. ¿Empezar uno nuevo?');
   const needQs = fn => () => qs.length ? fn() : alert('Primero añade preguntas tipo test en ✏️ Editor.');
   if ($('cuadernoBtn')) $('cuadernoBtn').onclick = () => showCuaderno();
+  if ($('temarioSel')) $('temarioSel').onchange = e => cambiarTemario(e.target.value);
   if ($('dudasBtn')) $('dudasBtn').onclick = () => {
     const l = dudosasLista();
     if (!l.length) return showHelp('dudosas');
@@ -3525,7 +3540,7 @@ const b64encode = s => { let bin = ''; new TextEncoder().encode(s).forEach(b => 
 const b64decode = b => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g, '')), c => c.charCodeAt(0)));
 
 async function ghApi(method, body, cfg = ghConfig()) {
-  const res = await fetch(`https://api.github.com/repos/${cfg.repo}/contents/preguntas.json${method === 'GET' ? '?ref=main' : ''}`, {
+  const res = await fetch(`https://api.github.com/repos/${cfg.repo}/contents/${ARCHIVO}${method === 'GET' ? '?ref=main' : ''}`, {
     method, cache: 'no-store',
     headers: { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github+json' },
     body: body ? JSON.stringify({ ...body, branch: 'main' }) : undefined

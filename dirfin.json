@@ -1,0 +1,3511 @@
+{
+  "titulo": "Dirección Financiera",
+  "ajustes": {
+    "penaltyOn": false,
+    "simNombre": "Simulacro",
+    "simPreguntas": 20,
+    "simMinutos": 30,
+    "simBloque": "Dirección Financiera",
+    "sim2Nombre": "Test de todos los temas",
+    "sim2Preguntas": 40,
+    "sim2Minutos": 60,
+    "sim2Bloque": "Dirección Financiera",
+    "dailyGoal": 30
+  },
+  "preguntas": [
+    {
+      "pregunta": "Indique la afirmación correcta:",
+      "opciones": [
+        "El objetivo de la Gestión del Circulante es mantener el mayor nivel de Capital Circulante posible para garantizar en todo momento la liquidez.",
+        "El objetivo de la Gestión del Circulante es garantizar la continuidad óptima del ciclo operativo.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 1,
+      "explicacion": "El tema define el objetivo de la gestión financiera del circulante como garantizar la óptima continuidad del ciclo operativo; maximizar el CC no es el objetivo (lo óptimo es trabajar con las NOF mínimas necesarias).",
+      "referencia": "Test Tema 1, pregunta 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "¿Qué se entiende por Capital Circulante?",
+      "opciones": [
+        "La parte de activo corriente financiada con pasivo corriente.",
+        "La parte de recursos permanentes destinada a financiar inversiones operativas.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 2,
+      "explicacion": "⚠️ Dudosa: el CC es la parte del activo corriente financiada con financiación permanente (o la parte de la FP destinada a financiar AC). La opción b habla de «inversiones operativas» (ACO), lo que corresponde más bien a las NOF, porque el AC incluye también el ACNO; por eso se elige «Ninguna», aunque un corrector laxo podría aceptar la b.",
+      "referencia": "Test Tema 1, pregunta 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "El pasivo corriente no operativo:",
+      "opciones": [
+        "Comprende las partidas de proveedores y otros acreedores que aportan financiación por el aplazamiento en el pago de los productos o servicios adquiridos.",
+        "Principalmente será la financiación a corto plazo bancaria.",
+        "Comprende la partida de tesorería, esto es: caja y títulos líquidos."
+      ],
+      "correcta": 1,
+      "explicacion": "El PCNO son los créditos a corto plazo (deuda financiera a corto, principalmente bancaria). Proveedores y acreedores son PCO y la tesorería es ACNO.",
+      "referencia": "Test Tema 1, pregunta 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Las Necesidades Operativas de Fondos:",
+      "opciones": [
+        "Si es un valor positivo, representa las inversiones a corto operativas que no son financiadas con fondos operativos.",
+        "El Activo Corriente menos el Pasivo Corriente.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 0,
+      "explicacion": "NOF = ACO − PCO: parte de las inversiones operativas no financiada con pasivo operativo. AC − PC es el Capital Circulante, no las NOF.",
+      "referencia": "Test Tema 1, pregunta 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Si obtenemos como previsión de NOF un valor negativo:",
+      "opciones": [
+        "Significa que podemos tener problemas de liquidez ya que con lo que podemos liquidar a corto no tenemos suficiente para cubrir nuestras obligaciones a corto.",
+        "Significa que con la financiación operativa cubrimos nuestra necesidad de recursos para la actividad operativa y nos sobra.",
+        "El valor obtenido refleja la cantidad de recursos no operativos que necesitamos."
+      ],
+      "correcta": 1,
+      "explicacion": "NOF < 0 implica PCO > ACO: la financiación operativa cubre las inversiones operativas necesarias y sobra (caso de las grandes superficies).",
+      "referencia": "Test Tema 1, pregunta 5",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "El ratio corriente como medida de liquidez:",
+      "opciones": [
+        "Si es mayor que uno nos indica que la empresa tiene capacidad para hacer frente a sus obligaciones a corto plazo, al tener un fondo de maniobra negativo.",
+        "Si es menor que uno tendremos problemas de liquidez.",
+        "Ninguna opción es correcta."
+      ],
+      "correcta": 2,
+      "explicacion": "Un ratio corriente > 1 implica fondo de maniobra positivo, no negativo (a es falsa), y un ratio < 1 no implica necesariamente problemas de liquidez, porque comparar AC y PC sin el tiempo es una visión incompleta (b es falsa).",
+      "referencia": "Test Tema 1, pregunta 6",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Suponga una empresa comercial, que tiene mercaderías, que cobra y paga todo al contado, mantiene tesorería y deudas financieras a corto. Para esta empresa:",
+      "opciones": [
+        "La previsión de NOF vendría dada por los fondos invertidos en existencias de mercaderías que mediremos como el coste de ventas medio diario por su plazo de almacenamiento.",
+        "La previsión de NOF vendría dada por los fondos invertidos en existencias menos las deudas financieras a corto.",
+        "El PMMe es cero."
+      ],
+      "correcta": 0,
+      "explicacion": "Sin clientes ni proveedores, NOF = existencias previstas = (coste de ventas/360) × plazo de almacenamiento. La deuda financiera no es operativa y el PMMe es el plazo de almacenamiento, que es mayor que cero.",
+      "referencia": "Test Tema 1, pregunta 7",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la respuesta correcta:",
+      "opciones": [
+        "Si un cambio en el plan de pedidos implica que el periodo de almacenamiento aumente en 15 días, la previsión de NOF disminuirá.",
+        "La concesión de crédito a clientes implica un aumento en la previsión de NOF al aumentar las inversiones operativas a financiar.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "Más plazo de almacenamiento implica más NOF, así que a es falsa. Conceder crédito a clientes crea inversión en clientes y aumenta las NOF, así que b es cierta.",
+      "referencia": "Test Tema 1, pregunta 8",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Un aumento en el periodo de pago que nos conceden los proveedores implica un aumento en el PMMe, al tardar más en devolver cada unidad monetaria.",
+        "Un aumento en el periodo medio de pago de nuestros créditos bancarios a corto implica una reducción en el PMMf y una reducción en la previsión de NOF.",
+        "Un aumento en el periodo de crédito concedido a los clientes implica un aumento en el PMMe y en el PMMf."
+      ],
+      "correcta": 2,
+      "explicacion": "El plazo de cobro forma parte del PMMe, y el PMMf es PMMe − Pp, así que suben los dos. El plazo de pago a proveedores no afecta al PMMe, y la deuda bancaria no es operativa, por lo que no afecta ni al PMMf ni a las NOF.",
+      "referencia": "Test Tema 1, pregunta 9",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Suponga una empresa de servicios que no mantiene inventarios, que cobra todo al contado y paga a crédito. Indique la afirmación cierta:",
+      "opciones": [
+        "La previsión de NOF vendría dada por el valor medio diario de las ventas a crédito por los días de aplazamiento en el cobro a clientes.",
+        "La previsión de NOF reflejaría la financiación operativa que se puede emplear para inversiones no operativas.",
+        "La previsión de NOF reflejaría la inversión operativa que no es financiada con recursos operativos."
+      ],
+      "correcta": 1,
+      "explicacion": "Sin existencias ni clientes, ACO = 0 y NOF = −PROV < 0: la financiación operativa sobra y puede destinarse a otras inversiones. La c es la definición para NOF positivas, y aquí no hay inversión operativa.",
+      "referencia": "Test Tema 1, pregunta 10",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: La necesidad operativa de fondos (NOF), si es un valor positivo, representa las inversiones a corto no operativas que deben financiarse con fondos que tienen coste para la empresa.",
+        "Solo esta afirmación es cierta: Un aumento en el periodo medio de pago de nuestros créditos bancarios a corto implica una reducción en nuestra previsión de NOF",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 2,
+      "explicacion": "Ninguna es cierta: las NOF positivas representan inversiones operativas (no «no operativas») sin financiación operativa, y los créditos bancarios son PCNO, por lo que no afectan a las NOF.",
+      "referencia": "Test Tema 1, pregunta 11",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: El capital circulante (CC) es igual a la necesidad operativa de fondos (NOF) menos el pasivo corriente no operativo (PCNO)",
+        "Solo esta afirmación es cierta: Un aumento en el periodo medio de cobro a nuestros clientes implica un incremento en nuestra previsión de NOF",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "CC = NOF + ACNO − PCNO, de modo que la a omite el ACNO y es falsa. Más plazo de cobro supone más inversión en clientes y más NOF, así que la b es cierta.",
+      "referencia": "Test Tema 1, pregunta 12",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: La necesidad operativa de fondos (NOF) menor que el capital circulante (CC) implica que el activo corriente no operativo (ACNO) es mayor que el pasivo corriente no operativo (PCNO)",
+        "Solo esta afirmación es cierta: Un aumento de 30 días en el plazo en el cobro a clientes y el mismo aumento de 30 días en el plazo de pago a proveedores, afecta al periodo medio de maduración financiero (PMMf)",
+        "Las dos afirmaciones son ciertas",
+        "Ninguna afirmación es cierta"
+      ],
+      "correcta": 0,
+      "explicacion": "Como CC = NOF + (ACNO − PCNO), si CC > NOF entonces ACNO > PCNO. En el segundo caso el PMMe sube 30 días y el Pp también 30, así que el PMMf no cambia.",
+      "referencia": "Test Tema 1, pregunta 13",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: La necesidad operativa de fondos (NOF) mayor que el capital circulante (CC) implica que el activo corriente no operativo (ACNO) es menor que el pasivo corriente no operativo (PCNO)",
+        "Solo esta afirmación es cierta: Un aumento en la cifra de producción manteniendo los plazos del ciclo operativo disminuye nuestra previsión de activo corriente operativo (ACO).",
+        "Las dos afirmaciones son ciertas",
+        "Ninguna afirmación es cierta"
+      ],
+      "correcta": 0,
+      "explicacion": "Si CC < NOF, entonces ACNO < PCNO. Con los mismos plazos, más producción eleva los productos en curso previstos (P/360 × Pf), así que el ACO aumenta, no disminuye.",
+      "referencia": "Test Tema 1, pregunta 14",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1 · Test"
+    },
+    {
+      "pregunta": "¿Qué tipo de decisiones engloba la gestión financiera del circulante?",
+      "opciones": [
+        "Decisiones de inversión a largo plazo en activos no corrientes",
+        "Decisiones de inversión y financiación a corto plazo ligadas al ciclo operativo",
+        "Decisiones de financiación a largo plazo con recursos propios",
+        "Decisiones sobre la política de dividendos de la empresa"
+      ],
+      "correcta": 1,
+      "explicacion": "La gestión del circulante se ocupa de las decisiones de inversión y financiación a corto plazo ligadas al ciclo operativo (finanzas operativas).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Las decisiones de inversión y financiación a largo plazo se denominan en el tema:",
+      "opciones": [
+        "Finanzas operativas",
+        "Gestión del circulante",
+        "Finanzas corporativas o decisiones estructurales",
+        "Decisiones de tesorería"
+      ],
+      "correcta": 2,
+      "explicacion": "Las decisiones de inversión y financiación a largo plazo son decisiones estructurales, propias de las finanzas corporativas.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué partidas forman el Activo Corriente Operativo (ACO), considerando una tesorería mínima operativa nula?",
+      "opciones": [
+        "Tesorería y títulos líquidos",
+        "Existencias, clientes y tesorería",
+        "Clientes y proveedores",
+        "Existencias y clientes"
+      ],
+      "correcta": 3,
+      "explicacion": "Con tesorería mínima operativa = 0, ACO = Existencias + Clientes.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "El Activo Corriente No Operativo (ACNO) está formado por:",
+      "opciones": [
+        "Tesorería (caja y bancos) y títulos líquidos o inversiones financieras temporales",
+        "Existencias de materias primas y productos terminados",
+        "Saldos de clientes con aplazamiento de cobro",
+        "Proveedores y acreedores a corto plazo"
+      ],
+      "correcta": 0,
+      "explicacion": "El ACNO lo forman la tesorería y los títulos líquidos (inversiones financieras temporales).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "El Pasivo Corriente Operativo (PCO) lo forman:",
+      "opciones": [
+        "Créditos bancarios a corto plazo",
+        "Proveedores y acreedores a corto",
+        "Deudas a largo plazo con vencimiento próximo",
+        "Patrimonio neto y pasivo no corriente"
+      ],
+      "correcta": 1,
+      "explicacion": "El PCO son los proveedores y acreedores a corto, es decir, la financiación que nace de la propia operativa.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué se entiende por Financiación Permanente (FP)?",
+      "opciones": [
+        "Pasivo corriente más pasivo no corriente",
+        "Proveedores más créditos bancarios a corto",
+        "Patrimonio neto más pasivo no corriente",
+        "Activo no corriente más activo corriente"
+      ],
+      "correcta": 2,
+      "explicacion": "La financiación permanente está formada por el patrimonio neto y el pasivo no corriente.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes expresiones del fondo de maniobra es correcta?",
+      "opciones": [
+        "FM = AC + PC",
+        "FM = FP + ANC",
+        "FM = ACO − PCO",
+        "FM = FP − ANC = AC − PC"
+      ],
+      "correcta": 3,
+      "explicacion": "De ANC + AC = FP + PC se deduce que AC − PC = FP − ANC, y por tanto CC = FM.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Desde el punto de vista del origen de la financiación, el fondo de maniobra es:",
+      "opciones": [
+        "La parte de la financiación permanente destinada a financiar el activo corriente",
+        "La parte del activo no corriente financiada con pasivo corriente",
+        "La parte de las inversiones operativas financiada con proveedores",
+        "La parte del pasivo corriente que financia existencias"
+      ],
+      "correcta": 0,
+      "explicacion": "El FM es la parte de la financiación permanente destinada a financiar el activo corriente.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Si el Capital Circulante es negativo (CC < 0):",
+      "opciones": [
+        "Los recursos permanentes financian el ANC y parte del AC",
+        "Todo el activo corriente se financia con pasivo corriente",
+        "El pasivo corriente financia el activo corriente y parte del activo no corriente",
+        "La empresa necesariamente está en suspensión de pagos"
+      ],
+      "correcta": 2,
+      "explicacion": "Con CC < 0, el pasivo corriente financia todo el AC y además una parte del ANC. Eso no implica por sí solo un desequilibrio.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Si el Capital Circulante es igual a cero (CC = 0):",
+      "opciones": [
+        "Los recursos permanentes financian todo el activo corriente",
+        "Todo el activo corriente está financiado con pasivo corriente",
+        "Las NOF son necesariamente nulas",
+        "El ratio corriente es igual a cero"
+      ],
+      "correcta": 1,
+      "explicacion": "CC = 0 significa AC = PC: todo el activo corriente está financiado con pasivo corriente (y el ratio corriente vale 1).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Las Necesidades Operativas de Fondos (NOF) se definen como:",
+      "opciones": [
+        "AC − PC",
+        "FP − ANC",
+        "ACNO − PCNO",
+        "ACO − PCO"
+      ],
+      "correcta": 3,
+      "explicacion": "NOF = ACO − PCO: parte de las inversiones operativas no financiada con pasivo operativo.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Cuál es la relación correcta entre Capital Circulante y NOF?",
+      "opciones": [
+        "CC = NOF + (ACNO − PCNO)",
+        "CC = NOF − (ACNO − PCNO)",
+        "CC = NOF + PCO − ACO",
+        "CC = NOF × ratio corriente"
+      ],
+      "correcta": 0,
+      "explicacion": "CC = ACO + ACNO − PCO − PCNO = NOF + (ACNO − PCNO).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Si el Capital Circulante es mayor que las NOF, entonces:",
+      "opciones": [
+        "La deuda financiera a corto supera a la tesorería y títulos líquidos",
+        "La tesorería y títulos líquidos superan a la deuda financiera a corto",
+        "Las existencias superan a los proveedores",
+        "El activo no corriente supera a la financiación permanente"
+      ],
+      "correcta": 1,
+      "explicacion": "CC > NOF implica ACNO > PCNO, es decir, más tesorería y títulos líquidos que deuda financiera a corto.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa tiene NOF = 30.000 €, ACNO = 10.000 € y PCNO = 25.000 €. Su Capital Circulante es:",
+      "opciones": [
+        "65.000 €",
+        "45.000 €",
+        "15.000 €",
+        "5.000 €"
+      ],
+      "correcta": 2,
+      "explicacion": "CC = NOF + ACNO − PCNO = 30.000 + 10.000 − 25.000 = 15.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Según el balance, una empresa tiene existencias por 40.000 €, clientes por 60.000 € y proveedores por 70.000 €. Sus NOF de balance son:",
+      "opciones": [
+        "170.000 €",
+        "50.000 €",
+        "−30.000 €",
+        "30.000 €"
+      ],
+      "correcta": 3,
+      "explicacion": "NOF de balance = Existencias + Clientes − Proveedores = 40.000 + 60.000 − 70.000 = 30.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa tiene un AC de 500.000 € y un PC de 350.000 €. Su fondo de maniobra es:",
+      "opciones": [
+        "150.000 €",
+        "850.000 €",
+        "−150.000 €",
+        "1,43 €"
+      ],
+      "correcta": 0,
+      "explicacion": "FM = CC = AC − PC = 500.000 − 350.000 = 150.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Si una empresa tiene una financiación permanente de 800.000 € y un activo no corriente de 650.000 €, su fondo de maniobra es:",
+      "opciones": [
+        "1.450.000 €",
+        "150.000 €",
+        "−150.000 €",
+        "650.000 €"
+      ],
+      "correcta": 1,
+      "explicacion": "FM = FP − ANC = 800.000 − 650.000 = 150.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Por qué interesa la previsión de NOF más que su valor de balance?",
+      "opciones": [
+        "Porque el balance no recoge las existencias",
+        "Porque la previsión siempre es menor que el dato contable",
+        "Porque interesa estimar las inversiones y la financiación operativa necesarias para la óptima continuidad del ciclo",
+        "Porque las NOF de balance incluyen la deuda bancaria"
+      ],
+      "correcta": 2,
+      "explicacion": "El balance da las NOF en un momento concreto; lo relevante es estimar las NOF mínimas o necesarias de explotación para la óptima continuidad del ciclo operativo.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "En una empresa transformadora, la previsión de existencias de materias primas se calcula como:",
+      "opciones": [
+        "(Ventas año / 360) × plazo de cobro",
+        "(Coste de ventas año / 360) × plazo de almacenamiento de PT",
+        "(Compras año / 360) × plazo de pago",
+        "(Consumo de MP año / 360) × plazo de almacenamiento de MP"
+      ],
+      "correcta": 3,
+      "explicacion": "MPprev = (consumo de MP año / 360) × periodo de almacenamiento de MP.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "La previsión de productos en curso se calcula a partir de:",
+      "opciones": [
+        "El coste de producción anual y el periodo de fabricación",
+        "Las ventas anuales y el periodo de fabricación",
+        "El consumo de materias primas y el plazo de venta",
+        "Las compras anuales y el periodo de pago"
+      ],
+      "correcta": 0,
+      "explicacion": "PCprev = (coste de producción año / 360) × periodo de fabricación.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "La previsión de productos terminados se valora a partir de:",
+      "opciones": [
+        "Las ventas anuales a precio de venta",
+        "El coste de ventas anual y su periodo de almacenamiento",
+        "Las compras anuales y el plazo de pago",
+        "El consumo de materias primas y el plazo de fabricación"
+      ],
+      "correcta": 1,
+      "explicacion": "PTprev = (coste de ventas año / 360) × periodo de almacenamiento de PT.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Con qué magnitud anual se calcula la previsión del saldo de clientes?",
+      "opciones": [
+        "Coste de ventas",
+        "Compras",
+        "Ventas",
+        "Producción a coste"
+      ],
+      "correcta": 2,
+      "explicacion": "CLIprev = (ventas año / 360) × periodo de cobro: los clientes se valoran a precio de venta.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa prevé un consumo anual de materias primas de 72.000 € y un plazo de almacenamiento de 20 días (año de 360 días). La previsión de MP es:",
+      "opciones": [
+        "4.000 €",
+        "3.600 €",
+        "2.000 €",
+        "7.200 €"
+      ],
+      "correcta": 0,
+      "explicacion": "MPprev = 72.000/360 × 20 = 200 × 20 = 4.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Con unas ventas previstas de 180.000 € y un plazo de cobro de 40 días (año de 360 días), la previsión de clientes es:",
+      "opciones": [
+        "18.000 €",
+        "20.000 €",
+        "4.500 €",
+        "22.500 €"
+      ],
+      "correcta": 1,
+      "explicacion": "CLIprev = 180.000/360 × 40 = 500 × 40 = 20.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Con unas compras previstas de 90.000 € y un plazo de pago de 60 días (año de 360 días), la previsión de proveedores es:",
+      "opciones": [
+        "7.500 €",
+        "9.000 €",
+        "15.000 €",
+        "1.500 €"
+      ],
+      "correcta": 2,
+      "explicacion": "PROVprev = 90.000/360 × 60 = 250 × 60 = 15.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa con un coste de producción anual de 144.000 € y un periodo de fabricación de 5 días (año de 360 días) prevé unos productos en curso de:",
+      "opciones": [
+        "7.200 €",
+        "1.440 €",
+        "2.880 €",
+        "2.000 €"
+      ],
+      "correcta": 3,
+      "explicacion": "PCprev = 144.000/360 × 5 = 400 × 5 = 2.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa comercial prevé un coste de ventas de 108.000 €, ventas de 144.000 € y compras de 108.000 €. Almacena 10 días, cobra a 30 y paga a 45 (año de 360 días). Su previsión de NOF es:",
+      "opciones": [
+        "1.500 €",
+        "15.000 €",
+        "−1.500 €",
+        "28.500 €"
+      ],
+      "correcta": 0,
+      "explicacion": "Existencias = 108.000/360 × 10 = 3.000; Clientes = 144.000/360 × 30 = 12.000; Proveedores = 108.000/360 × 45 = 13.500. NOF = 3.000 + 12.000 − 13.500 = 1.500 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa comercial tiene un coste de ventas de 200.000 € y aplica un margen del 25% sobre el coste de ventas. Sus ventas son:",
+      "opciones": [
+        "160.000 €",
+        "250.000 €",
+        "225.000 €",
+        "266.667 €"
+      ],
+      "correcta": 1,
+      "explicacion": "Ventas = coste de ventas × 1,25 = 200.000 × 1,25 = 250.000 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Cómo afecta a la previsión de NOF un aumento del plazo de pago a proveedores, sin cambiar lo demás?",
+      "opciones": [
+        "Aumenta las NOF porque aumenta el ACO",
+        "No afecta a las NOF, solo al capital circulante",
+        "Disminuye las NOF porque aumenta la financiación operativa",
+        "Aumenta el PMMe y por tanto las NOF"
+      ],
+      "correcta": 2,
+      "explicacion": "Más plazo de pago supone más saldo de proveedores (PCO) y, por tanto, menos NOF.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa con ventas anuales de 360.000 € amplía su plazo de cobro de 30 a 45 días (año de 360 días). Manteniendo lo demás, sus NOF:",
+      "opciones": [
+        "Disminuyen en 15.000 €",
+        "Aumentan en 45.000 €",
+        "No varían",
+        "Aumentan en 15.000 €"
+      ],
+      "correcta": 3,
+      "explicacion": "Las ventas diarias son 1.000 €; 15 días más de cobro suponen 15.000 € más de clientes y, por tanto, de NOF.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa con compras anuales de 180.000 € consigue pasar de pagar a 30 días a pagar a 60 días (año de 360 días). Manteniendo lo demás, sus NOF:",
+      "opciones": [
+        "Disminuyen en 15.000 €",
+        "Aumentan en 15.000 €",
+        "Disminuyen en 30.000 €",
+        "No varían"
+      ],
+      "correcta": 0,
+      "explicacion": "Las compras diarias son 500 €; 30 días más de pago suponen 15.000 € más de proveedores, lo que reduce las NOF en esa cantidad.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Manteniendo constantes todos los plazos del ciclo, un aumento del volumen de ventas en una empresa comercial con NOF positivas:",
+      "opciones": [
+        "Reduce las NOF porque se cobra más",
+        "Aumenta las NOF porque aumentan los saldos operativos",
+        "No afecta a las NOF porque solo dependen de los plazos",
+        "Reduce el PMMe"
+      ],
+      "correcta": 1,
+      "explicacion": "Las NOF dependen tanto del volumen (ventas, compras) como de los plazos; con NOF positivas, más actividad con los mismos plazos implica más NOF.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué es la tesorería mínima operativa?",
+      "opciones": [
+        "El saldo de caja y bancos que figura en el balance a cierre",
+        "La tesorería sobrante invertida en títulos líquidos",
+        "El dinero mínimo indispensable en caja o cuenta corriente para el día a día de la empresa",
+        "La deuda bancaria a corto plazo necesaria para operar"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la tesorería estrictamente necesaria para la gestión eficiente del día a día, no el saldo de tesorería de balance en un momento concreto.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Si la tesorería operativa se estima en un 2% de unas ventas de 200.000 € y las NOF previstas son 7.500 €, el capital circulante necesario u operativo es:",
+      "opciones": [
+        "7.500 €",
+        "4.000 €",
+        "3.500 €",
+        "11.500 €"
+      ],
+      "correcta": 3,
+      "explicacion": "Tesorería operativa = 0,02 × 200.000 = 4.000 €; NOF + tesorería operativa = 7.500 + 4.000 = 11.500 €.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué recomienda el tema respecto al nivel de NOF?",
+      "opciones": [
+        "Trabajar con las NOF mínimas necesarias sin poner en peligro la continuidad del ciclo",
+        "Maximizar las NOF para garantizar la liquidez",
+        "Mantener siempre unas NOF iguales a cero",
+        "Financiar siempre las NOF con deuda a corto plazo"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo óptimo es trabajar con las NOF mínimas necesarias, reduciéndolas de forma eficiente sin poner en peligro la supervivencia de la empresa.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué caso típico presenta una previsión de NOF negativa?",
+      "opciones": [
+        "Una empresa transformadora con ciclo productivo muy largo",
+        "Una gran superficie comercial que paga a proveedores en un plazo superior al de almacenamiento más cobro",
+        "Una empresa que concede plazos de cobro largos a sus clientes",
+        "Una empresa con mucho stock y poca financiación de proveedores"
+      ],
+      "correcta": 1,
+      "explicacion": "En las grandes superficies el plazo de pago a proveedores supera al de almacenamiento más el de cobro, y la financiación operativa cubre la inversión operativa y sobra.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "El ratio corriente se define como:",
+      "opciones": [
+        "AC − PC",
+        "PC / AC",
+        "AC / PC",
+        "ACO / PCO"
+      ],
+      "correcta": 2,
+      "explicacion": "Ratio corriente (o circulante) = AC / PC; la diferencia AC − PC es el capital circulante.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa tiene un AC de 300.000 € y un PC de 200.000 €. Su ratio corriente es:",
+      "opciones": [
+        "0,67",
+        "100.000 €",
+        "2,5",
+        "1,5"
+      ],
+      "correcta": 3,
+      "explicacion": "Ratio corriente = AC / PC = 300.000 / 200.000 = 1,5.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Cuál es el principal problema de usar el capital circulante o el ratio corriente para diagnosticar la liquidez?",
+      "opciones": [
+        "Compara masas no homogéneas en el tiempo: activos con distinta liquidez y pasivos con distinta exigibilidad",
+        "Solo puede calcularse en empresas comerciales",
+        "No tiene en cuenta el activo no corriente",
+        "Siempre da valores negativos en empresas sanas"
+      ],
+      "correcta": 0,
+      "explicacion": "AC y PC no son homogéneos en cuanto al tiempo; por eso el diagnóstico de liquidez debe incluir el tiempo (los periodos de maduración).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Dos empresas tienen el mismo capital circulante positivo, pero A tiene stocks fuera de temporada y clientes fallidos y B no. Según el tema:",
+      "opciones": [
+        "Ambas tienen la misma situación de liquidez",
+        "A puede tener problemas de liquidez a pesar de tener CC > 0",
+        "B tiene peor liquidez por tener más stock vendible",
+        "El CC positivo garantiza la liquidez de ambas"
+      ],
+      "correcta": 1,
+      "explicacion": "Con el mismo CC la liquidez puede diferir: si los stocks no se venden o los clientes no pagan, A puede tener problemas de liquidez.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "El Periodo Medio de Maduración Económico (PMMe) es:",
+      "opciones": [
+        "El periodo de pago a proveedores",
+        "El PMMe menos el periodo de pago",
+        "El tiempo que se tarda en completar el ciclo operativo",
+        "El plazo de almacenamiento de las materias primas"
+      ],
+      "correcta": 2,
+      "explicacion": "El PMMe es el periodo de tiempo que se tarda en completar el ciclo operativo.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "El Periodo Medio de Maduración Financiero (PMMf) se calcula como:",
+      "opciones": [
+        "PMMe + periodo de pago a proveedores",
+        "Pa + Pf + Pv",
+        "Periodo de cobro − periodo de pago",
+        "PMMe − periodo de pago a proveedores"
+      ],
+      "correcta": 3,
+      "explicacion": "PMMf = PMMe − Pp (periodo de pago a proveedores).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "En una empresa transformadora, el PMMe es la suma de:",
+      "opciones": [
+        "Plazo de almacenamiento de MP, fabricación, venta y cobro",
+        "Plazo de fabricación, venta y pago",
+        "Plazo de cobro y pago",
+        "Plazo de almacenamiento de MP y pago"
+      ],
+      "correcta": 0,
+      "explicacion": "PMMe = Pa + Pf + Pv + Pc en una empresa transformadora.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa transformadora tiene Pa = 20, Pf = 10, Pv = 15, Pc = 45 y Pp = 60 días. ¿Cuáles son su PMMe y su PMMf?",
+      "opciones": [
+        "PMMe = 150; PMMf = 90",
+        "PMMe = 90; PMMf = 30",
+        "PMMe = 45; PMMf = −15",
+        "PMMe = 90; PMMf = 150"
+      ],
+      "correcta": 1,
+      "explicacion": "PMMe = 20 + 10 + 15 + 45 = 90 días; PMMf = 90 − 60 = 30 días.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa comercial vende a los 15 días de comprar, cobra al contado y paga a proveedores a 60 días. Su PMMf es:",
+      "opciones": [
+        "75 días",
+        "45 días",
+        "−45 días",
+        "15 días"
+      ],
+      "correcta": 2,
+      "explicacion": "PMMe = 15 + 0 = 15 días; PMMf = 15 − 60 = −45 días.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Qué implica un PMMf negativo en una empresa comercial?",
+      "opciones": [
+        "Que la empresa está necesariamente en desequilibrio financiero",
+        "Que el plazo de cobro supera al de pago",
+        "Que sus NOF deben ser positivas",
+        "Que puede tener CC y NOF negativos sin que sea un desequilibrio"
+      ],
+      "correcta": 3,
+      "explicacion": "Con PMMf negativo los proveedores financian incluso inversiones a largo plazo, y un CC o unas NOF negativos no suponen desequilibrio.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "¿Cómo afecta al PMMe y al PMMf un aumento del plazo de pago a proveedores?",
+      "opciones": [
+        "El PMMe no cambia y el PMMf disminuye",
+        "Ambos aumentan",
+        "Ambos disminuyen",
+        "El PMMe aumenta y el PMMf no cambia"
+      ],
+      "correcta": 0,
+      "explicacion": "El plazo de pago no forma parte del PMMe; como PMMf = PMMe − Pp, el PMMf disminuye.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "En el cálculo de los plazos a partir de datos contables, el plazo de fabricación (Pf) se obtiene como:",
+      "opciones": [
+        "Existencias medias de MP / (consumo anual / 360)",
+        "Existencias medias de productos en curso / (producción anual a coste / 360)",
+        "Saldo medio de clientes / (ventas / 360)",
+        "Existencias medias de PT / (coste de ventas / 360)"
+      ],
+      "correcta": 1,
+      "explicacion": "Pf = PC / (P/360), con PC las existencias medias de productos en curso y P la producción anual a precio de coste.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Una empresa tiene un saldo medio de clientes de 48.000 € y unas ventas anuales de 240.000 € (año de 360 días). Su plazo medio de cobro es:",
+      "opciones": [
+        "60 días",
+        "50 días",
+        "72 días",
+        "90 días"
+      ],
+      "correcta": 2,
+      "explicacion": "Pc = CLI / (V/360) = 48.000 / (240.000/360) = 48.000 / 666,67 = 72 días.",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "En una empresa transformadora en la que «la producción coincide con la venta», se cumple que:",
+      "opciones": [
+        "Las ventas son iguales a las compras",
+        "El consumo de MP es igual a las ventas",
+        "Las existencias de productos terminados son nulas",
+        "La producción a coste es igual al coste de ventas"
+      ],
+      "correcta": 3,
+      "explicacion": "Si se vende lo que se produce, la producción valorada a coste coincide con el coste de ventas (P = CV).",
+      "referencia": "Tema 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 1. Gestión financiera del circulante"
+    },
+    {
+      "pregunta": "Las ventas actuales de su empresa ascienden a 500.000 euros y se realizan al contado. El departamento comercial propone conceder 120 días de crédito porque con ello se espera incrementar las ventas en un 35%. Los costes de ventas son del 85% y la concesión de crédito implicaría un 2% de ventas impagadas. Si el coste medio de capital de su empresa es el 8%, nuestra respuesta al departamento comercial sería:",
+      "opciones": [
+        "El período de crédito de 120 días supera el periodo de crédito máximo.",
+        "La política no es deseable porque el incremento en beneficio neto es negativo.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 2,
+      "explicacion": "B0 = 75.000; B1 = 675.000 − 13.500 − 573.750 = 87.750, ΔB = 12.750; ΔC = 0,08·675.000·120/360 = 18.000, luego ΔBN = −5.250 < 0. El plazo máximo (ΔB = ΔC) sería 12.750·360/(0,08·675.000) = 85 días < 120.",
+      "referencia": "Test Tema 2, pregunta 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Las ventas de su empresa ascienden a 800.000 euros y se realizan al contado. Un estudio de mercado realizado por el departamento comercial concluye que si el plazo de aplazamiento de cobro fuese de 90 días el incremento esperado de las ventas sería del 20%. Los costes de ventas representan el 80% y no se espera que cambien con la concesión de crédito. Sin embargo, estimamos que la venta a crédito implica un riesgo de impago del 2%. Si el coste de capital de su empresa es del 10%.",
+      "opciones": [
+        "La tasa de incremento del beneficio esperado es mayor del 20%.",
+        "La tasa de incremento del beneficio esperado es menor del 20%.",
+        "La variación en beneficio neto es positiva."
+      ],
+      "correcta": 1,
+      "explicacion": "B0 = 160.000; B1 = 960.000 − 19.200 − 768.000 = 172.800, un aumento del 8% (< 20%). Además ΔC = 0,1·960.000·90/360 = 24.000 > ΔB = 12.800, así que el beneficio neto varía negativamente.",
+      "referencia": "Test Tema 2, pregunta 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Para la empresa del ejemplo previo:",
+      "opciones": [
+        "Para ese contexto, la tasa máxima de fallidos aceptable es del 0,83%",
+        "Para ese contexto, la tasa máxima de fallidos aceptable es mayor al 2%.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 0,
+      "explicacion": "Igualando ΔB = ΔC: 960.000·0,2 − f·960.000 − 160.000 = 24.000 → 32.000 − 960.000f = 24.000 → f = 0,83%.",
+      "referencia": "Test Tema 2, pregunta 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Las condiciones de venta de su empresa son «neto 60». Un nuevo cliente nos indica que quiere realizar un pedido por importe de 3000 euros. El coste del producto es el 80% del precio de venta. Solicitando a una empresa especializada la calificación del cliente, nos informan que su probabilidad de pago es del 70%. Si el coste de capital de su empresa es del 10%:",
+      "opciones": [
+        "La venta a crédito a ese cliente no interesa ya que su probabilidad de pago es mayor a la mínima requerida.",
+        "La venta a crédito a ese cliente sí interesa.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 2,
+      "explicacion": "VAN = −2.400 + 0,7·3.000/1,1^(60/360) ≈ −2.400 + 2.067 = −333 < 0, así que no interesa; pero la razón de a) es falsa: la probabilidad mínima es ≈ 81,3% y la del cliente (70%) es menor, no mayor.",
+      "referencia": "Test Tema 2, pregunta 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "El establecimiento de la política de crédito:",
+      "opciones": [
+        "Tradicionalmente poca preocupación, cada sector trabaja con unas prácticas habituales que no suelen analizarse y se aplican por costumbre.",
+        "Es necesario valorar el beneficio neto o, en el mismo sentido, el valor actual de los flujos de caja asociados a una política de crédito.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 2,
+      "explicacion": "El tema dice que tradicionalmente los plazos se aplicaban por costumbre del sector y que la política debe valorarse con el VAN o, de forma aproximada, con beneficios y costes (ΔB > ΔC).",
+      "referencia": "Test Tema 2, pregunta 5",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Si extendemos el periodo de crédito:",
+      "opciones": [
+        "Captaremos más ventas y por tanto interesará.",
+        "Generalmente implica captar más ventas, pero no necesariamente más beneficio neto.",
+        "No implicará más coste financiero si tenemos fondos propios para financiar la política de crédito."
+      ],
+      "correcta": 1,
+      "explicacion": "Más plazo suele traer más ventas, pero también más coste financiero e impagos; solo interesa si ΔB > ΔC. Los fondos propios también tienen coste (se recoge en k).",
+      "referencia": "Test Tema 2, pregunta 6",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "La venta a crédito:",
+      "opciones": [
+        "Un efecto negativo de la venta a crédito es el riesgo de impago.",
+        "Un efecto beneficioso de la venta a crédito es que aumentan las NOF.",
+        "Ninguna de las anteriores afirmaciones es cierta."
+      ],
+      "correcta": 0,
+      "explicacion": "Las desventajas son el cobro diferido y el riesgo de impago. Que aumenten las NOF supone más inversión que financiar, no un beneficio.",
+      "referencia": "Test Tema 2, pregunta 7",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Su empresa ofrece descuentos por pronto pago:",
+      "opciones": [
+        "Si su cliente al término del periodo de descuento no dispone de fondos, puede no aceptar el pronto pago y no soportar el coste «r».",
+        "Su cliente pagará en el periodo de descuento si su coste medio de capital es menor que «r».",
+        "Las dos afirmaciones anteriores son ciertas."
+      ],
+      "correcta": 1,
+      "explicacion": "El cliente acepta el descuento si k < r. No aceptar el pronto pago es justo lo que le hace soportar el coste r del aplazamiento, así que a) es falsa.",
+      "referencia": "Test Tema 2, pregunta 8",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Si nuestra empresa ofrece descuentos por pronto pago en las ventas a crédito:",
+      "opciones": [
+        "La financiación operativa que ofrecemos a los clientes tiene coste.",
+        "A los clientes que tienen un coste medio de capital menor que «r» no les interesa la financiación operativa que les ofrecemos.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 2,
+      "explicacion": "Con descuento, aplazar el pago cuesta r; los clientes con k < r prefieren pagar con descuento, es decir, no les interesa nuestra financiación.",
+      "referencia": "Test Tema 2, pregunta 9",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "El análisis del crédito:",
+      "opciones": [
+        "Las asociaciones de gestores del crédito reúnen a los responsables de crédito de compañías de un mismo sector e intercambian información sobre clientes morosos.",
+        "Las entidades financieras son la principal fuente de información sobre morosidad y tienen obligación de suministrarla.",
+        "Ninguna de las afirmaciones es cierta."
+      ],
+      "correcta": 0,
+      "explicacion": "a) reproduce el tema. Las entidades financieras tienen mucha información, pero con restricciones para suministrarla.",
+      "referencia": "Test Tema 2, pregunta 10",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "El test de las 5 Cs del crédito es un procedimiento para clasificar a los clientes según su solvencia estimada, sin embargo, no es adecuado para la estimación de la probabilidad de pago del cliente por ser altamente subjetivo.",
+        "Las empresas especializadas en calificación de solvencia y las entidades financieras tienen herramientas estadísticas de estimación de la probabilidad de pago.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 2,
+      "explicacion": "Las 5 Cs sirven para clasificar a los clientes, pero son subjetivas para estimar p. El credit scoring (estadístico) lo aplican prestamistas y empresas especializadas.",
+      "referencia": "Test Tema 2, pregunta 11",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Mediante el ratio Periodo Medio de Cobro (PMC) obtenemos el porcentaje de clientes retrasados en sus pagos.",
+        "Lo más habitual es que el inicio del cómputo del crédito comercial sea la fecha de factura.",
+        "Si la diferencia entre el periodo de crédito ofrecido por la empresa y el ratio PMC es muy pequeña, es indicativo de que soportamos una elevada flotación."
+      ],
+      "correcta": 1,
+      "explicacion": "El tema señala la fecha de factura como inicio más habitual. El PMC da días, no porcentajes (eso lo da la antigüedad del saldo), y una diferencia pequeña indica poca flotación.",
+      "referencia": "Test Tema 2, pregunta 12",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Denominamos periodo de flotación al tiempo desde la fecha factura hasta el cobro real",
+        "Solo esta afirmación es cierta: El credit scoring es un procedimiento para agrupar los clientes según su solvencia estimada, sin embargo, no es adecuado para estimar la probabilidad de cobro por ser altamente subjetivo",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 2,
+      "explicacion": "Las dos son falsas: la flotación va del vencimiento al cobro real, y lo subjetivo es el test de las 5 Cs, no el credit scoring, que es estadístico.",
+      "referencia": "Test Tema 2, pregunta 13",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Denominamos periodo de flotación al tiempo desde que se realiza la venta hasta que efectivamente se cobra",
+        "Solo esta afirmación es cierta: Su cliente pagará en el periodo de descuento si su coste medio de capital es menor que «r».",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "El tiempo desde la venta hasta el cobro incluye el suministro y los días de crédito, no solo la flotación. Que pague en el periodo de descuento si k < r es cierto.",
+      "referencia": "Test Tema 2, pregunta 14",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Denominamos periodo de flotación al tiempo desde el vencimiento hasta que efectivamente se cobra",
+        "Solo esta afirmación es cierta: Pagaré comercial, letra de cambio y cheque son los documentos de pago aplazado en la actividad comercial",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 0,
+      "explicacion": "En el esquema del tema la flotación va del vencimiento al cobro real. El cheque es un documento de pago a la vista, no aplazado.",
+      "referencia": "Test Tema 2, pregunta 15",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Su cliente no pagará en el periodo de descuento si su coste medio de capital es mayor que «r» (coste del aplazamiento)",
+        "Solo esta afirmación es cierta: Pagaré comercial, letra de cambio y cheque son los documentos de pago a la vista en la actividad comercial que pueden ser endosados.",
+        "Las dos afirmaciones son ciertas",
+        "Ninguna afirmación es cierta"
+      ],
+      "correcta": 0,
+      "explicacion": "Si k > r, la financiación que le damos es más barata y el cliente aplaza el pago. Pagaré y letra son de pago aplazado; solo el cheque es a la vista.",
+      "referencia": "Test Tema 2, pregunta 16",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2 · Test"
+    },
+    {
+      "pregunta": "Según el tema, ¿de qué formas puede una empresa cobrar sus ventas?",
+      "opciones": [
+        "Con cobro anticipado, al contado o a crédito",
+        "Solo al contado o a crédito con descuento",
+        "Al contado, por factoring o por confirming",
+        "A crédito, con letra o con transferencia"
+      ],
+      "correcta": 0,
+      "explicacion": "El tema distingue tres formas: cobro anticipado, al contado y a crédito.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cuál es la principal ventaja de vender a crédito según el tema?",
+      "opciones": [
+        "Reducir el riesgo de impago de los clientes",
+        "Vender más, porque al cliente le conviene pagar tarde",
+        "Disminuir la inversión en circulante",
+        "Cobrar antes que con la venta al contado"
+      ],
+      "correcta": 1,
+      "explicacion": "Para el cliente es mejor pagar tarde, así que el crédito permite captar más ventas y más flujos de caja.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué dos desventajas de vender a crédito señala el tema?",
+      "opciones": [
+        "Menores ventas y mayores costes de producción",
+        "Más existencias y más deudas con proveedores",
+        "El flujo de caja se recibe en una fecha futura y hay riesgo de impago",
+        "Mayor coste de ventas y menor margen unitario"
+      ],
+      "correcta": 2,
+      "explicacion": "El cobro futuro tiene coste de oportunidad (valor del dinero en el tiempo) y además el flujo es incierto por el impago.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué criterio debe guiar la decisión sobre una política de crédito?",
+      "opciones": [
+        "Maximizar el volumen de ventas",
+        "Minimizar el saldo de clientes",
+        "Igualar el plazo al que aplica el sector",
+        "Maximizar el VAN de los flujos de caja"
+      ],
+      "correcta": 3,
+      "explicacion": "Hay que valorar los flujos de caja y decidir con el criterio de maximizar el VAN.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Valorar bien una política de crédito exige medir su efecto en tres variables. ¿Cuáles?",
+      "opciones": [
+        "Ventas (flujos), riesgo (probabilidad) y tiempo (fecha de cobro)",
+        "Ventas, existencias y proveedores",
+        "Coste de ventas, impuestos y amortizaciones",
+        "Precio, margen y número de clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "El VAN recoge el efecto en las ventas, en el riesgo asociado a los flujos y en el momento de cobro.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Con la aproximación de beneficios y costes, una política de crédito es aceptable cuando:",
+      "opciones": [
+        "ΔB < ΔC",
+        "ΔB > ΔC",
+        "ΔB = 0",
+        "ΔC = 0"
+      ],
+      "correcta": 1,
+      "explicacion": "El aumento de beneficio por vender más, descontados los impagados, debe superar el aumento del coste financiero (equivale a ΔVAN > 0).",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Una empresa vende 720.000 € al año con 60 días de crédito. ¿Cuáles son los fondos promedio invertidos en clientes?",
+      "opciones": [
+        "60.000 €",
+        "240.000 €",
+        "120.000 €",
+        "43.200 €"
+      ],
+      "correcta": 2,
+      "explicacion": "720.000 · 60/360 = 120.000 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Con ventas de 720.000 €, 60 días de cobro y un coste de capital del 8%, ¿cuál es el coste financiero de clientes?",
+      "opciones": [
+        "57.600 €",
+        "4.800 €",
+        "19.200 €",
+        "9.600 €"
+      ],
+      "correcta": 3,
+      "explicacion": "C = k · S · d/360 = 0,08 · 720.000 · 60/360 = 9.600 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En la nomenclatura del tema, ¿qué representa «f»?",
+      "opciones": [
+        "El porcentaje de ventas impagadas al vencimiento",
+        "El porcentaje de coste de las ventas",
+        "El porcentaje de descuento por pronto pago",
+        "La proporción de ventas cobradas con descuento"
+      ],
+      "correcta": 0,
+      "explicacion": "f es la tasa de fallidos y F = fS el importe impagado; el coste de ventas es v, el descuento x y la proporción con descuento q.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Una empresa vende 400.000 € al contado. Con 30 días de crédito las ventas subirían un 20%, con un coste de ventas del 75% y un 3% de impagados. ¿Cuánto vale ΔB?",
+      "opciones": [
+        "20.000 €",
+        "5.600 €",
+        "14.400 €",
+        "-4.400 €"
+      ],
+      "correcta": 1,
+      "explicacion": "B0 = 400.000 − 300.000 = 100.000; B1 = 480.000 − 14.400 − 360.000 = 105.600; ΔB = 5.600 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Siguiendo el caso anterior (ΔB = 5.600 €, ventas nuevas de 480.000 € a 30 días, antes al contado), si k = 12%, ¿qué conclusión se obtiene?",
+      "opciones": [
+        "ΔBN = −800 €; no conviene",
+        "ΔBN = −5.600 €; no conviene",
+        "ΔBN = 800 €; conviene la política",
+        "ΔBN = 5.600 €; conviene la política"
+      ],
+      "correcta": 2,
+      "explicacion": "ΔC = 0,12 · 480.000 · 30/360 = 4.800 (C0 = 0); ΔBN = 5.600 − 4.800 = 800 > 0.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si una política de crédito genera ΔB = 12.000 € con ventas nuevas de 600.000 € y k = 10% (antes se vendía al contado), ¿cuál es el plazo máximo de crédito aceptable?",
+      "opciones": [
+        "60 días",
+        "90 días",
+        "120 días",
+        "72 días"
+      ],
+      "correcta": 3,
+      "explicacion": "ΔB = ΔC → 12.000 = 0,10 · 600.000 · d/360 → d = 72 días.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Con un descuento por pronto pago x que aceptan clientes con una proporción q de las ventas S, los ingresos netos son:",
+      "opciones": [
+        "S − qSx",
+        "S(1 − x)",
+        "S − (1 − q)Sx",
+        "qS(1 − x)"
+      ],
+      "correcta": 0,
+      "explicacion": "qS(1 − x) + (1 − q)S = S − qSx.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En una política con descuento por pronto pago, el coste por impagados se calcula como:",
+      "opciones": [
+        "fS",
+        "f(1 − q)S",
+        "fqS",
+        "f(1 − x)S"
+      ],
+      "correcta": 1,
+      "explicacion": "La tasa de fallidos solo se aplica a las ventas aplazadas, (1 − q)S.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si el pronto pago es al contado, ¿cuál es el coste financiero de clientes?",
+      "opciones": [
+        "k · S · d/360",
+        "k · qS · d/360",
+        "k · (1 − q)S · d/360",
+        "k · S(1 − x) · d/360"
+      ],
+      "correcta": 2,
+      "explicacion": "La parte q se cobra en el momento 0; solo la parte (1 − q) queda invertida d días.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si el descuento se aplica al pago hasta el día y, el coste financiero de clientes es:",
+      "opciones": [
+        "k[qS · y/360 + (1 − q)S(1 − x) · d/360]",
+        "k[S · d/360 − qSx]",
+        "k(1 − q)S · (d − y)/360",
+        "k[qS(1 − x) · y/360 + (1 − q)S · d/360]"
+      ],
+      "correcta": 3,
+      "explicacion": "La parte q se cobra el día y minorada por el descuento; la parte (1 − q) se cobra íntegra el día d.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué significan unas condiciones de venta «2/10 neto 60»?",
+      "opciones": [
+        "2% de descuento si se paga hasta el día 10; si no, importe íntegro el día 60",
+        "10% de descuento si se paga en 2 días; si no, pago a 60 días",
+        "Pago en 2 plazos, a 10 y 60 días",
+        "2% de recargo si se paga después del día 10, con límite el día 60"
+      ],
+      "correcta": 0,
+      "explicacion": "El formato es «x/y neto d»: x% de descuento hasta el día y, o el importe completo el día d.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cuál es el coste anual aproximado (r) de no aceptar el descuento con condiciones «1/10 neto 40»?",
+      "opciones": [
+        "9,1%",
+        "12,1%",
+        "1,0%",
+        "36,4%"
+      ],
+      "correcta": 1,
+      "explicacion": "r = x/(1 − x) · 360/(d − y) = 0,01/0,99 · 360/30 ≈ 12,1%.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Con condiciones «2/3 neto 90», r ≈ 8,4%. Un cliente con un coste de capital del 10%:",
+      "opciones": [
+        "Aceptará el descuento y pagará el día 3",
+        "Pagará al contado sin descuento",
+        "Pagará el día 90, sin aceptar el descuento",
+        "Le es indiferente porque k > r"
+      ],
+      "correcta": 2,
+      "explicacion": "Si k > r, la financiación que le ofrecemos es más barata que la suya y prefiere aplazar el pago.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué clientes aceptarán el descuento por pronto pago?",
+      "opciones": [
+        "Los que tienen un coste de capital mayor que r",
+        "Los que tienen más volumen de compras",
+        "Los que tienen peor calificación crediticia",
+        "Los que tienen un coste de capital menor que r"
+      ],
+      "correcta": 3,
+      "explicacion": "Si k < r, aplazar le cuesta más que su financiación alternativa y prefiere pagar con descuento.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cómo se estima q en una política de descuento por pronto pago?",
+      "opciones": [
+        "Como la proporción de ventas de clientes con k < r",
+        "Como el porcentaje de descuento ofrecido",
+        "Como la tasa de fallidos de las ventas aplazadas",
+        "Como el cociente entre y y d"
+      ],
+      "correcta": 0,
+      "explicacion": "Primero se estima r y después qué parte de las ventas corresponde a clientes con k < r.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si la empresa aumenta el porcentaje de descuento x, sin cambiar y ni d, ¿qué ocurre previsiblemente?",
+      "opciones": [
+        "r baja y menos clientes aceptan el descuento",
+        "r sube y más clientes aceptan el descuento (q aumenta)",
+        "r no cambia porque solo depende de los días",
+        "q baja porque aumentan los impagados"
+      ],
+      "correcta": 1,
+      "explicacion": "r crece con x/(1 − x); con un r mayor, más clientes cumplen k < r.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si, con el mismo descuento, se acorta la diferencia d − y, el coste r de no aceptar el descuento:",
+      "opciones": [
+        "Disminuye",
+        "No varía",
+        "Aumenta",
+        "Se hace igual a x"
+      ],
+      "correcta": 2,
+      "explicacion": "r = x/(1 − x) · 360/(d − y): al dividir entre menos días, la tasa anual sube.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Ventas a crédito de 360.000 € cobradas en dos pagos iguales a 30 y 60 días, con k = 12%. ¿Cuál es el coste financiero?",
+      "opciones": [
+        "10.800 €",
+        "3.600 €",
+        "7.200 €",
+        "5.400 €"
+      ],
+      "correcta": 3,
+      "explicacion": "180.000 · 30/360 · 0,12 + 180.000 · 60/360 · 0,12 = 1.800 + 3.600 = 5.400 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Ventas de 500.000 €, de las que el 30% acepta un descuento del 2%. ¿Cuál es el importe de los descuentos?",
+      "opciones": [
+        "3.000 €",
+        "10.000 €",
+        "7.000 €",
+        "1.500 €"
+      ],
+      "correcta": 0,
+      "explicacion": "Dto = S · q · x = 500.000 · 0,3 · 0,02 = 3.000 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Ventas de 500.000 €, el 30% con pronto pago y una tasa de fallidos del 2% sobre las ventas aplazadas. ¿Cuál es el importe de los impagados?",
+      "opciones": [
+        "10.000 €",
+        "7.000 €",
+        "3.000 €",
+        "9.800 €"
+      ],
+      "correcta": 1,
+      "explicacion": "F = f(1 − q)S = 0,02 · 0,7 · 500.000 = 7.000 €.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué justifica el albarán firmado por el cliente?",
+      "opciones": [
+        "El importe y las condiciones de pago",
+        "La promesa de pago en una fecha futura",
+        "La entrega de la mercancía, con el detalle de los productos",
+        "La orden de pago a la vista contra su banco"
+      ],
+      "correcta": 2,
+      "explicacion": "El albarán justifica la entrega y su fecha; el importe y las condiciones de pago van en la factura.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Si la factura se envía después de la mercancía, ¿qué hay que vigilar?",
+      "opciones": [
+        "Que el albarán no lleve fecha",
+        "Que el cliente acepte la letra",
+        "Que la factura sea un título ejecutivo",
+        "El inicio del cómputo de los días de cobro, porque la fecha de factura es posterior a la entrega"
+      ],
+      "correcta": 3,
+      "explicacion": "La fecha de factura no coincide con la entrega, y eso afecta al día desde el que se cuentan los días de crédito.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En un pagaré comercial, ¿quién es el emisor y quién el beneficiario?",
+      "opciones": [
+        "Emisor: el cliente; beneficiario: el proveedor",
+        "Emisor: el proveedor; beneficiario: el cliente",
+        "Emisor: el banco; beneficiario: el cliente",
+        "Emisor: el proveedor; beneficiario: su banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Tras recibir la mercancía, el cliente emite el pagaré prometiendo pagar al proveedor un importe en una fecha pactada.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cuál de estos es un requisito formal para que un pagaré sea título ejecutivo?",
+      "opciones": [
+        "Que sea al portador",
+        "Que incluya la denominación «PAGARÉ» en el documento",
+        "Que la firma pueda ser mecánica",
+        "Que lo emita siempre el banco del proveedor"
+      ],
+      "correcta": 1,
+      "explicacion": "Hace falta la denominación expresa; no se admite al portador y la firma debe ser manual.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cómo funciona la letra de cambio?",
+      "opciones": [
+        "La emite el cliente como promesa de pago",
+        "Es una orden de pago a la vista que emite el cliente",
+        "La emite el proveedor como orden de pago y el cliente reconoce la deuda «aceptándola»",
+        "La emite el banco y la endosa el proveedor"
+      ],
+      "correcta": 2,
+      "explicacion": "El proveedor emite la letra y el cliente la acepta y firma, reconociendo la obligación de pago.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Por qué la letra de cambio ha caído en desuso?",
+      "opciones": [
+        "Porque no es un título ejecutivo",
+        "Porque solo puede emitirla el cliente",
+        "Porque la ley la prohibió en las ventas comerciales",
+        "Por el engorro del papel timbrado, que tiene un coste, y del proceso de aceptación"
+      ],
+      "correcta": 3,
+      "explicacion": "Su manejo es costoso en papel timbrado y en tiempo de aceptación, y ha quedado relegada a algunos sectores.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué caracteriza al cheque frente al pagaré y la letra?",
+      "opciones": [
+        "Es una orden de pago a la vista y se emite en el vencimiento, no antes",
+        "Es un documento de pago aplazado que se emite antes del vencimiento",
+        "No es un título ejecutivo",
+        "Lo emite el proveedor y lo acepta el cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "El cheque es a la vista y se emite al vencimiento; pagaré y letra son de pago aplazado. Los tres son títulos ejecutivos según la Ley Cambiaria y del Cheque.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Un potencial cliente no quiere facilitar sus estados financieros auditados. Según el tema, esto es:",
+      "opciones": [
+        "Irrelevante, porque basta con su formulario",
+        "Una «mala señal» sobre su solvencia",
+        "Habitual y no afecta a la decisión",
+        "Motivo para aplicar el descuento por pronto pago"
+      ],
+      "correcta": 1,
+      "explicacion": "Que no estén auditados o que no haya voluntad de facilitarlos se considera una mala señal.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Por qué hay que completar la información que suministra el propio cliente?",
+      "opciones": [
+        "Porque siempre es falsa",
+        "Porque la ley obliga a contrastarla con el banco",
+        "Porque puede estar sesgada",
+        "Porque no incluye su historial de ventas"
+      ],
+      "correcta": 2,
+      "explicacion": "La información del propio cliente puede estar sesgada, así que se completa con otras fuentes (registros, proveedores, bancos, empresas de calificación).",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué ocurre con la información de las entidades financieras sobre un cliente?",
+      "opciones": [
+        "Tienen poca información y no es útil",
+        "Están obligadas a darla a cualquier proveedor",
+        "Solo informan sobre clientes particulares",
+        "Tienen mucha información, pero con restricciones para suministrarla"
+      ],
+      "correcta": 3,
+      "explicacion": "Se les puede pedir, por ejemplo, listados de efectos devueltos o si aceptarían papel del cliente al descuento.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En el test de las 5 Cs, el «Carácter» se refiere a:",
+      "opciones": [
+        "La honestidad, puntualidad y trayectoria de buen pagador del cliente",
+        "Los activos que aporta como garantía",
+        "Su activo, deudas y liquidez",
+        "Las condiciones de la economía y del sector"
+      ],
+      "correcta": 0,
+      "explicacion": "El carácter se valora con el historial de pagos e información de proveedores, bancos o compañías de calificación.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En el test de las 5 Cs, el «Colateral» corresponde a:",
+      "opciones": [
+        "El crecimiento previsto del cliente",
+        "Los activos del cliente que sirven como garantía",
+        "El entorno competitivo del sector",
+        "La puntualidad en pagos anteriores"
+      ],
+      "correcta": 1,
+      "explicacion": "Colateral = activos como garantía; capacidad = posibilidad de pago futuro; condiciones = entorno.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Cuál es la principal limitación del test de las 5 Cs?",
+      "opciones": [
+        "Requiere una gran muestra de antiguos clientes",
+        "Solo se aplica a clientes particulares",
+        "Es demasiado subjetivo para estimar la probabilidad de pago",
+        "No permite clasificar a los clientes por riesgo"
+      ],
+      "correcta": 2,
+      "explicacion": "Sirve para clasificar o descartar clientes muy arriesgados, pero asignar una p a cada combinación de F y D es subjetivo.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿En qué se basa el método de credit scoring más común?",
+      "opciones": [
+        "En la opinión del departamento comercial",
+        "En el test de las 5 Cs",
+        "En el ratio PMC del cliente",
+        "En el análisis discriminante con datos de una gran muestra de antiguos clientes"
+      ],
+      "correcta": 3,
+      "explicacion": "El scoring estima con base estadística C = W1X1 + … + WnXn y lo relaciona con la probabilidad de pago.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Pedido con N = 2.000 €, coste C = 1.500 €, p = 90%, cobro a 360 días y k = 10%. ¿Cuál es el VAN de conceder el crédito?",
+      "opciones": [
+        "≈ 136 €; se concede",
+        "≈ 300 €; se concede",
+        "≈ −136 €; no se concede",
+        "≈ 500 €; se concede"
+      ],
+      "correcta": 0,
+      "explicacion": "VAN = −1.500 + 0,9 · 2.000/1,1 = −1.500 + 1.636,4 ≈ 136,4 > 0.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Con N = 2.000 €, C = 1.500 €, cobro a 360 días y k = 10%, ¿cuál es la probabilidad mínima de pago para conceder el crédito?",
+      "opciones": [
+        "75%",
+        "82,5%",
+        "90%",
+        "68,2%"
+      ],
+      "correcta": 1,
+      "explicacion": "VAN = 0 → p = C(1 + k)^(d/360)/N = 1.500 · 1,1/2.000 = 82,5%.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En el árbol de decisión de crédito con condiciones «x/y neto d», la probabilidad de cobro p se aplica a:",
+      "opciones": [
+        "Todas las ventas, incluidas las de pronto pago",
+        "Solo a la parte cobrada con descuento",
+        "Solo al cobro aplazado del día d, de la parte (1 − q)",
+        "Al coste de la venta C"
+      ],
+      "correcta": 2,
+      "explicacion": "VAN(sí) = −C + qN(1 − x)/(1 + k)^(y/360) + (1 − q)pN/(1 + k)^(d/360): el riesgo afecta al cobro aplazado.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Una empresa tiene un saldo medio de clientes de 150.000 € y ventas anuales de 900.000 €. ¿Cuál es su PMC?",
+      "opciones": [
+        "30 días",
+        "90 días",
+        "6 días",
+        "60 días"
+      ],
+      "correcta": 3,
+      "explicacion": "PMC = 150.000 · 360/900.000 = 60 días.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿Qué precaución hay que tener al calcular el ratio PMC?",
+      "opciones": [
+        "Calcularlo en un periodo de ventas estables, porque si no el resultado puede salir sesgado",
+        "Usar siempre las ventas al contado",
+        "Incluir solo los clientes morosos",
+        "Restar la flotación del saldo de clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "Con ventas inestables el saldo medio no representa bien las ventas diarias y el PMC sale sesgado.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Saldo de clientes de 200.000 €: 120.000 con 0-1 mes, 60.000 con 1-2 meses, 15.000 con 2-3 meses y 5.000 con más de 3 meses. Si d = 60 días, ¿qué porcentaje está retrasado?",
+      "opciones": [
+        "2,5%",
+        "10%",
+        "40%",
+        "7,5%"
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que supera los 2 meses está retrasado: (15.000 + 5.000)/200.000 = 10%.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "¿De qué depende principalmente la flotación en el cobro?",
+      "opciones": [
+        "Del número de días de crédito concedidos",
+        "Del coste de capital de la empresa",
+        "Del instrumento de cobro, la política bancaria de valoración y la eficiencia del departamento de cobro",
+        "De la tasa de descuento por pronto pago"
+      ],
+      "correcta": 2,
+      "explicacion": "Los retrasos respecto al vencimiento se deben al instrumento (p. ej., cheques), a la valoración bancaria, a ineficiencias internas o a la impuntualidad.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Ante un impago, ¿cuál es el primer paso del esfuerzo de cobro según el tema?",
+      "opciones": [
+        "Interponer un recurso legal",
+        "Cortar el suministro",
+        "Encargarlo a una empresa de gestión de morosos",
+        "Comprobar que el cliente tiene la factura y está conforme"
+      ],
+      "correcta": 3,
+      "explicacion": "Primero se comprueba la factura y la conformidad; después se negocia, se corta el suministro, se insiste y, en último término, se reclama por vía legal.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Documentos de cobro: 10.000 € a 30 días y 20.000 € a 90 días. ¿Cuál es el plazo medio de cobro previsto?",
+      "opciones": [
+        "70 días",
+        "60 días",
+        "50 días",
+        "80 días"
+      ],
+      "correcta": 0,
+      "explicacion": "Σ(I·P)/ΣI = (300.000 + 1.800.000)/30.000 = 70 días.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "En el ciclo de una venta a crédito, ¿qué se entiende por flotación?",
+      "opciones": [
+        "El tiempo desde el pedido hasta la entrega de la mercancía",
+        "El tiempo desde el vencimiento hasta que el dinero está efectivamente disponible",
+        "Los días de crédito contados desde la fecha de factura",
+        "El tiempo desde la entrega hasta la emisión de la factura"
+      ],
+      "correcta": 1,
+      "explicacion": "La fecha de vencimiento no suele coincidir con el cobro real; esa diferencia es la flotación.",
+      "referencia": "Tema 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 2. Gestión de clientes"
+    },
+    {
+      "pregunta": "Según el modelo de Miller y Orr:",
+      "opciones": [
+        "Se considera que hay exceso de tesorería cuando se toca o sobrepasa el límite superior H, entonces se deberían vender títulos líquidos hasta volver a Z.",
+        "Los límites H y Z se determinan subjetivamente por la experiencia o aversión al riesgo del tesorero.",
+        "Los límites H y Z se determinan a partir de un procedimiento de minimización de las funciones de costes de oportunidad y transacción."
+      ],
+      "correcta": 2,
+      "explicacion": "Z y H se obtienen minimizando costes de oportunidad y transacción (suponiendo FNC normales). Ante exceso se compran títulos, no se venden, y lo que se fija subjetivamente es L.",
+      "referencia": "Test Tema 3, pregunta 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "En la política de control límite de Miller y Orr:",
+      "opciones": [
+        "Cuanto mayor sea el coste de oportunidad menor será la tesorería y menor la fluctuación permitida con el límite de control H.",
+        "Cuanto mayor sea el coste de transacción mayor será tesorería y menor el límite de control H.",
+        "Cuanto mayor sea la volatilidad de los flujos de caja mayor será la tesorería y menor límite de control H."
+      ],
+      "correcta": 0,
+      "explicacion": "A mayor k, menor tesorería y menor límite. Mayores costes de transacción o mayor volatilidad elevan tanto Z como H, así que b y c fallan en el límite.",
+      "referencia": "Test Tema 3, pregunta 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "El modelo de Stone de gestión de tesorería:",
+      "opciones": [
+        "Tiene en cuenta las previsiones de flujos netos de caja de los siguientes días para decidir si se realiza un ajuste, pudiendo evitar así ajustes innecesarios.",
+        "En una situación de exceso de tesorería si hay una salida prevista de fondos no se ajustará.",
+        "Las dos afirmaciones anteriores son ciertas."
+      ],
+      "correcta": 2,
+      "explicacion": "Stone consulta las previsiones antes de ajustar. En la situación de exceso, el tema indica que si hay una salida prevista importante no se ajusta (m queda por debajo de H1), así que ambas son ciertas.",
+      "referencia": "Test Tema 3, pregunta 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "Según el modelo de Stone de gestión de tesorería, cuando el nivel de tesorería está por debajo del límite inferior externo:",
+      "opciones": [
+        "Se considera que existe déficit de liquidez y se deben vender títulos líquidos.",
+        "Se debe consultar la previsión de los flujos netos de caja para los próximos días. Si la tesorería existente más la previsión queda por debajo del límite inferior interno es cuando se considera que existe déficit y se deben vender títulos líquidos.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 1,
+      "explicacion": "Tocar L2 solo es una alerta: se calcula m = tesorería + previsión y únicamente si m ≤ L1 se venden títulos por Z − m.",
+      "referencia": "Test Tema 3, pregunta 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "En el modelo de Stone:",
+      "opciones": [
+        "Si un determinado día hay una alerta de defecto de tesorería, y tras consultar las previsiones m>L1, se considera que existe un defecto de tesorería y se deben vender títulos líquidos.",
+        "Si un determinado día hay alerta por exceso de tesorería, y tras consultar las previsiones m es mayor o igual H1, se considera que hay un exceso de tesorería y hay que comprar títulos líquidos.",
+        "Ninguna de las afirmaciones es cierta."
+      ],
+      "correcta": 1,
+      "explicacion": "Si m ≥ H1 se compran títulos por m − Z. Si en la alerta de defecto resulta m > L1, no se hace nada.",
+      "referencia": "Test Tema 3, pregunta 5",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Las empresas se ven perjudicadas por la flotación en el cobro, por tanto, debe intentar reducirse.",
+        "Denominamos sistema de apartado de correos cuando se solicita al cliente que envíe el cheque por correo.",
+        "Las dos afirmaciones son ciertas."
+      ],
+      "correcta": 0,
+      "explicacion": "La flotación en el cobro es negativa y conviene agilizar los cobros. El lock box consiste en apartados por zonas geográficas que gestiona un banco local, no en pedir sin más que el cheque llegue por correo.",
+      "referencia": "Test Tema 3, pregunta 6",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Las cuentas de saldo cero se utilizan para poder rentabilizar los fondos en el periodo de flotación característico del pago con cheque.",
+        "Con las cuentas de saldo cero se incrementan el periodo de flotación por pagos que es lo que beneficia a la empresa.",
+        "Las dos afirmaciones anteriores son ciertas."
+      ],
+      "correcta": 0,
+      "explicacion": "Las cuentas de saldo cero no alargan la flotación: permiten rentabilizar los fondos mientras dura (en IFT o rebajando la cuenta de crédito).",
+      "referencia": "Test Tema 3, pregunta 7",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Con los recibos domiciliados, al ser un cargo en cuenta, el acreedor no soportará ninguna flotación.",
+        "El sistema de apartados de correos puede emplearse para aumentar la flotación positiva del pago con cheques.",
+        "Ninguna de las anteriores."
+      ],
+      "correcta": 2,
+      "explicacion": "Con recibos, el acreedor soporta la flotación de compensación bancaria (abono a 2-3 días hábiles). El lock box sirve para agilizar cobros, no para aumentar la flotación de los pagos.",
+      "referencia": "Test Tema 3, pregunta 8",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "Cuando el instrumento de pago es un pagaré comercial domiciliado en cuenta bancaria:",
+      "opciones": [
+        "Al acreedor le afectan negativamente la flotación por correo, proceso y compensación bancaria.",
+        "El deudor no disfruta de ninguna flotación positiva si el cargo es en la fecha de vencimiento pactada.",
+        "El deudor disfruta de la flotación de correo, hasta que llega el pagaré al proveedor, y de proceso, hasta que el proveedor la lleva al banco."
+      ],
+      "correcta": 1,
+      "explicacion": "En los documentos de pago aplazado se carga al deudor el día de vencimiento, sin flotación positiva. Al acreedor solo le afecta la compensación; correo y proceso son propios del cheque.",
+      "referencia": "Test Tema 3, pregunta 9",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "En la política de control límite de Miller y Orr. Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Cuanto mayor sea el coste transacción menor será la tesorería deseada y menor la fluctuación permitida con el límite de control H",
+        "Solo esta afirmación es cierta: Cuanto mayor sea la volatilidad de los flujos de caja mayor será la tesorería deseada y mayor límite de control H",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "Mayor volatilidad implica mayor Z y mayor H. Mayor coste de transacción también aumenta Z y H, así que a es falsa.",
+      "referencia": "Test Tema 3, pregunta 10",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "En el modelo de Stone, indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Cuando el nivel de tesorería está por encima del límite superior externo, se considera que existe superávit de liquidez y se deben comprar títulos líquidos.",
+        "Solo esta afirmación es cierta: Si ante una situación de alerta por déficit de tesorería, al incluir previsiones obtenemos que m<L1 venderemos títulos por importe Z-m",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "En Stone, superar H2 es solo una alerta y antes de comprar hay que consultar las previsiones (a es la lógica de Miller-Orr). Si m ≤ L1 se venden títulos por Z − m.",
+      "referencia": "Test Tema 3, pregunta 11",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "La Empresa CCC tiene actualmente una posición de tesorería de 21.400€. Su política de tesorería se define por los siguientes límites externos superior H=H2 = 20.000€; e inferior L=L2 = 4.000€. Los límites internos superior H1 = 18.000€ e inferior L1 = 6.000€. La tesorería deseada Z = 12.000€. Las previsiones para los próximos días son -4.700€. 1) Para la empresa CCC, indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Según el modelo Miller-Orr deberíamos comprar títulos por 9.400€",
+        "Solo esta afirmación es cierta: En el modelo Miller-Orr, un incremento de la incertidumbre implicaría una disminución de la tesorería deseada",
+        "Las dos afirmaciones son ciertas",
+        "Ninguna afirmación es cierta"
+      ],
+      "correcta": 0,
+      "explicacion": "21.400 > H = 20.000, así que se compran títulos por 21.400 − 12.000 = 9.400 €. Más incertidumbre (σ) aumenta Z, no la reduce.",
+      "referencia": "Test Tema 3, pregunta 12.1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "La Empresa CCC tiene actualmente una posición de tesorería de 21.400€. Su política de tesorería se define por los siguientes límites externos superior H=H2 = 20.000€; e inferior L=L2 = 4.000€. Los límites internos superior H1 = 18.000€ e inferior L1 = 6.000€. La tesorería deseada Z = 12.000€. Las previsiones para los próximos días son -4.700€. 2) Para la empresa CCC, indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: Según el modelo Stone deberíamos vender títulos por 5.900€",
+        "Solo esta afirmación es cierta: El modelo Stone no supone que los flujos netos de caja son una variable aleatoria con distribución normal.",
+        "Las dos afirmaciones son ciertas",
+        "Ninguna afirmación es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "m = 21.400 − 4.700 = 16.700 < H1 = 18.000, por lo que no se ajusta (y nunca se venderían títulos ante un exceso). Stone no supone FNC normales.",
+      "referencia": "Test Tema 3, pregunta 12.2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3 · Test"
+    },
+    {
+      "pregunta": "¿Por qué mantener saldos de tesorería tiene un coste para la empresa?",
+      "opciones": [
+        "Porque supone un coste de oportunidad: esos fondos no generan rentabilidad",
+        "Porque genera costes de transacción mientras el dinero está en caja",
+        "Porque obliga a pagar intereses al banco por el saldo en cuenta",
+        "Porque reduce la liquidez disponible para atender los pagos"
+      ],
+      "correcta": 0,
+      "explicacion": "La tesorería garantiza la liquidez, pero los fondos ociosos tienen un coste de oportunidad.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Las inversiones financieras temporales (IFT) se caracterizan por:",
+      "opciones": [
+        "Ser poco líquidas, aunque no tienen costes de transacción",
+        "Aportar rentabilidad y ser muy líquidas, aunque suelen implicar costes de transacción",
+        "No aportar rentabilidad, pero garantizar la liquidez inmediata",
+        "Tener vencimientos largos y un mercado secundario poco desarrollado"
+      ],
+      "correcta": 1,
+      "explicacion": "Las IFT forman la reserva de liquidez. Dan rentabilidad y se convierten rápido en efectivo, pero comprarlas y venderlas cuesta.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "El reparto óptimo de la liquidez entre tesorería e IFT depende principalmente:",
+      "opciones": [
+        "Únicamente del volumen de ventas de la empresa",
+        "Del plazo medio de cobro a clientes y de pago a proveedores",
+        "Del coste de oportunidad del efectivo y del coste de transacción de los títulos",
+        "Exclusivamente de la rentabilidad de las Letras del Tesoro"
+      ],
+      "correcta": 2,
+      "explicacion": "La decisión de cuánto mantener en tesorería y cuánto en IFT equilibra coste de oportunidad y coste de transacción.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Si una empresa mantuviera toda su liquidez en IFT y vendiera títulos para cada pago:",
+      "opciones": [
+        "Se minimizaría el coste total de la gestión de la liquidez",
+        "Se dispararía el coste de oportunidad del efectivo",
+        "Desaparecerían por completo los costes de transacción",
+        "Se dispararían los costes de transacción por las continuas compraventas"
+      ],
+      "correcta": 3,
+      "explicacion": "Con costes por cada compra o venta, no interesa tenerlo todo en IFT, porque los costes de transacción se disparan.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Al aumentar el saldo medio de tesorería que mantiene la empresa:",
+      "opciones": [
+        "Aumenta el coste de oportunidad y disminuyen los costes de transacción",
+        "Disminuyen tanto el coste de oportunidad como los de transacción",
+        "Disminuye el coste de oportunidad y aumentan los costes de transacción",
+        "Aumentan tanto el coste de oportunidad como los de transacción"
+      ],
+      "correcta": 0,
+      "explicacion": "Más efectivo ocioso supone más coste de oportunidad y menos operaciones con títulos. El óptimo Z* minimiza el coste total.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "El modelo de Baumol (1952) de gestión de tesorería:",
+      "opciones": [
+        "Es un modelo de control-límite basado en previsiones de flujos de caja",
+        "Extrapola los modelos de gestión de stocks para estimar la tesorería óptima Z*",
+        "Supone flujos diarios normales y fija los límites H y L",
+        "Utiliza simulación para fijar cinco límites de actuación"
+      ],
+      "correcta": 1,
+      "explicacion": "Baumol aplica a la tesorería la lógica de los modelos de stocks para estimar Z*. Los modelos de control-límite son extensiones posteriores.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Una política de control-límite de tesorería consiste en:",
+      "opciones": [
+        "Mantener siempre un saldo de tesorería igual a cero",
+        "Invertir en IFT todo el excedente al cierre de cada día",
+        "Fijar un saldo deseable Z y unos límites de fluctuación, ajustando con IFT cuando se sobrepasan",
+        "Financiar todo déficit de tesorería con préstamos a largo plazo"
+      ],
+      "correcta": 2,
+      "explicacion": "La tesorería se mueve libremente entre los límites. Solo al rebasarlos se compran o venden IFT.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Miller y Orr, si el saldo de tesorería alcanza un valor a por encima del límite superior H:",
+      "opciones": [
+        "Se venden títulos por el importe H − Z",
+        "Se venden títulos por el importe a − L",
+        "Se compran títulos por el importe H − L",
+        "Se compran títulos por el importe a − Z, volviendo a Z"
+      ],
+      "correcta": 3,
+      "explicacion": "Ante un exceso, se invierte en títulos la diferencia a − Z y el saldo vuelve al nivel deseado.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Miller y Orr, si el saldo de tesorería cae a un valor b por debajo del límite inferior L:",
+      "opciones": [
+        "Se venden títulos por el importe Z − b",
+        "Se compran títulos por el importe Z − b",
+        "Se venden títulos por el importe L − b",
+        "Se venden títulos por el importe H − b"
+      ],
+      "correcta": 0,
+      "explicacion": "Ante un defecto, se venden IFT por Z − b para devolver el saldo a Z.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Miller y Orr, después de realizar un ajuste el saldo de tesorería queda:",
+      "opciones": [
+        "En el límite superior H",
+        "En el nivel deseado Z",
+        "En el límite inferior L",
+        "En un saldo igual a cero"
+      ],
+      "correcta": 1,
+      "explicacion": "Tanto al comprar como al vender títulos, el ajuste devuelve el saldo a Z.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Miller y Orr, el límite inferior L se establece:",
+      "opciones": [
+        "Aplicando la fórmula H = 3Z − 2L",
+        "Mediante simulación de escenarios de costes",
+        "Subjetivamente (experiencia, aversión al riesgo, políticas bancarias) y puede ser cero",
+        "Como la desviación típica de los flujos netos diarios"
+      ],
+      "correcta": 2,
+      "explicacion": "L es un margen de seguridad fijado subjetivamente. Z y H salen de la minimización de costes.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Miller y Orr, el límite superior H se calcula como:",
+      "opciones": [
+        "H = 2Z − 3L",
+        "H = 3Z + 2L",
+        "H = Z + 2L",
+        "H = 3Z − 2L"
+      ],
+      "correcta": 3,
+      "explicacion": "La fórmula del modelo es H = 3Z − 2L.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Según Miller y Orr, si Z = 8.000 € y L = 2.000 €, el límite superior H es:",
+      "opciones": [
+        "20.000 €",
+        "22.000 €",
+        "24.000 €",
+        "28.000 €"
+      ],
+      "correcta": 0,
+      "explicacion": "H = 3·8.000 − 2·2.000 = 20.000 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Una empresa aplica Miller-Orr con H = 10.000 €, Z = 5.000 € y L = 1.000 €. Si un día su tesorería llega a 11.000 €, deberá:",
+      "opciones": [
+        "Vender títulos por 6.000 €",
+        "Comprar títulos por 6.000 €",
+        "Comprar títulos por 1.000 €",
+        "Comprar títulos por 10.000 €"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay exceso porque se supera H, así que se compran títulos por 11.000 − 5.000 = 6.000 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Una empresa aplica Miller-Orr con H = 10.000 €, Z = 5.000 € y L = 1.000 €. Si su tesorería cae a 600 €, deberá:",
+      "opciones": [
+        "Comprar títulos por 4.400 €",
+        "Vender títulos por 400 €",
+        "Vender títulos por 4.400 €",
+        "Vender títulos por 9.400 €"
+      ],
+      "correcta": 2,
+      "explicacion": "Hay defecto porque el saldo cae por debajo de L, así que se venden títulos por 5.000 − 600 = 4.400 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "¿Qué supuesto sobre los flujos de caja hace el modelo de Miller y Orr?",
+      "opciones": [
+        "Que los flujos de caja se conocen con certeza",
+        "Que los flujos se prevén sin suponer ninguna distribución",
+        "Que los flujos crecen a una tasa constante",
+        "Que los flujos netos diarios son una variable aleatoria con distribución normal"
+      ],
+      "correcta": 3,
+      "explicacion": "La minimización de costes del modelo se basa en suponer FNC diarios aleatorios y normales.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En la fórmula de Z del modelo de Miller y Orr, la variable k representa:",
+      "opciones": [
+        "El coste de capital diario (coste de oportunidad)",
+        "El coste de cada transacción con títulos",
+        "La desviación típica de los flujos netos diarios",
+        "El límite inferior de tesorería"
+      ],
+      "correcta": 0,
+      "explicacion": "Z = ∛(3·CT·σ²/4k) + L, donde k es el coste de capital diario.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En Miller-Orr, si aumenta la variabilidad de los flujos netos de caja diarios:",
+      "opciones": [
+        "Z disminuye y H aumenta",
+        "Z y H aumentan",
+        "Z y H disminuyen",
+        "Z no varía y solo aumenta H"
+      ],
+      "correcta": 1,
+      "explicacion": "σ² está en el numerador de Z: a más variabilidad, más tesorería deseada y un límite de control más alto.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En Miller-Orr, si aumenta el coste de oportunidad (k):",
+      "opciones": [
+        "Aumentan la tesorería deseada y el límite H",
+        "Aumenta la tesorería deseada y baja el límite H",
+        "Disminuyen la tesorería deseada y el límite H",
+        "No afecta a Z, solo al límite inferior L"
+      ],
+      "correcta": 2,
+      "explicacion": "k está en el denominador de Z: un efectivo más caro implica mantener menos y reducir el límite de control.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En Miller-Orr, si aumentan los costes de transacción (CT):",
+      "opciones": [
+        "Disminuyen la tesorería deseada y el límite H",
+        "Disminuye la tesorería deseada y sube el límite H",
+        "No se produce ningún efecto sobre Z ni H",
+        "Aumentan la tesorería deseada y el límite H"
+      ],
+      "correcta": 3,
+      "explicacion": "Con transacciones más caras interesa operar menos, así que se mantiene más tesorería y un límite más amplio.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Un punto débil del modelo de Miller y Orr es que:",
+      "opciones": [
+        "Supone FNC aleatorios normales, cuando se conocen vencimientos, nóminas o impuestos",
+        "No permite fijar ningún límite inferior de tesorería",
+        "Ignora los costes de transacción de los títulos",
+        "No tiene en cuenta el coste de oportunidad del efectivo"
+      ],
+      "correcta": 0,
+      "explicacion": "Los FNC diarios no son completamente aleatorios: muchos pagos y cobros son previsibles.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Según Miller-Orr, con CT = 50 €, varianza de los FNC diarios σ² = 2.000.000, k diario = 0,0006 y L = 1.000 €, la tesorería deseada Z es:",
+      "opciones": [
+        "5.000 €",
+        "6.000 €",
+        "16.000 €",
+        "7.000 €"
+      ],
+      "correcta": 1,
+      "explicacion": "3·50·2.000.000/(4·0,0006) = 1,25·10¹¹, cuya raíz cúbica es 5.000. Z = 5.000 + 1.000 = 6.000 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "El sistema de apartado de correos (lock box system) consiste en:",
+      "opciones": [
+        "Pedir a los proveedores que envíen sus facturas a un apartado de correos",
+        "Retrasar el envío de los cheques a los proveedores para ganar flotación",
+        "Disponer apartados por áreas geográficas a los que los clientes envían los cheques y que un banco local ingresa",
+        "Domiciliar todos los cobros de clientes en una única cuenta central"
+      ],
+      "correcta": 2,
+      "explicacion": "Reduce mucho la flotación de correo y de proceso porque los cheques no pasan por la empresa. Interesa si el ahorro supera la comisión bancaria.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "La principal mejora del modelo de Stone (1972) frente a Miller-Orr es:",
+      "opciones": [
+        "Que supone FNC normales con mayor precisión",
+        "Que elimina la necesidad de un límite inferior",
+        "Que calcula Z con una fórmula cerrada más exacta",
+        "Que incluye previsiones de flujos de caja y evita transacciones innecesarias"
+      ],
+      "correcta": 3,
+      "explicacion": "Al consultar las previsiones antes de ajustar, Stone evita muchas transacciones innecesarias y su coste.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, la señal de alerta por exceso de tesorería se produce cuando el saldo alcanza:",
+      "opciones": [
+        "El límite superior externo H2",
+        "El límite superior interno H1",
+        "El nivel de tesorería deseado Z",
+        "El límite inferior interno L1"
+      ],
+      "correcta": 0,
+      "explicacion": "Los límites externos (H2, L2) activan la alerta. Después se compara m con los límites internos (H1, L1).",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, ante una alerta por exceso, si m es mayor o igual que H1 la empresa debe:",
+      "opciones": [
+        "Comprar títulos por el importe a − Z",
+        "Comprar títulos por el importe m − Z",
+        "Vender títulos por el importe m − Z",
+        "Comprar títulos por el importe m − H1"
+      ],
+      "correcta": 1,
+      "explicacion": "El ajuste en Stone se hace sobre m (tesorería más previsión): se compran títulos por m − Z.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, ante una alerta por defecto, si m es menor o igual que L1 la empresa debe:",
+      "opciones": [
+        "Vender títulos por el importe Z − b",
+        "Comprar títulos por el importe Z − m",
+        "Vender títulos por el importe Z − m",
+        "Vender títulos por el importe L1 − m"
+      ],
+      "correcta": 2,
+      "explicacion": "Se venden IFT por Z − m, teniendo en cuenta los flujos previstos.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, el valor m que se compara con los límites internos se calcula como:",
+      "opciones": [
+        "m = Z + previsión de FNC",
+        "m = H2 − previsión de FNC",
+        "m = tesorería actual − Z",
+        "m = tesorería actual + previsión de FNC de los N días siguientes"
+      ],
+      "correcta": 3,
+      "explicacion": "m es la tesorería del día de alerta más los flujos netos previstos para los próximos N días.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, inmediatamente después de realizar un ajuste el saldo de tesorería:",
+      "opciones": [
+        "Queda por encima o por debajo de Z en el importe de la previsión, que se irá materializando",
+        "Queda exactamente en Z ese mismo día",
+        "Queda en el límite interno correspondiente (H1 o L1)",
+        "Queda en cero hasta que se cumplan las previsiones"
+      ],
+      "correcta": 0,
+      "explicacion": "El ajuste se calcula sobre m, así que el saldo se separa de Z en el importe de la previsión hasta que esta se cumple.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Stone con H2 = 20.000, H1 = 18.000, Z = 12.000, L1 = 6.000 y L2 = 4.000 €. La tesorería es 22.000 € y la previsión de los próximos días es +1.000 €. La empresa debe:",
+      "opciones": [
+        "Comprar títulos por 10.000 €",
+        "Comprar títulos por 11.000 €",
+        "No realizar ningún ajuste",
+        "Comprar títulos por 5.000 €"
+      ],
+      "correcta": 1,
+      "explicacion": "m = 23.000 ≥ H1, así que se compran títulos por 23.000 − 12.000 = 11.000 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Stone con H2 = 20.000, H1 = 18.000, Z = 12.000, L1 = 6.000 y L2 = 4.000 €. La tesorería es 22.000 € y la previsión de los próximos días es −6.000 €. La empresa debe:",
+      "opciones": [
+        "Comprar títulos por 10.000 €",
+        "Comprar títulos por 4.000 €",
+        "No realizar ningún ajuste",
+        "Vender títulos por 4.000 €"
+      ],
+      "correcta": 2,
+      "explicacion": "m = 16.000 < H1: la salida prevista devolverá el saldo a valores normales, así que no se ajusta.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Stone con H2 = 20.000, H1 = 18.000, Z = 12.000, L1 = 6.000 y L2 = 4.000 €. La tesorería es 3.000 € y la previsión de los próximos días es −1.000 €. La empresa debe:",
+      "opciones": [
+        "Vender títulos por 9.000 €",
+        "Comprar títulos por 10.000 €",
+        "No realizar ningún ajuste",
+        "Vender títulos por 10.000 €"
+      ],
+      "correcta": 3,
+      "explicacion": "m = 2.000 ≤ L1, así que se venden títulos por 12.000 − 2.000 = 10.000 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Stone con H2 = 20.000, H1 = 18.000, Z = 12.000, L1 = 6.000 y L2 = 4.000 €. La tesorería es 3.500 € y la previsión de los próximos días es +4.000 €. La empresa debe:",
+      "opciones": [
+        "No realizar ningún ajuste",
+        "Vender títulos por 8.500 €",
+        "Vender títulos por 4.500 €",
+        "Comprar títulos por 4.500 €"
+      ],
+      "correcta": 0,
+      "explicacion": "m = 7.500 > L1: la entrada prevista recupera el saldo, así que no se hace nada.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el modelo de Stone, los valores Z, H1, H2, L1 y L2 se determinan:",
+      "opciones": [
+        "Con las fórmulas de Miller-Orr para Z y H",
+        "Mediante simulación del escenario que minimiza los costes",
+        "Por imposición de la entidad bancaria",
+        "Igualando H1 a 3Z − 2L1"
+      ],
+      "correcta": 1,
+      "explicacion": "Como no supone FNC aleatorios normales, el modelo propone usar simulación.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Cuando se ingresa efectivo en la entidad financiera, la fecha valor habitual del abono es:",
+      "opciones": [
+        "El mismo día si se ingresa antes de las 11:00 h; si no, el día hábil siguiente",
+        "Siempre dos días hábiles después del ingreso",
+        "Siempre el mismo día, sea cual sea la hora del ingreso",
+        "El día de vencimiento pactado con el cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "Por eso el que cobra en efectivo puede soportar flotación si lo ingresa en el banco.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "¿Qué títulos son los más habituales en la cartera de IFT para invertir excedentes de tesorería?",
+      "opciones": [
+        "Acciones cotizadas y obligaciones a largo plazo",
+        "Bonos del Estado a diez años",
+        "Participaciones en empresas del grupo",
+        "Letras del Tesoro y pagarés"
+      ],
+      "correcta": 3,
+      "explicacion": "Interesan títulos de renta fija a corto plazo con un mercado secundario desarrollado.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Las Letras del Tesoro se caracterizan por:",
+      "opciones": [
+        "Nominal de 1.000 €, emisión al descuento y mercado secundario muy desarrollado",
+        "Nominal de 100 €, pago de cupones semestrales y escasa liquidez",
+        "Ser emitidas por grandes empresas a largo plazo",
+        "Ser renta variable emitida por el Estado"
+      ],
+      "correcta": 0,
+      "explicacion": "Son renta fija estatal a corto plazo que se puede liquidar antes del vencimiento en el mercado secundario.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Cuando se conoce el horizonte temporal del excedente de tesorería, puede realizarse una operación REPO, que consiste en:",
+      "opciones": [
+        "Comprar acciones con pacto de reventa a un año",
+        "Una venta de títulos por el intermediario (banco) con pacto de recompra",
+        "Un préstamo bancario con garantía de los clientes",
+        "Descontar efectos comerciales en el banco"
+      ],
+      "correcta": 1,
+      "explicacion": "El banco vende los títulos con compromiso de recomprarlos en la fecha que se ajusta al excedente.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Los pagarés financieros son:",
+      "opciones": [
+        "Títulos de renta variable emitidos por pymes",
+        "Documentos de pago aplazado entre cliente y proveedor",
+        "Renta fija a corto plazo emitida al descuento por bancos o grandes empresas",
+        "Deuda pública a largo plazo con cupón anual"
+      ],
+      "correcta": 2,
+      "explicacion": "Tienen un mercado secundario muy desarrollado, por lo que son aptos para la reserva de liquidez.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Con recibos domiciliados, para el deudor (el que paga):",
+      "opciones": [
+        "Hay flotación positiva hasta la fecha valor del abono",
+        "El acreedor deja de soportar cualquier flotación",
+        "Son el medio habitual para operaciones comerciales a 90 días",
+        "No hay flotación y además pierde la iniciativa del pago"
+      ],
+      "correcta": 3,
+      "explicacion": "El cargo se hace en la fecha pactada. Suele aceptarse por comodidad, por ejemplo para pagar suministros.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En una póliza de crédito, el crédito disponible (no dispuesto):",
+      "opciones": [
+        "Funciona como reserva de liquidez: se toma si hay necesidades y se devuelve con los excedentes",
+        "No tiene ningún coste para la empresa",
+        "Devenga el mismo tipo de interés que el crédito dispuesto",
+        "Debe invertirse obligatoriamente en Letras del Tesoro"
+      ],
+      "correcta": 0,
+      "explicacion": "La póliza sustituye a la cartera de IFT como reserva de liquidez y solo cobra una pequeña comisión por lo no dispuesto.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Una empresa tiene una póliza de crédito de 5.000 €, con 1.000 € dispuestos al 8 % y una comisión del 1 % sobre el disponible. Su coste anual es:",
+      "opciones": [
+        "80 €",
+        "120 €",
+        "400 €",
+        "40 €"
+      ],
+      "correcta": 1,
+      "explicacion": "1.000·8 % + 4.000·1 % = 80 + 40 = 120 €.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Las cuentas de saldo cero son:",
+      "opciones": [
+        "Cuentas que nunca pueden presentar saldo deudor ni acreedor",
+        "Cuentas que se usan para cobrar los cheques de los clientes",
+        "Cuentas para pagar con cheque, con saldo que puede ser cero; al presentarse el cheque, el banco avisa y se transfieren los fondos",
+        "Cuentas remuneradas al tipo de las Letras del Tesoro"
+      ],
+      "correcta": 2,
+      "explicacion": "Permiten rentabilizar los fondos durante la flotación a cambio de una comisión de servicio.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Según el tema, interesa invertir excedentes en pagar por anticipado a los proveedores cuando:",
+      "opciones": [
+        "El coste de financiación k es mayor que la rentabilidad r del descuento",
+        "El proveedor no ofrece descuento por pronto pago",
+        "El plazo de pago aplazado es inferior al de pronto pago",
+        "El coste de financiación k es menor que la rentabilidad r del descuento"
+      ],
+      "correcta": 3,
+      "explicacion": "Si luego hay que financiarse a k, el pronto pago compensa solo cuando k < r.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Un proveedor ofrece un 2 % de descuento por pagar a 10 días en lugar de a 60 días. La rentabilidad anual (r) de aceptar el descuento es aproximadamente:",
+      "opciones": [
+        "14,69 %",
+        "14,40 %",
+        "12,24 %",
+        "7,20 %"
+      ],
+      "correcta": 0,
+      "explicacion": "r = 0,02/0,98 · 360/(60 − 10) = 0,0204 · 7,2 ≈ 14,69 %.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Con un coste de capital del 10 % anual, compras a 90 días y descuento por pago en 5 días, el descuento mínimo para que interese el pronto pago es aproximadamente:",
+      "opciones": [
+        "1,50 %",
+        "2,31 %",
+        "2,50 %",
+        "10 %"
+      ],
+      "correcta": 1,
+      "explicacion": "Se despeja x en 0,10 = x/(1 − x) · 360/85, de donde x ≈ 2,31 %.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "¿Por qué el pago anticipado a proveedores no es una alternativa real a la reserva de liquidez en IFT?",
+      "opciones": [
+        "Porque su rentabilidad siempre es inferior a la de las IFT",
+        "Porque está prohibido por la normativa mercantil",
+        "Porque no existe la posibilidad de deshacer la operación si surge una necesidad de liquidez",
+        "Porque obliga a pagar comisiones de transacción muy elevadas"
+      ],
+      "correcta": 2,
+      "explicacion": "El dinero entregado al proveedor no se puede recuperar. Ante necesidades de liquidez habría que financiarse.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Para el que paga, la flotación (fondo en tránsito por pagos):",
+      "opciones": [
+        "Es negativa, porque soporta un fondo en tránsito",
+        "No existe con ningún medio de pago",
+        "Le supone un coste igual a k · fondos · tiempo",
+        "Es positiva: disfruta de un fondo en tránsito, con un beneficio de k · fondos · tiempo"
+      ],
+      "correcta": 3,
+      "explicacion": "El pagador da la orden, pero el efectivo puede tardar en salir. Ese retraso le beneficia, mientras que al que cobra le cuesta.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Una empresa paga con cheque 100.000 € desde una cuenta de saldo cero y, durante los 10 días de flotación, usa esos fondos para rebajar una cuenta de crédito al 8 %. El beneficio bruto de la flotación (año de 360 días) es:",
+      "opciones": [
+        "222,2 €",
+        "83,3 €",
+        "800 €",
+        "2.222 €"
+      ],
+      "correcta": 0,
+      "explicacion": "B = 100.000 · 0,08 · 10/360 ≈ 222,2 €, a lo que hay que restar la comisión de la cuenta de saldo cero.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "En el pago con cheque, ¿qué periodos de flotación benefician al deudor?",
+      "opciones": [
+        "Los de correo, proceso y compensación",
+        "Solo los de correo y proceso, porque el cargo se hace en la fecha de presentación",
+        "Solo el de compensación bancaria",
+        "Ninguno, porque el cargo es inmediato"
+      ],
+      "correcta": 1,
+      "explicacion": "Al acreedor le perjudican las tres etapas. Al deudor solo le benefician correo y proceso, porque se le carga al presentarse el cheque.",
+      "referencia": "Tema 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 3. Gestión de tesorería"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: La financiación operativa surge por pagar con aplazamiento productos, servicios, suministros…",
+        "Solo esta afirmación es cierta: Estimaremos la financiación de un proveedor en un determinado periodo de tiempo como el coste medio diario de las compras por los días de aplazamiento que nos concede.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta."
+      ],
+      "correcta": 2,
+      "explicacion": "Ambas son ciertas: la financiación operativa nace del pago aplazado de bienes y servicios, y su volumen se estima como (compras del año / 360) × días de aplazamiento.",
+      "referencia": "Test Tema 4, pregunta 1",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "La financiación operativa de proveedores no tiene coste.",
+        "Cuando el proveedor nos ofrece descuento por pronto pago, el aplazamiento ofrecido por ese proveedor no tiene coste.",
+        "Si el coste de no aceptar el pronto pago de un determinado proveedor es mayor que el coste medio de capital de su empresa, el aplazamiento del proveedor no interesa."
+      ],
+      "correcta": 2,
+      "explicacion": "Si r > k aceptamos el pronto pago y no queremos el aplazamiento. Las otras son falsas: con descuento por pronto pago el aplazamiento sí tiene coste implícito.",
+      "referencia": "Test Tema 4, pregunta 2",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Señale la respuesta correcta:",
+      "opciones": [
+        "El pagaré comercial es emitido por empresas grandes y solventes como forma de captar de recursos para financiarse.",
+        "El plazo de financiación que se obtiene con el descuento comercial puede ser menor al periodo de crédito incorporado en los títulos que se descuentan.",
+        "El seguro de crédito es una alternativa de financiación no operativa."
+      ],
+      "correcta": 1,
+      "explicacion": "El plazo del descuento va desde que se descuenta hasta el vencimiento, así que puede ser menor que el crédito concedido. Los títulos que emiten las grandes empresas son pagarés financieros, y el seguro de crédito no da anticipo, así que no es financiación.",
+      "referencia": "Test Tema 4, pregunta 3",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Señale la respuesta correcta:",
+      "opciones": [
+        "El factoring con recurso supone que la Sociedad Factor establece un límite a la cantidad de créditos que se le puede ceder para evitar que se le cedan créditos de dudoso cobro.",
+        "El principal inconveniente de la póliza de crédito es la exigencia de un nivel de garantías muy superior al necesario para otras alternativas de financiación.",
+        "El descuento comercial es un anticipo de créditos sin recurso ya que el banco asume la posible insolvencia del deudor."
+      ],
+      "correcta": 1,
+      "explicacion": "El tema señala como principal inconveniente de la póliza que exige más garantías que otra financiación, como el descuento. El factoring con recurso es el que no cubre la insolvencia, y el descuento es «con recurso».",
+      "referencia": "Test Tema 4, pregunta 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Indique la respuesta correcta.",
+      "opciones": [
+        "Solo esta afirmación es cierta: Con el confirming pueden conseguir financiación nuestros proveedores si anticipan con la entidad financiera el cobro de las facturas que les debemos.",
+        "Solo esta afirmación es cierta: El factoring es una alternativa de financiación que adquiere especial relevancia para empresas exportadoras.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta."
+      ],
+      "correcta": 2,
+      "explicacion": "Ambas son ciertas: la entidad de confirming ofrece anticipo a los proveedores, y el tema destaca la relevancia especial del factoring en la exportación (evaluación, cobro, insolvencia y riesgo de cambio).",
+      "referencia": "Test Tema 4, pregunta 5",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "El anticipo de créditos comerciales:",
+      "opciones": [
+        "Es a medio y largo plazo.",
+        "La utilización de ficheros electrónicos simplifica las tareas administrativas, ahorrando costes y tiempo de realización de documentos y desplazamientos.",
+        "Como no hay endoso de títulos ejecutivos es una financiación más fácil de conseguir."
+      ],
+      "correcta": 1,
+      "explicacion": "Es la ventaja que cita el tema. Sin endoso de títulos ejecutivos el único garante es el cedente, así que se exigen más garantías: no es más fácil de conseguir.",
+      "referencia": "Test Tema 4, pregunta 6",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Si tenemos acceso a un factoring con recurso con los siguientes datos: Anticipo a 60 días, interés anual del 6.5% y comisión del 0.5%.",
+      "opciones": [
+        "El coste efectivo del factoring es del 7%.",
+        "Si el coste de no aceptar el pronto pago de proveedores es del 11% (tasa anual), sería preferible aceptar el pronto pago y financiarnos con factoring.",
+        "Si el coste de no aceptar el pronto pago de proveedores es del 11% (tasa anual), sería preferible la financiación de proveedores a la financiación con factoring."
+      ],
+      "correcta": 1,
+      "explicacion": "La comisión del 0,5% a 60 días equivale a unos 3 puntos anuales (0,5% × 360/60), así que el coste es ≈9,5-9,7%, no 7%. Como 11% > ≈9,6%, conviene aceptar el pronto pago y financiarse con factoring.",
+      "referencia": "Test Tema 4, pregunta 7",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: En el descuento comercial con recurso, la entidad financiera asume el impago del deudor, excepto en caso de litigio entre proveedor y cliente.",
+        "Solo esta afirmación es cierta: Con el confirming de nuestros pagos obtenemos financiación a un menor coste.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 2,
+      "explicacion": "⚠️ Dudosa: la a) es falsa (con recurso el banco no asume el impago). La b) también parece falsa: el confirming sirve sobre todo para delegar la gestión de pagos, y la financiación (pagar después del vencimiento) no es necesariamente más barata. Por tanto, ninguna es cierta. Si el profesor considera que el confirming da financiación barata, la respuesta sería la b).",
+      "referencia": "Test Tema 4, pregunta 8",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: En el descuento comercial sin recurso, la entidad financiera asume el impago del deudor, excepto en caso de litigio entre proveedor y cliente.",
+        "Solo esta afirmación es cierta: Con el confirming de delegamos la gestión de los pagos a una empresa externa especializada.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 1,
+      "explicacion": "El confirming delega en una entidad la gestión de los pagos a proveedores. El descuento comercial es siempre «con recurso», y lo de la a) describe el factoring sin recurso.",
+      "referencia": "Test Tema 4, pregunta 9",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "Indique la afirmación cierta:",
+      "opciones": [
+        "Solo esta afirmación es cierta: En el factoring sin recurso, la entidad financiera asume el impago del deudor, excepto en caso de litigio entre proveedor y cliente.",
+        "Solo esta afirmación es cierta: El seguro de crédito en nuestras ventas puede complementar el descuento comercial para conseguir financiación a corto plazo a un menor coste.",
+        "Las dos afirmaciones son ciertas o ninguna es cierta"
+      ],
+      "correcta": 2,
+      "explicacion": "Ambas son ciertas: el factoring sin recurso cubre la insolvencia pero no los litigios, y tener las ventas aseguradas es una garantía que, con menos riesgo, facilita financiarse mejor.",
+      "referencia": "Test Tema 4, pregunta 10",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4 · Test"
+    },
+    {
+      "pregunta": "¿Qué caracteriza a la financiación operativa a corto plazo?",
+      "opciones": [
+        "Es espontánea con la actividad y solo tiene coste si aplazar implica pagar más",
+        "Se obtiene recibiendo dinero de una entidad y siempre tiene un coste explícito",
+        "Es la financiación cuantitativamente más importante y procede de los bancos",
+        "Se obtiene emitiendo pagarés financieros con vencimiento a corto plazo"
+      ],
+      "correcta": 0,
+      "explicacion": "La financiación operativa nace del pago aplazado, crece con la actividad y su coste, si lo hay, es implícito.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuál de estas NO es una característica de la financiación no operativa?",
+      "opciones": [
+        "La empresa recibe dinero, no productos ni servicios",
+        "Su coste es implícito y solo existe si hay descuento por pronto pago",
+        "No es espontánea con la actividad operativa",
+        "Tiene siempre coste"
+      ],
+      "correcta": 1,
+      "explicacion": "El coste implícito ligado al pronto pago es propio de la financiación operativa; la no operativa siempre tiene coste.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si aumentan las ventas y, con ellas, las compras a proveedores con los mismos plazos de pago, la financiación operativa:",
+      "opciones": [
+        "Disminuye, porque hay que pagar más facturas",
+        "Permanece constante, porque depende solo del plazo",
+        "Aumenta, porque es espontánea con la actividad",
+        "Desaparece si el proveedor no ofrece descuento"
+      ],
+      "correcta": 2,
+      "explicacion": "Más actividad supone más compras y más proveedores, y por tanto más financiación operativa.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Según el tema, ¿cuál es la fuente de financiación no operativa cuantitativamente más importante?",
+      "opciones": [
+        "Las plataformas de crowdlending",
+        "La emisión de pagarés financieros",
+        "El cobro anticipado a clientes",
+        "La financiación bancaria"
+      ],
+      "correcta": 3,
+      "explicacion": "El tema señala la financiación bancaria como la más importante; las demás son menos habituales.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Los pagarés financieros son:",
+      "opciones": [
+        "Títulos a corto plazo emitidos habitualmente por grandes empresas",
+        "Documentos comerciales que firma el cliente al proveedor",
+        "Títulos a largo plazo propios de pymes con garantía hipotecaria",
+        "Facturas que se ceden a una sociedad factor"
+      ],
+      "correcta": 0,
+      "explicacion": "Son títulos a corto plazo emitidos por grandes empresas (eléctricas, banca); no son la vía habitual de las pymes.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Compramos a un proveedor 720.000 € al año y nos concede 60 días de pago. ¿Qué financiación obtenemos de él?",
+      "opciones": [
+        "60.000 €",
+        "120.000 €",
+        "240.000 €",
+        "12.000 €"
+      ],
+      "correcta": 1,
+      "explicacion": "Financiación = compras/360 × d = 720.000/360 × 60 = 120.000 €.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si un proveedor amplía el plazo de pago de 30 a 60 días sin cambiar precio ni volumen de compras, la financiación que nos da:",
+      "opciones": [
+        "Se reduce a la mitad",
+        "No cambia, porque las compras son las mismas",
+        "Se duplica",
+        "Pasa a tener coste explícito"
+      ],
+      "correcta": 2,
+      "explicacion": "La financiación es proporcional a los días de aplazamiento (compras/360 × d), así que se duplica.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuándo tiene coste la financiación de un proveedor?",
+      "opciones": [
+        "Siempre, porque el proveedor incluye intereses en el precio",
+        "Cuando el plazo de pago supera los 90 días",
+        "Nunca, porque es financiación espontánea",
+        "Cuando podemos pagar antes pagando menos, es decir, si hay descuento por pronto pago"
+      ],
+      "correcta": 3,
+      "explicacion": "Si no pagamos más por pagar el día d no hay coste; lo hay cuando renunciamos a un descuento por pronto pago.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En unas condiciones «x/y neto d», ¿qué representa la «y»?",
+      "opciones": [
+        "El último día en que se puede pagar con descuento",
+        "El porcentaje de descuento por pronto pago",
+        "El plazo máximo de pago sin descuento",
+        "El coste anual del aplazamiento"
+      ],
+      "correcta": 0,
+      "explicacion": "x es el descuento, y el plazo para pagar con descuento y d el plazo máximo de pago (neto).",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Con condiciones «x/y neto d», si decidimos aprovechar el descuento, ¿en qué día conviene pagar?",
+      "opciones": [
+        "El día 0, para ahorrar más",
+        "El día y, porque se paga lo mismo que el día 0 y se aplaza sin coste",
+        "El día d, porque se aplaza más",
+        "Cualquier día entre y y d"
+      ],
+      "correcta": 1,
+      "explicacion": "Se paga N(1−x) tanto el día 0 como el día y, así que esos y días son financiación sin coste.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Qué fórmula da el coste anual de renunciar al descuento por pronto pago en «x/y neto d»?",
+      "opciones": [
+        "r = x · 360/d",
+        "r = (1−x)/x · (d−y)/360",
+        "r = x/(1−x) · 360/(d−y)",
+        "r = x/(1−x) · 360/y"
+      ],
+      "correcta": 2,
+      "explicacion": "Se pagan x por cada (1−x) durante los (d−y) días de aplazamiento adicional, y se anualiza con 360.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Un proveedor ofrece «2/10 neto 40». ¿Cuál es aproximadamente el coste anual del aplazamiento?",
+      "opciones": [
+        "18,00%",
+        "20,00%",
+        "2,04%",
+        "24,49%"
+      ],
+      "correcta": 3,
+      "explicacion": "r = 0,02/0,98 × 360/30 = 24,49%.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Un proveedor ofrece «1/10 neto 70» y nuestro coste de capital es k = 8%. ¿Qué conviene?",
+      "opciones": [
+        "No aceptar el pronto pago, porque el aplazamiento cuesta ≈6,06% < k",
+        "Aceptar el pronto pago, porque el aplazamiento cuesta un 12%",
+        "Aceptar el pronto pago, porque siempre conviene pagar menos",
+        "Pagar el día 0 para ahorrar el máximo"
+      ],
+      "correcta": 0,
+      "explicacion": "r = 0,01/0,99 × 360/60 ≈ 6,06%; como r < k, queremos el aplazamiento.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si el coste del aplazamiento de un proveedor (r) es mayor que nuestro coste de capital (k):",
+      "opciones": [
+        "Rechazamos el pronto pago y aplazamos hasta el día d",
+        "Aceptamos el pronto pago y no queremos el aplazamiento",
+        "Es indiferente pagar el día y o el día d",
+        "Debemos pagar el día 0 sin descuento"
+      ],
+      "correcta": 1,
+      "explicacion": "Si r > k el aplazamiento es más caro que nuestra financiación, así que aprovechamos el descuento.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si un proveedor amplía d manteniendo x e y, el coste anual de renunciar al descuento:",
+      "opciones": [
+        "Aumenta",
+        "No varía",
+        "Disminuye",
+        "Pasa a ser cero"
+      ],
+      "correcta": 2,
+      "explicacion": "En r = x/(1−x) · 360/(d−y), un mayor (d−y) reduce el coste anual.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuál de estas es una alternativa excepcional de financiación operativa negociada con los agentes de la operativa?",
+      "opciones": [
+        "Abrir una póliza de crédito con el banco",
+        "Descontar efectos comerciales",
+        "Contratar un seguro de crédito",
+        "Cobrar por anticipado a los clientes a cambio de un descuento"
+      ],
+      "correcta": 3,
+      "explicacion": "El cobro anticipado a clientes con descuento, o el mayor aplazamiento a proveedores, son alternativas operativas excepcionales.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Según el tema, cuando una empresa sin liquidez no encuentra otra vía de financiación, lo más habitual es que:",
+      "opciones": [
+        "Retrase el pago, y los proveedores carguen con las consecuencias",
+        "Pague intereses de demora a sus proveedores",
+        "Emita pagarés financieros",
+        "Pida a los clientes que paguen al contado"
+      ],
+      "correcta": 0,
+      "explicacion": "Lo habitual es no pagar intereses por la demora: son los proveedores quienes soportan la falta de liquidez.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿En qué situación es especialmente adecuado un préstamo a corto plazo frente a una póliza de crédito?",
+      "opciones": [
+        "Cuando hay mucha incertidumbre en cobros y pagos",
+        "Cuando hay una necesidad de financiación identificada con un horizonte previsto",
+        "Cuando se quiere pagar solo por lo que se utiliza",
+        "Cuando se necesita una reserva de liquidez"
+      ],
+      "correcta": 1,
+      "explicacion": "El préstamo encaja con necesidades identificadas y con un horizonte previsto; ante la incertidumbre conviene la póliza.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Un préstamo al 12% nominal anual con pagos mensuales aplica un tipo mensual de:",
+      "opciones": [
+        "0,95%",
+        "1,20%",
+        "1,00%",
+        "0,12%"
+      ],
+      "correcta": 2,
+      "explicacion": "i12 = j/12 = 12%/12 = 1% mensual.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si el coste real mensual de un préstamo es del 1%, su coste real anual equivalente es aproximadamente:",
+      "opciones": [
+        "12,00%",
+        "11,36%",
+        "13,00%",
+        "12,68%"
+      ],
+      "correcta": 3,
+      "explicacion": "r = (1 + 0,01)^12 − 1 ≈ 12,68%.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En un préstamo, el efectivo (E) que recibe la empresa es:",
+      "opciones": [
+        "El nominal menos los gastos iniciales",
+        "El nominal más los gastos iniciales",
+        "El nominal menos los intereses totales",
+        "La suma de todos los pagos"
+      ],
+      "correcta": 0,
+      "explicacion": "Efectivo = nominal − gastos iniciales; en el ejemplo, 10.000 − 200 = 9.800.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En el ejemplo del tema (10.000 € al 6% nominal mensual, con gastos iniciales y finales), el coste real fue 12,16%. ¿Por qué es mucho mayor que el 6%?",
+      "opciones": [
+        "Porque el sistema francés capitaliza dos veces los intereses",
+        "Porque los gastos iniciales y finales encarecen la operación además de los intereses",
+        "Porque el 6% es un tipo mensual",
+        "Porque el banco aplica el año de 365 días"
+      ],
+      "correcta": 1,
+      "explicacion": "Los gastos adicionales a los intereses penalizan el coste real, que se calcula con los flujos efectivos.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Dos tipos de interés son equivalentes cuando:",
+      "opciones": [
+        "Tienen el mismo valor numérico",
+        "Se refieren al mismo periodo de capitalización",
+        "Aplicados al mismo capital durante el mismo tiempo producen el mismo resultado",
+        "Uno es el nominal y el otro el efectivo del mismo préstamo"
+      ],
+      "correcta": 2,
+      "explicacion": "Es la definición de tipos equivalentes: (1 + ik)^k = 1 + i.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En una póliza de crédito, la empresa paga intereses:",
+      "opciones": [
+        "Por todo el límite concedido desde la firma",
+        "Por el saldo medio no dispuesto",
+        "Por el límite, pero solo al vencimiento",
+        "Solo por la cantidad dispuesta y el tiempo que la usa"
+      ],
+      "correcta": 3,
+      "explicacion": "Solo se pagan intereses por lo utilizado; lo no dispuesto suele pagar una comisión de disponibilidad.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "La comisión de disponibilidad de una póliza de crédito se calcula normalmente sobre:",
+      "opciones": [
+        "El capital no dispuesto",
+        "El límite total de la póliza",
+        "El saldo medio dispuesto",
+        "Los intereses liquidados"
+      ],
+      "correcta": 0,
+      "explicacion": "Es un porcentaje sobre el capital no dispuesto en el momento de la liquidación.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "La comisión de apertura de una póliza de crédito:",
+      "opciones": [
+        "Se calcula sobre el saldo medio dispuesto",
+        "Es un porcentaje sobre el límite de crédito, habitualmente entre el 0,25% y el 2%",
+        "Solo se paga si se excede el límite",
+        "Se paga trimestralmente en cada liquidación"
+      ],
+      "correcta": 1,
+      "explicacion": "Se aplica sobre el límite disponible, y se evita si la póliza se renueva tácitamente.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuál es la principal ventaja de la póliza de crédito?",
+      "opciones": [
+        "Consume muy pocas garantías gracias al endoso",
+        "El banco asume la insolvencia de los clientes",
+        "Es el instrumento más flexible y evita la sobrefinanciación",
+        "No tiene ningún coste por lo no dispuesto"
+      ],
+      "correcta": 2,
+      "explicacion": "Se adapta a plazos y cantidades necesarios; su inconveniente es que exige más garantías.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Por qué las entidades suelen exigir más garantías en una póliza de crédito?",
+      "opciones": [
+        "Porque se endosan títulos ejecutivos",
+        "Porque el plazo suele superar los cinco años",
+        "Porque el banco cubre la insolvencia de los clientes",
+        "Porque la falta de vencimientos periódicos aumenta su incertidumbre"
+      ],
+      "correcta": 3,
+      "explicacion": "Sin vencimientos periódicos el banco soporta más incertidumbre y pide avales o hipotecas.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Una póliza liquidada a 90 días tiene unos números deudores (Σ Si·di / 100) de 18.000. ¿Cuál es el saldo medio dispuesto?",
+      "opciones": [
+        "20.000 €",
+        "2.000 €",
+        "18.000 €",
+        "16.200 €"
+      ],
+      "correcta": 0,
+      "explicacion": "Sm = Números × 100 / Σdi = 18.000 × 100 / 90 = 20.000 €.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Con unos números deudores de 18.000 y un interés del 4% anual, ¿qué intereses liquida el banco (año de 360 días)?",
+      "opciones": [
+        "720 €",
+        "200 €",
+        "180 €",
+        "400 €"
+      ],
+      "correcta": 1,
+      "explicacion": "I = Números × (i·100)/360 = 18.000 × 4/360 = 200 €.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En una póliza, el coste del crédito no dispuesto se interpreta como el precio de:",
+      "opciones": [
+        "Los intereses de demora",
+        "La comisión de apertura",
+        "Una reserva de liquidez",
+        "El endoso de los efectos"
+      ],
+      "correcta": 2,
+      "explicacion": "Lo no dispuesto actúa como reserva de liquidez, cuyo coste es la comisión de disponibilidad.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En el descuento comercial, ¿cuándo se pagan intereses y gastos?",
+      "opciones": [
+        "Al vencimiento del efecto",
+        "Trimestralmente sobre el saldo medio",
+        "Solo si el cliente no paga",
+        "Al inicio, deduciéndolos del nominal (efecto tirón)"
+      ],
+      "correcta": 3,
+      "explicacion": "Se anticipa el nominal deduciendo intereses y gastos en el momento de la cesión.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Si el deudor no paga un efecto descontado a su vencimiento:",
+      "opciones": [
+        "La empresa que descontó debe devolver al banco lo recibido más los gastos",
+        "El banco asume la pérdida, porque es un descuento sin recurso",
+        "La deuda se traspasa al seguro de crédito automáticamente",
+        "El banco solo puede reclamar al deudor original"
+      ],
+      "correcta": 0,
+      "explicacion": "El descuento comercial es un anticipo «con recurso»: el banco no cubre la insolvencia.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Por qué el descuento comercial consume pocas garantías?",
+      "opciones": [
+        "Porque el banco asume el riesgo de insolvencia",
+        "Porque el endoso da al banco fuerza ejecutiva contra la empresa y contra el deudor",
+        "Porque su coste es muy bajo",
+        "Porque no requiere ningún documento"
+      ],
+      "correcta": 1,
+      "explicacion": "El banco, como tenedor legítimo del efecto, puede actuar con fuerza ejecutiva contra ambos.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuál es un inconveniente del descuento comercial?",
+      "opciones": [
+        "Exige más garantías que la póliza de crédito",
+        "Es muy difícil de conseguir para las pymes",
+        "Es inflexible y suele generar sobrefinanciación",
+        "El banco se queda con todas las facturas de la empresa"
+      ],
+      "correcta": 2,
+      "explicacion": "Una vez descontada la remesa no se retroceden los costes, y los efectos no se ajustan exactamente a las necesidades.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Se descuenta un efecto de 60.000 € a 60 días al 6% anual (año de 360 días). ¿Cuántos intereses se deducen?",
+      "opciones": [
+        "3.600 €",
+        "360 €",
+        "1.000 €",
+        "600 €"
+      ],
+      "correcta": 3,
+      "explicacion": "Intereses = 60.000 × 0,06 × 60/360 = 600 €.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Qué diferencia una línea de descuento de un descuento simple?",
+      "opciones": [
+        "La línea es una operación continua y repetitiva con un límite de efectos descontados",
+        "La línea no tiene coste de intereses",
+        "La línea es sin recurso",
+        "La línea se aplica solo a facturas, no a efectos"
+      ],
+      "correcta": 0,
+      "explicacion": "La línea de descuento, la más habitual, es continua y tiene un límite y unas condiciones; el simple se negocia efecto a efecto.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Qué distingue al anticipo de créditos comerciales del descuento comercial?",
+      "opciones": [
+        "El anticipo es sin recurso",
+        "En el anticipo no hay efectos comerciales ni endoso de títulos ejecutivos",
+        "El anticipo no tiene coste de intereses",
+        "En el anticipo el banco asume la insolvencia"
+      ],
+      "correcta": 1,
+      "explicacion": "Se anticipan facturas o recibos sin títulos ejecutivos; por eso, en caso de impago, cuesta más recobrar.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Qué tres funciones cumple la sociedad factor en el factoring (sin recurso)?",
+      "opciones": [
+        "Pagar a proveedores, anticipar y asegurar",
+        "Prestar, avalar y descontar efectos",
+        "Anticipar, cobrar y asumir el riesgo de insolvencia",
+        "Asegurar, analizar la solvencia e indemnizar sin anticipo"
+      ],
+      "correcta": 2,
+      "explicacion": "El factor anticipa el crédito, gestiona su cobro y asume la insolvencia.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "El factoring «con recurso» incluye:",
+      "opciones": [
+        "Cobertura de insolvencia y gestión del cobro, pero no anticipo",
+        "Solo la cobertura de insolvencia",
+        "Anticipo, cobro y cobertura de insolvencia",
+        "Anticipo financiero y gestión del cobro, pero no cobertura de insolvencia"
+      ],
+      "correcta": 3,
+      "explicacion": "Con recurso no cubre la insolvencia; el «sin anticipo» es el que no adelanta fondos.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En un factoring sobre facturas de 100.000 € con un 2% de comisión y un anticipo del 90% de lo que queda tras la comisión, ¿cuánto se anticipa antes de intereses?",
+      "opciones": [
+        "88.200 €",
+        "90.000 €",
+        "98.000 €",
+        "89.800 €"
+      ],
+      "correcta": 0,
+      "explicacion": "A = (100.000 − 2.000) × 0,9 = 88.200 €; los 9.800 € restantes se abonan al vencimiento.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En el factoring de exportación:",
+      "opciones": [
+        "Las operaciones son siempre con recurso",
+        "Suele intervenir un segundo factor en el país del importador",
+        "El deudor está en territorio nacional",
+        "No se cubre el riesgo de cambio"
+      ],
+      "correcta": 1,
+      "explicacion": "El factor nacional anticipa y contrata a un factor del país importador para cobrar y cubrir el riesgo; las operaciones son sin recurso.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Por qué el seguro de crédito no es, por sí solo, una forma de financiación?",
+      "opciones": [
+        "Porque solo cubre el 10% de la pérdida",
+        "Porque solo lo pueden contratar grandes empresas",
+        "Porque no hay anticipo de fondos",
+        "Porque es una operación a largo plazo"
+      ],
+      "correcta": 2,
+      "explicacion": "Indemniza entre el 70% y el 90% de la pérdida por impago, pero no anticipa dinero.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En el confirming, ¿quién contrata el servicio con la entidad financiera?",
+      "opciones": [
+        "El proveedor que quiere anticipar sus cobros",
+        "El cliente final del proveedor",
+        "La sociedad factor del país importador",
+        "La empresa deudora, que delega el pago de sus facturas a proveedores"
+      ],
+      "correcta": 3,
+      "explicacion": "La empresa «confirmadora» entrega las facturas de sus proveedores a la entidad, que se encarga del pago.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Para el proveedor, ¿qué ventaja tiene que su cliente haya contratado confirming?",
+      "opciones": [
+        "Accede a una financiación rápida sin consumir su capacidad de crédito bancario",
+        "Cobra siempre antes del vencimiento sin coste",
+        "Se libra de emitir facturas",
+        "Recibe un interés por esperar al vencimiento"
+      ],
+      "correcta": 0,
+      "explicacion": "Puede anticipar el cobro (normalmente sin recurso) sin usar sus propias líneas bancarias.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Una entidad de confirming ofrece anticipar 49.000 € por una factura de 50.000 € que vence en 90 días. ¿Cuál es el coste anual (interés simple, 360 días)?",
+      "opciones": [
+        "8,00%",
+        "8,16%",
+        "2,04%",
+        "4,08%"
+      ],
+      "correcta": 1,
+      "explicacion": "r = (50.000 − 49.000)/49.000 × 360/90 ≈ 8,16%.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Una operación da un efectivo de 9.800 € y obliga a pagar 10.000 € dentro de 72 días. ¿Cuál es su coste anual con interés simple (360 días)?",
+      "opciones": [
+        "2,04%",
+        "10,00%",
+        "10,20%",
+        "9,80%"
+      ],
+      "correcta": 2,
+      "explicacion": "r = (10.000 − 9.800)/9.800 × 360/72 ≈ 10,20%.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "En el factoring, el anticipo financiero en el momento de la cesión suele ser:",
+      "opciones": [
+        "Siempre el 100% del nominal sin deducir comisiones",
+        "Entre el 20% y el 50% del crédito",
+        "Solo la parte cubierta por el seguro de crédito",
+        "Entre el 80% y el 100% del crédito, y el resto se cobra al vencimiento"
+      ],
+      "correcta": 3,
+      "explicacion": "El factor anticipa entre el 80% y el 100%; el resto se abona al vencimiento.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "¿Cuál de estos servicios presta el factor además del anticipo?",
+      "opciones": [
+        "Evaluar la solvencia de los clientes y fijarles un límite de crédito",
+        "Pagar las facturas de los proveedores de la empresa",
+        "Emitir pagarés financieros en nombre de la empresa",
+        "Cubrir los litigios comerciales entre proveedor y cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "El factor califica a los clientes y les asigna un límite; no cubre litigios ni discrepancias.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    },
+    {
+      "pregunta": "Un banco liquida una póliza con 120 € de gastos sobre un saldo medio dispuesto de 20.000 € durante 90 días. ¿Cuál es el coste aproximado del crédito dispuesto (interés simple)?",
+      "opciones": [
+        "0,60%",
+        "2,40%",
+        "6,00%",
+        "1,20%"
+      ],
+      "correcta": 1,
+      "explicacion": "r = 120/20.000 × 360/90 = 2,40%.",
+      "referencia": "Tema 4",
+      "bloque": "Dirección Financiera",
+      "tema": "Tema 4. Financiación a corto"
+    }
+  ]
+}
