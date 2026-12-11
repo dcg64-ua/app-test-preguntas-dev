@@ -38480,6 +38480,1476 @@
             "referencia": "Examen UMH 08/07/2023, 2ª parte, pregunta 43 (reserva)",
             "bloque": "Temario específico UMH",
             "tema": "Examen oficial UMH 08/07/2023 (2ª parte)"
+        },
+        {
+            "pregunta": "Los Essential Science Indicators:",
+            "opciones": [
+                "Son indicadores bibliométricos de calidad.",
+                "Es una base de datos que aporta indicadores de calidad bibliométrica.",
+                "Es una base de datos de Clarivate Analytics que permite seguir tendencias en el ámbito de la investigación.",
+                "Reflejan la pertinencia de las bases de datos."
+            ],
+            "correcta": 2,
+            "explicacion": "Essential Science Indicators es una base de datos de Clarivate Analytics que permite analizar tendencias de la investigación y los trabajos más citados. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 1",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El Thesaurus de Embase recibe el nombre de:",
+            "opciones": [
+                "MeSH.",
+                "EMTREE.",
+                "ERIC.",
+                "ISI."
+            ],
+            "correcta": 1,
+            "explicacion": "El tesauro de Embase es EMTREE; MeSH es el de MEDLINE/PubMed. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 2",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si accedemos a WorldCat estamos consultando:",
+            "opciones": [
+                "Una base de datos sobre literatura.",
+                "Un catálogo colectivo de bibliotecas.",
+                "Una base de datos sobre recursos bibliotecarios.",
+                "El directorio de palabras claves utilizadas en la National Library of Medicine."
+            ],
+            "correcta": 1,
+            "explicacion": "WorldCat, de OCLC, es el mayor catálogo colectivo de bibliotecas del mundo. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 3",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuáles de los siguientes documentos son fuentes primarias?",
+            "opciones": [
+                "Monografías, ponencias de congresos e índices de citas.",
+                "Tesis doctorales, anuarios y bases de datos.",
+                "Catálogos, artículos científicos y patentes.",
+                "Patentes, tesis doctorales y normas."
+            ],
+            "correcta": 3,
+            "explicacion": "Patentes, tesis y normas contienen información original; índices, bases de datos y catálogos son fuentes secundarias. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 4",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Señala cuál es la elección más completa y correcta de recursos si queremos conocer los índices de impacto de una revista española:",
+            "opciones": [
+                "El Journal Citations Reports y el SCImago Journal Rank.",
+                "El Journal Citations Reports, SCImago Journal Rank e In-Recs.",
+                "El Journal Citations Reports, SCImago Journal Rank e ÍnDICEs-CSIC.",
+                "El Journal Citations Reports, SCImago Journal Rank y Dialnet."
+            ],
+            "correcta": 1,
+            "explicacion": "El manual añade a JCR y SJR el índice de impacto español In-Recs. Nota: In-Recs dejó de actualizarse hacia 2011, por lo que hoy esta respuesta está desfasada. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 5",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuáles de los siguientes documentos son fuentes secundarias?",
+            "opciones": [
+                "Catálogos de bibliotecas y bases de datos.",
+                "Artículos científicos y enciclopedias.",
+                "Monografías y diccionarios.",
+                "Bases de datos y artículos científicos."
+            ],
+            "correcta": 0,
+            "explicacion": "Catálogos y bases de datos describen y remiten a documentos primarios, por eso son fuentes secundarias. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 6",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Las tesis doctorales se consideran fuentes:",
+            "opciones": [
+                "Primarias.",
+                "Secundarias.",
+                "Terciarias.",
+                "Referenciales."
+            ],
+            "correcta": 0,
+            "explicacion": "La tesis doctoral aporta información original, por lo que es una fuente primaria. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 7",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál es el código identificador a nivel internacional para las publicaciones seriadas?",
+            "opciones": [
+                "ISBN.",
+                "ISSN.",
+                "NIPO.",
+                "ISBD."
+            ],
+            "correcta": 1,
+            "explicacion": "El ISSN identifica las publicaciones seriadas; el ISBN, las monografías. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 8",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Qué fuente es más adecuada para conocer la producción científica de una universidad concreta?",
+            "opciones": [
+                "Su repositorio institucional, si lo tiene.",
+                "Las bases de datos del CSIC.",
+                "WorldCat.",
+                "TESEO."
+            ],
+            "correcta": 0,
+            "explicacion": "El repositorio institucional recoge y difunde la producción científica de la propia universidad. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 9",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si un investigador necesita conocer la producción científica española en el ámbito de la salud le recomendaremos que acceda a:",
+            "opciones": [
+                "ÍnDICEs-CSIC, Dialnet, Scopus y PubMed.",
+                "ÍnDICEs-CSIC y WOS.",
+                "CINAHL.",
+                "WOS."
+            ],
+            "correcta": 0,
+            "explicacion": "Es la combinación más completa: bases españolas (ÍnDICEs-CSIC, Dialnet) más las internacionales de ciencias de la salud (Scopus, PubMed). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 10",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un elemento muy importante para valorar la calidad de las publicaciones científicas es:",
+            "opciones": [
+                "La utilización del idioma inglés.",
+                "La utilización de descriptores normalizados.",
+                "La utilización del sistema de peer review.",
+                "La utilización de autores de reconocido prestigio."
+            ],
+            "correcta": 2,
+            "explicacion": "La revisión por pares (peer review) es el principal mecanismo de control de calidad de la publicación científica. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 11",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La principal diferencia entre un catálogo y una base de datos es:",
+            "opciones": [
+                "Una base de datos recoge documentos internacionales y un catálogo documentos nacionales.",
+                "Una base de datos informa sobre documentos y sobre su contenido, y el catálogo, además, lo localiza.",
+                "Una base de datos informa sobre documentos especializados en un tema concreto y un catálogo informa sobre documentos de cualquier ámbito temático.",
+                "Un catálogo es de acceso libre y gratuito y una base de datos es siempre de pago."
+            ],
+            "correcta": 1,
+            "explicacion": "El catálogo, además de describir el documento, indica dónde se encuentra (signatura, biblioteca). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 12",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si estamos interesados en conocer datos bibliométricos de publicaciones científicas debemos consultar:",
+            "opciones": [
+                "Scopus.",
+                "WOS y Scopus.",
+                "ÍnDICEs-CSIC y JCR.",
+                "Scopus y Embase."
+            ],
+            "correcta": 1,
+            "explicacion": "WOS y Scopus son las dos grandes bases de datos de citas que ofrecen indicadores bibliométricos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 13",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Qué bases de datos son imprescindibles para que el investigador localice patentes?",
+            "opciones": [
+                "Scopus, Derwent Innovation Index e INPADOC.",
+                "Solo Scopus.",
+                "Solo Derwent Innovation Index.",
+                "Solo INPADOC."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: todas (Scopus, Derwent Innovation Index e INPADOC) recogen información sobre patentes. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 14",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Dialnet es:",
+            "opciones": [
+                "Un portal de difusión de la producción científica hispana de carácter interdisciplinar.",
+                "Una base de datos multidisciplinar especializada en ciencias sociales.",
+                "Un portal de difusión de la producción hispana especializada en ciencias sociales y humanidades.",
+                "Una base de datos de la producción hispana especializada en ciencias de la salud."
+            ],
+            "correcta": 0,
+            "explicacion": "Dialnet, de la Universidad de La Rioja, es un portal interdisciplinar de difusión de la producción científica hispana. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 15",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Una de las principales bases de datos especializadas en literatura gris es:",
+            "opciones": [
+                "ERIC.",
+                "OpenGrey.",
+                "CINAHL.",
+                "IOP."
+            ],
+            "correcta": 1,
+            "explicacion": "OpenGrey (antes SIGLE) estaba especializada en literatura gris europea. Nota: OpenGrey dejó de mantenerse en 2020. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 16",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Según el manual, en el área de Humanidades y Ciencias Sociales la información se caracteriza por:",
+            "opciones": [
+                "Un dominio incuestionable del idioma inglés como lengua de trasmisión.",
+                "Difundirse a través, sobre todo, de ponencias de congresos y de artículos de revista.",
+                "Difundirse a través de catálogos colectivos de bibliotecas.",
+                "La nula obsolescencia menos en el área del derecho."
+            ],
+            "correcta": 3,
+            "explicacion": "En humanidades la información envejece muy poco (baja obsolescencia), salvo en derecho, donde la normativa cambia continuamente. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 17",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Las fuentes de información en la web social se caracterizan sobre todo por:",
+            "opciones": [
+                "Su enorme difusión en la comunidad científica.",
+                "Su gran dinamismo y rapidez de comunicación.",
+                "Ser principalmente en inglés.",
+                "Ser, sobre todo, utilizadas por los especialistas del área de la salud."
+            ],
+            "correcta": 1,
+            "explicacion": "Blogs, wikis y redes sociales destacan por su dinamismo y la rapidez con que comunican la información. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 18",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "A un usuario que desee conocer las últimas publicaciones sobre electromagnetismo le recomendaríamos la utilización de:",
+            "opciones": [
+                "INSPEC.",
+                "FSTA.",
+                "PLoS.",
+                "DOAJ."
+            ],
+            "correcta": 0,
+            "explicacion": "INSPEC está especializada en física, electrónica e ingeniería eléctrica; FSTA es de ciencia de los alimentos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 19",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Las bases de datos estructuran la información en:",
+            "opciones": [
+                "Registros bibliográficos.",
+                "Datos bibliográficos.",
+                "Campos de fuentes.",
+                "Tesauros temáticos."
+            ],
+            "correcta": 0,
+            "explicacion": "La unidad de información de una base de datos es el registro, dividido a su vez en campos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 20",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Avery es una base de datos:",
+            "opciones": [
+                "Especializada en el ámbito de salud.",
+                "Especializada en el campo de la literatura.",
+                "Especializada en el área de la educación.",
+                "Multidisciplinar."
+            ],
+            "correcta": 3,
+            "explicacion": "El manual la clasifica como multidisciplinar. Nota: Avery Index to Architectural Periodicals es en realidad una base especializada en arquitectura, así que la respuesta oficial parece errónea. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 21",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La biblioteca Cochrane es una base de datos especializada en:",
+            "opciones": [
+                "La medicina basada en la evidencia.",
+                "El área de la ingeniería.",
+                "El área de la aeronáutica.",
+                "El área de la arquitectura."
+            ],
+            "correcta": 0,
+            "explicacion": "The Cochrane Library reúne revisiones sistemáticas para la medicina basada en la evidencia. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 22",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si deseamos conocer cuáles son las tesis doctorales españolas leídas sobre un tema concreto debemos acudir a:",
+            "opciones": [
+                "Teseo.",
+                "WOK.",
+                "NTIS.",
+                "ICYT."
+            ],
+            "correcta": 0,
+            "explicacion": "TESEO es la base de datos del Ministerio con las tesis doctorales leídas en universidades españolas. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 23",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La Wikipedia es:",
+            "opciones": [
+                "Un blog.",
+                "Una enciclopedia en idioma inglés.",
+                "Una enciclopedia colaborativa.",
+                "Un diccionario."
+            ],
+            "correcta": 2,
+            "explicacion": "Wikipedia es una enciclopedia libre, multilingüe y elaborada de forma colaborativa. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 24",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuáles de las siguientes son fuentes de información importantes para la localización de monografías?",
+            "opciones": [
+                "ISBN, WorldCat y Books in Print.",
+                "Solo el ISBN.",
+                "Solo WorldCat.",
+                "Solo Books in Print."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: todas; la base de datos del ISBN, WorldCat y Books in Print sirven para localizar monografías. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 25",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Scopus es una base de datos interdisciplinar en la que podemos encontrar, además de información sobre artículos científicos, información sobre:",
+            "opciones": [
+                "Citas recibidas, calidad científica de las revistas y patentes.",
+                "Solo citas recibidas.",
+                "Solo la calidad científica de las revistas.",
+                "Solo patentes."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: todas; Scopus ofrece citas recibidas, métricas de revistas (CiteScore, SJR) y patentes. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 26",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Las principales bases de datos españolas para conocer la producción científica nacional son:",
+            "opciones": [
+                "ÍnDICEs-CSIC y Dialnet.",
+                "Repositorios institucionales y Dialnet.",
+                "DOAJ, WOS y Scopus.",
+                "IN-RECS, IN-RECJ y REBIUN."
+            ],
+            "correcta": 0,
+            "explicacion": "ÍnDICEs-CSIC y Dialnet son las grandes bases bibliográficas españolas de producción científica. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 27",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La base de datos PASCAL está especializada en:",
+            "opciones": [
+                "Es multidisciplinar.",
+                "El ámbito de las humanidades.",
+                "Arquitectura.",
+                "El ámbito de la ciencia y la tecnología."
+            ],
+            "correcta": 3,
+            "explicacion": "PASCAL, del INIST-CNRS francés, cubría ciencia y tecnología. Nota: dejó de actualizarse a mediados de la década de 2010. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 28",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El recurso más idóneo para acceder a la legislación de la Unión Europea es:",
+            "opciones": [
+                "Tirant online.",
+                "Eur-Lex.",
+                "Eur-Europ.",
+                "Eur-Aranzadi."
+            ],
+            "correcta": 1,
+            "explicacion": "EUR-Lex es el acceso oficial y gratuito al Derecho de la Unión Europea. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 29",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Una de las bases de datos más utilizadas para identificar las publicaciones periódicas es:",
+            "opciones": [
+                "El portal de ISSN.",
+                "El portal de ISBN.",
+                "REBIUN.",
+                "NTIS."
+            ],
+            "correcta": 0,
+            "explicacion": "El portal del ISSN recoge los registros de las publicaciones seriadas de todo el mundo. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 30",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El factor de impacto es un indicador bibliométrico:",
+            "opciones": [
+                "Relacionado con las bases de datos WOS.",
+                "Relacionado con la base de datos SCOPUS.",
+                "Relacionado con la base de datos EMBASE.",
+                "Relacionado con la base de datos PUBMED."
+            ],
+            "correcta": 0,
+            "explicacion": "El factor de impacto se calcula en el Journal Citation Reports a partir de las citas de la Web of Science. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 31",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El DOI es:",
+            "opciones": [
+                "Una base de datos multidisciplinar.",
+                "Una base de datos especializada en objetos digitales.",
+                "Un identificador de objetos digitales como revistas completas, artículos de revista, libros, vídeos.",
+                "Un directorio de identificadores digitales."
+            ],
+            "correcta": 2,
+            "explicacion": "El DOI (Digital Object Identifier) es un identificador persistente de objetos digitales. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 32",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Journal Citation Reports:",
+            "opciones": [
+                "Ofrece dos ediciones, Science Edition y Social Science Edition.",
+                "Ofrece dos ediciones, en español y en inglés.",
+                "Permite el acceso del SJR.",
+                "Permite el acceso del EigenFactor."
+            ],
+            "correcta": 0,
+            "explicacion": "JCR se publicaba en dos ediciones, Science y Social Sciences. Nota: JCR también muestra el Eigenfactor Score y desde 2021-2023 incluye además AHCI y ESCI, así que la respuesta oficial está algo desfasada. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 33",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál de los siguientes recursos no es de carácter general?",
+            "opciones": [
+                "SCOPUS.",
+                "ICONDA.",
+                "WOS.",
+                "InDICEs-CSIC."
+            ],
+            "correcta": 1,
+            "explicacion": "ICONDA está especializada en construcción y arquitectura; las demás son multidisciplinares. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 34",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si necesitas citar los documentos que has encontrado en las bases de datos, puedes usar:",
+            "opciones": [
+                "Zotero o Mendeley.",
+                "Reference CB.",
+                "UpToDate.",
+                "ArXiv."
+            ],
+            "correcta": 0,
+            "explicacion": "Zotero y Mendeley son gestores de referencias bibliográficas que generan citas y bibliografías. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 23, pregunta 35",
+            "bloque": "Tema 23 (MAD). Fuentes de información",
+            "tema": "Tema 23 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los lenguajes documentales se utilizan para:",
+            "opciones": [
+                "La indización y la ordenación sistemática de documentos.",
+                "Solo la indización de documentos.",
+                "Solo la ordenación sistemática de documentos.",
+                "La traducción de documentos."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: sirven tanto para indizar como para ordenar sistemáticamente los documentos (la opción original era «a) y b) son correctas»). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 1",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un sinónimo de lenguaje documental es:",
+            "opciones": [
+                "Lenguaje de indización.",
+                "Lenguaje de resumen.",
+                "Lenguaje de traducción.",
+                "Lenguaje de documento."
+            ],
+            "correcta": 0,
+            "explicacion": "Al lenguaje documental también se le llama lenguaje de indización, porque se usa para representar el contenido de los documentos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 2",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El lenguaje natural se puede utilizar en Documentación:",
+            "opciones": [
+                "Nunca, porque siempre necesitaremos los lenguajes documentales.",
+                "Siempre, porque es un sinónimo de lenguaje documental.",
+                "En algunas ocasiones.",
+                "Únicamente en la catalogación descriptiva."
+            ],
+            "correcta": 2,
+            "explicacion": "El lenguaje natural puede emplearse en algunas ocasiones (p. ej., en sistemas de texto libre), aunque presenta problemas de ambigüedad y falta de normalización. Se ha sustituido el distractor «Ninguna de las respuestas es válida». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 3",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los orígenes de la práctica del análisis documental se encuentran:",
+            "opciones": [
+                "En la segunda mitad del siglo XX.",
+                "A finales del siglo XIX.",
+                "En la invención de la imprenta.",
+                "En la Antigüedad."
+            ],
+            "correcta": 3,
+            "explicacion": "La práctica de describir y organizar el contenido de los documentos se remonta a la Antigüedad (bibliotecas y archivos antiguos). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 4",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿A qué clase de lenguaje documental pertenece el unitérmino?",
+            "opciones": [
+                "A los lenguajes de estructura jerárquica.",
+                "A los lenguajes de estructura combinatoria.",
+                "A los lenguajes de estructura arborescente.",
+                "A los tesauros."
+            ],
+            "correcta": 1,
+            "explicacion": "Los unitérminos se combinan entre sí en el momento de la búsqueda, por lo que son lenguajes de estructura combinatoria. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 5",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los principios de los encabezamientos de materia son obra de:",
+            "opciones": [
+                "Paul Otlet.",
+                "Dewey.",
+                "Cutter.",
+                "Taube."
+            ],
+            "correcta": 2,
+            "explicacion": "Charles A. Cutter formuló en sus Reglas para un Catálogo-Diccionario los principios de los encabezamientos de materia. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 6",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿A qué clase de lenguaje documental pertenecen los encabezamientos de materia?",
+            "opciones": [
+                "A los lenguajes de estructura jerárquica.",
+                "A los lenguajes de estructura combinatoria.",
+                "A los lenguajes de estructura arborescente.",
+                "A ninguno de ellos."
+            ],
+            "correcta": 1,
+            "explicacion": "El manual los incluye entre los lenguajes de estructura combinatoria, ya que el encabezamiento puede combinarse con subencabezamientos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 7",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El principio de entrada directa caracteriza a:",
+            "opciones": [
+                "Los lenguajes documentales facetados.",
+                "Los encabezamientos de materia.",
+                "Los unitérminos.",
+                "La Clasificación Decimal Universal."
+            ],
+            "correcta": 1,
+            "explicacion": "El principio de entrada directa (y específica), enunciado por Cutter, es propio de los encabezamientos de materia. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 8",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un subencabezamiento:",
+            "opciones": [
+                "Se utiliza para asignar a un documento una materia secundaria.",
+                "Los subencabezamientos no existen.",
+                "Se utiliza para delimitar el sentido de un encabezamiento principal.",
+                "Es la traducción en otro idioma del encabezamiento principal."
+            ],
+            "correcta": 2,
+            "explicacion": "El subencabezamiento acota o precisa el encabezamiento principal (por aspecto, lugar, época o forma). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 9",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Podemos afirmar que la lista de encabezamientos de materia más importante del mundo es:",
+            "opciones": [
+                "Sears List of Subject Headings.",
+                "La lista de encabezamientos de materia de la UNESCO.",
+                "Répertoire de vedettes-matière de la Universidad Laval.",
+                "Library of Congress Subject Headings."
+            ],
+            "correcta": 3,
+            "explicacion": "La LCSH de la Biblioteca del Congreso es la lista de encabezamientos más extensa e influyente del mundo. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 10",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál es el índice permutado que no destaca las palabras indizadas fuera del texto?",
+            "opciones": [
+                "KWIC.",
+                "KWOC.",
+                "KWAC.",
+                "SLIC."
+            ],
+            "correcta": 0,
+            "explicacion": "En el KWIC (Key Word In Context) la palabra clave permanece dentro de su contexto, sin extraerse fuera del texto. Se ha sustituido el distractor «b) y c) son ciertas». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 11",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La Clasificación Decimal Universal es:",
+            "opciones": [
+                "Un lenguaje documental poscoordinado.",
+                "Un lenguaje documental de estructura combinatoria.",
+                "Un lenguaje documental de estructura jerárquica.",
+                "Un lenguaje libre."
+            ],
+            "correcta": 2,
+            "explicacion": "La CDU organiza el conocimiento en clases y subclases de lo general a lo particular, por lo que es un lenguaje de estructura jerárquica. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 12",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un tesauro es:",
+            "opciones": [
+                "Un lenguaje documental postcoordinado.",
+                "Un lenguaje documental de estructura arborescente.",
+                "Un lenguaje documental de estructura jerárquica.",
+                "Un lenguaje libre."
+            ],
+            "correcta": 0,
+            "explicacion": "En el tesauro los descriptores se combinan en el momento de la búsqueda, por lo que es un lenguaje poscoordinado. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 13",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un tesauro está compuesto por:",
+            "opciones": [
+                "Descriptores.",
+                "Unitérminos.",
+                "Clasificaciones facetadas.",
+                "Descriptores y no descriptores."
+            ],
+            "correcta": 3,
+            "explicacion": "El tesauro contiene descriptores (términos preferentes) y no descriptores (sinónimos o términos no preferentes que remiten a ellos). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 14",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En un tesauro un periodo de tiempo (por ejemplo «siglo XX») puede ser:",
+            "opciones": [
+                "No pueden existir periodos cronológicos en un tesauro.",
+                "Un identificador.",
+                "Un descriptor cronológico.",
+                "Una notación."
+            ],
+            "correcta": 2,
+            "explicacion": "Los periodos de tiempo se recogen en el tesauro como descriptores cronológicos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 15",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En un tesauro la abreviatura «USE» se aplica para:",
+            "opciones": [
+                "Remitir de un término no preferente a uno preferente.",
+                "Remitir de un término preferente a uno no preferente.",
+                "Remitir a un término más general.",
+                "Remitir a un término más específico."
+            ],
+            "correcta": 0,
+            "explicacion": "USE remite desde el no descriptor al descriptor preferente; su recíproca es UP (usado por). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 16",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En un tesauro la abreviatura TR se aplica para:",
+            "opciones": [
+                "Remitir al término más general de su clase, el término cabecera.",
+                "Remitir a un término genérico.",
+                "Remitir a un término relacionado.",
+                "Remitir a un término específico."
+            ],
+            "correcta": 2,
+            "explicacion": "TR significa «término relacionado» y expresa la relación asociativa. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 17",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En un tesauro las relaciones jerárquicas se expresan mediante las abreviaturas:",
+            "opciones": [
+                "TG y TE.",
+                "USE y UP.",
+                "NA y SN.",
+                "TR y UP."
+            ],
+            "correcta": 0,
+            "explicacion": "Las relaciones jerárquicas se expresan con TG (término genérico) y TE (término específico). Se ha sustituido el distractor «Todas las respuestas son correctas». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 18",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La forma de presentación gráfica más simple en un tesauro es:",
+            "opciones": [
+                "El diagrama de flechas.",
+                "Terminogramas.",
+                "Índices auxiliares.",
+                "Diagramas arborescentes."
+            ],
+            "correcta": 3,
+            "explicacion": "Según el manual, los diagramas arborescentes son la presentación gráfica más sencilla de las relaciones del tesauro. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 19",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si en la elaboración de un tesauro decidimos utilizar el método analítico o directo:",
+            "opciones": [
+                "Su elaboración será más lenta y costosa.",
+                "Su elaboración será más rápida y menos costosa.",
+                "La elección del método no influirá en el tiempo ni en el coste final.",
+                "Su elaboración será más rápida, aunque más costosa."
+            ],
+            "correcta": 0,
+            "explicacion": "El método analítico extrae los términos directamente de los documentos, lo que hace la elaboración más lenta y costosa. Se ha sustituido el distractor «Ninguna de las respuestas es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 20",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Reglas para un Catálogo-Diccionario es una obra de:",
+            "opciones": [
+                "Javier Laso de la Vega.",
+                "Cutter.",
+                "Dewey.",
+                "Ranganathan."
+            ],
+            "correcta": 1,
+            "explicacion": "Rules for a Dictionary Catalog (1876) es obra de Charles A. Cutter. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 21",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Mediante qué abreviatura se expresan las relaciones asociativas en un tesauro?",
+            "opciones": [
+                "UP.",
+                "USE.",
+                "TG.",
+                "TR."
+            ],
+            "correcta": 3,
+            "explicacion": "Las relaciones asociativas se expresan con TR (término relacionado). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 22",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La siguiente expresión «Mujeres rurales-España-Historia» puede aparecer en:",
+            "opciones": [
+                "Un tesauro.",
+                "Un índice permutado KWIC.",
+                "Un encabezamiento de materia.",
+                "Una lista de descriptores."
+            ],
+            "correcta": 2,
+            "explicacion": "Es un encabezamiento precoordinado con subencabezamientos (geográfico y de aspecto), propio de las listas de encabezamientos de materia. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 23",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La lista Sears tiene su origen en:",
+            "opciones": [
+                "La Lista de encabezamientos de materia de la OEA.",
+                "La Library of Congress Subject Headings.",
+                "El tesauro de la UNESCO.",
+                "El Répertoire de vedettes-matière de la Universidad de Laval."
+            ],
+            "correcta": 1,
+            "explicacion": "La lista Sears nació como adaptación simplificada de la LCSH para bibliotecas pequeñas. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 24",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En la elaboración de un tesauro participan los siguientes elementos:",
+            "opciones": [
+                "Documentalistas exclusivamente.",
+                "Documentalistas y especialistas en tesauros.",
+                "Documentalistas y especialistas en la materia.",
+                "Documentalistas y usuarios."
+            ],
+            "correcta": 2,
+            "explicacion": "El tesauro se elabora con documentalistas y especialistas en la materia que cubre. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 25",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En un tesauro la sección sistemática contiene:",
+            "opciones": [
+                "Los diagramas de flechas.",
+                "Los índices auxiliares.",
+                "Las categorías o jerarquías.",
+                "Las notas de aplicación."
+            ],
+            "correcta": 2,
+            "explicacion": "La parte sistemática presenta los descriptores agrupados en categorías o jerarquías. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 26",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál es el principal inconveniente del lenguaje natural en la Documentación?",
+            "opciones": [
+                "La falta de normalización, la asociación de ideas y la ambigüedad.",
+                "Solo la falta de normalización.",
+                "Solo la ambigüedad.",
+                "Solo la asociación de ideas."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: todas son inconvenientes del lenguaje natural (la opción original era «Todas las respuestas son válidas»). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 27",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los unitérminos se componen de:",
+            "opciones": [
+                "Términos simples.",
+                "Términos simples o compuestos.",
+                "Descriptores unívocos.",
+                "Materias generales."
+            ],
+            "correcta": 0,
+            "explicacion": "El unitérmino es, por definición, un término simple (una sola palabra). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 28",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Con qué relacionarías a Mooers?",
+            "opciones": [
+                "Las clasificaciones enciclopédicas.",
+                "Las listas de encabezamientos de materias.",
+                "Los unitérminos.",
+                "Los descriptores."
+            ],
+            "correcta": 3,
+            "explicacion": "Calvin Mooers acuñó el concepto de «descriptor» en el ámbito de la recuperación de información. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 29",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál sería el orden correcto en un encabezamiento de materia?",
+            "opciones": [
+                "España–Siglo XX–Educación.",
+                "Educación–España–Siglo XX.",
+                "Siglo XX–Educación–España.",
+                "España–Educación–Siglo XX."
+            ],
+            "correcta": 1,
+            "explicacion": "Primero va la materia, luego el subencabezamiento geográfico y después el cronológico. Se ha sustituido el distractor «Ninguna de las respuestas es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 30",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En 2014 se aprobó una nueva norma sobre tesauros, UNE-ISO 25964, que se titula:",
+            "opciones": [
+                "Directrices para la creación y desarrollo de tesauros multilingües.",
+                "Tesauros e interoperabilidad con otros vocabularios.",
+                "Directrices para el establecimiento y desarrollo de tesauros monolingües.",
+                "Directrices para la elaboración de tesauros terminológicos."
+            ],
+            "correcta": 1,
+            "explicacion": "La UNE-ISO 25964 se titula «Tesauros e interoperabilidad con otros vocabularios». Se ha sustituido el distractor «Ninguna de las respuestas es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 31",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cómo se llama el método que se emplea en el proceso de diseño de un tesauro si consiste en la extracción de términos a partir de fuentes secundarias y terciarias?",
+            "opciones": [
+                "Método sintético.",
+                "Método analítico.",
+                "Método directo.",
+                "Método mixto."
+            ],
+            "correcta": 0,
+            "explicacion": "El método sintético parte de fuentes secundarias y terciarias (otros tesauros, diccionarios, clasificaciones), frente al analítico, que parte de los documentos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 32",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál es el acrónimo de la Lista de Encabezamientos de Materia para las Bibliotecas públicas?",
+            "opciones": [
+                "LIM.",
+                "LEN.",
+                "LEMB.",
+                "LEM."
+            ],
+            "correcta": 3,
+            "explicacion": "La Lista de Encabezamientos de Materia para las Bibliotecas Públicas se conoce como LEM. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 33",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Según el principio de entrada directa de Cutter, ¿cuál de los siguientes encabezamientos no sigue este principio?",
+            "opciones": [
+                "Análisis documental.",
+                "Documentación-análisis.",
+                "Lenguaje natural.",
+                "Tesauro."
+            ],
+            "correcta": 1,
+            "explicacion": "«Documentación-análisis» entra por el término general en lugar de por el concepto directo y específico («Análisis documental»). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 34",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En el entorno de la organización del conocimiento, SKOS se ha creado para:",
+            "opciones": [
+                "Migrar a la web semántica sistemas de organización del conocimiento ya existentes y proporcionar un lenguaje conceptual de modelado muy sencillo e intuitivo.",
+                "Solo migrar a la web semántica sistemas de organización del conocimiento ya existentes.",
+                "Solo proporcionar un lenguaje conceptual de modelado muy sencillo e intuitivo.",
+                "Diseñar una nueva clase de tesauros."
+            ],
+            "correcta": 0,
+            "explicacion": "Respuesta oficial: SKOS cumple ambas funciones (la opción original era «a) y b) son correctas»). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 25, pregunta 35",
+            "bloque": "Tema 25 (MAD). Los lenguajes documentales y los tesauros",
+            "tema": "Tema 25 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El análisis documental forma parte de:",
+            "opciones": [
+                "La selección y adquisición de la colección.",
+                "La difusión de la información.",
+                "El tratamiento documental de la colección.",
+                "La conservación de la colección."
+            ],
+            "correcta": 1,
+            "explicacion": "Según la solución oficial, el análisis documental se enmarca en la difusión de la información, ya que su fin es representar los documentos para recuperarlos y difundirlos. Respuesta oficial: la difusión de la información; se sustituyó el distractor «Ninguna de las respuestas es la correcta». Nota: muchos manuales lo sitúan dentro del tratamiento documental; aquí se mantiene la respuesta oficial. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 1",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál de las siguientes operaciones es un análisis documental de forma?",
+            "opciones": [
+                "La indización por descriptores.",
+                "La condensación.",
+                "La traducción.",
+                "La catalogación."
+            ],
+            "correcta": 3,
+            "explicacion": "La catalogación describe los aspectos formales o externos del documento, por lo que es análisis de forma; indización y condensación son análisis de contenido. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 2",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los lenguajes documentales están directamente relacionados con:",
+            "opciones": [
+                "El análisis documental de contenido.",
+                "El análisis documental de forma.",
+                "La conservación preventiva.",
+                "La descripción bibliográfica."
+            ],
+            "correcta": 0,
+            "explicacion": "Los lenguajes documentales (tesauros, clasificaciones, encabezamientos) sirven para representar el contenido temático, es decir, para el análisis de contenido. Respuesta oficial: el análisis documental de contenido; se sustituyó el distractor «Ninguno de ellos». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 3",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El CINDOC ha sido:",
+            "opciones": [
+                "Un centro de documentación internacional.",
+                "Un centro de documentación especializado en informes técnicos.",
+                "Un centro de documentación estatal.",
+                "Un centro de documentación privado de ámbito europeo."
+            ],
+            "correcta": 2,
+            "explicacion": "El CINDOC (Centro de Información y Documentación Científica) fue un centro estatal dependiente del CSIC. Respuesta oficial: un centro de documentación estatal; se sustituyó el distractor «Las respuestas a) y b) son ciertas». Nota: en 2007 se integró en el Centro de Ciencias Humanas y Sociales del CSIC, de ahí el «ha sido». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 4",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los centros de documentación realizan tareas de:",
+            "opciones": [
+                "Catalogación de su colección.",
+                "Indización y resumen exclusivamente de literatura gris.",
+                "Elaboración de lenguajes documentales para otros centros.",
+                "Indización y resumen de documentos especializados."
+            ],
+            "correcta": 3,
+            "explicacion": "Lo característico de los centros de documentación es el análisis de contenido (indización y resumen) de documentos especializados, no solo de literatura gris. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 5",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un importante centro de documentación francés es:",
+            "opciones": [
+                "ISI.",
+                "INSPEC.",
+                "CNRS.",
+                "CAS."
+            ],
+            "correcta": 2,
+            "explicacion": "El CNRS (Centre National de la Recherche Scientifique) es francés; ISI y CAS son estadounidenses e INSPEC es británico. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 6",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Qué nombre reciben los profesionales dedicados al análisis documental de contenido?",
+            "opciones": [
+                "Catalogadores.",
+                "Solo indizadores.",
+                "Solo resumidores.",
+                "Indizadores y resumidores."
+            ],
+            "correcta": 3,
+            "explicacion": "El análisis de contenido comprende la indización y el resumen, por lo que sus profesionales son indizadores y resumidores; los catalogadores hacen análisis de forma. Respuesta oficial: «Las respuestas b) y c) son correctas» (indizadores y resumidores). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 7",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La siguiente definición «Una representación abreviada y precisa del contenido de un documento, sin interpretación ni crítica» corresponde a:",
+            "opciones": [
+                "Una traducción.",
+                "Una indización.",
+                "Un resumen documental.",
+                "Una clasificación sistemática."
+            ],
+            "correcta": 2,
+            "explicacion": "Es la definición clásica (ISO 214) de resumen documental: representación abreviada y precisa del contenido sin interpretación ni crítica. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 8",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Physics Abstract era:",
+            "opciones": [
+                "Un repertorio de resúmenes documentales.",
+                "Un tesauro.",
+                "Un catálogo de biblioteca especializado en física.",
+                "Una revista electrónica."
+            ],
+            "correcta": 0,
+            "explicacion": "Physics Abstracts era un repertorio (revista de resúmenes) que recogía resúmenes de la literatura de física. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 9",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un resumen indicativo contiene aproximadamente:",
+            "opciones": [
+                "Entre 500 y 2000 palabras.",
+                "Entre 50 y 200 palabras.",
+                "Unas 500 palabras.",
+                "Menos de 20 palabras."
+            ],
+            "correcta": 1,
+            "explicacion": "El resumen indicativo es breve, de unas 50 a 200 palabras, y solo indica de qué trata el documento. Respuesta oficial: entre 50 y 200 palabras; se sustituyó el distractor «Ninguna de las respuestas es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 10",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Un resumen analítico contiene:",
+            "opciones": [
+                "La misma información que el resumen informativo y además contiene descriptores.",
+                "La misma información que el resumen informativo/indicativo.",
+                "Menor información que el resumen informativo.",
+                "Mayor información que el resumen informativo."
+            ],
+            "correcta": 3,
+            "explicacion": "Según el manual, el resumen analítico es el más extenso y aporta mayor información que el resumen informativo. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 11",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Abstract es un sinónimo de:",
+            "opciones": [
+                "Resumen documental.",
+                "Índice de descriptores.",
+                "Base de datos.",
+                "Centro de documentación."
+            ],
+            "correcta": 0,
+            "explicacion": "«Abstract» es el término inglés para el resumen documental. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 12",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El resultado de la indización son los:",
+            "opciones": [
+                "Solo descriptores.",
+                "Solo encabezamientos de materia.",
+                "Resúmenes documentales.",
+                "Descriptores y encabezamientos de materia."
+            ],
+            "correcta": 3,
+            "explicacion": "La indización traduce el contenido a un lenguaje documental, cuyo resultado son descriptores o encabezamientos de materia; los resúmenes son producto del resumen. Respuesta oficial: «Las respuestas a) y b) son ciertas» (descriptores y encabezamientos de materia). (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 13",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El creador de la indización mediante descriptores fue:",
+            "opciones": [
+                "Taube.",
+                "Otlet.",
+                "Mooers.",
+                "Luhn."
+            ],
+            "correcta": 2,
+            "explicacion": "Calvin Mooers acuñó el término «descriptor» y desarrolló la indización mediante descriptores; Taube creó el unitermo. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 14",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los descriptores son un componente esencial de:",
+            "opciones": [
+                "Los encabezamientos de materias.",
+                "Los resúmenes documentales.",
+                "Los índices KWIC.",
+                "Los tesauros."
+            ],
+            "correcta": 3,
+            "explicacion": "Los tesauros son lenguajes documentales formados por descriptores (y no descriptores) relacionados entre sí. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 15",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Los índices de materias que aparecen al final de algunos libros:",
+            "opciones": [
+                "No son índices.",
+                "Son una forma de indizar.",
+                "Son índices manuales.",
+                "Son resúmenes documentales."
+            ],
+            "correcta": 1,
+            "explicacion": "Los índices de materias recogen los conceptos tratados en el libro con remisión a sus páginas, por lo que son una forma de indizar. Respuesta oficial: son una forma de indizar; se sustituyó el distractor «Ninguna de las respuestas es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 16",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Según el manual, los metadatos son:",
+            "opciones": [
+                "Una forma de indizar.",
+                "Resúmenes automáticos.",
+                "Los descriptores que utiliza la UNESCO en su tesauro.",
+                "Los registros de autoridad de un catálogo."
+            ],
+            "correcta": 0,
+            "explicacion": "El manual presenta los metadatos (datos sobre datos que describen un recurso) como una forma de indizar los recursos electrónicos. Respuesta oficial: una forma de indizar; se sustituyó el distractor «Las respuestas b) y c) son correctas». Nota: en sentido estricto los metadatos son datos estructurados sobre otros datos; la respuesta se mantiene según el manual. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 17",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La iniciativa Dublin Core:",
+            "opciones": [
+                "Está directamente relacionada con la CDU.",
+                "Es la versión electrónica de la Library of Congress Subject Headings.",
+                "Está directamente relacionada con los metadatos para recursos en línea.",
+                "Es un proyecto de la Universidad de Dublín para digitalizar los repertorios bibliográficos del siglo XIX."
+            ],
+            "correcta": 2,
+            "explicacion": "Dublin Core es un conjunto de elementos de metadatos para describir recursos en línea; su nombre procede de Dublin (Ohio), no de la universidad irlandesa. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 18",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Las siglas ISI corresponden a un importante centro de documentación privado cuya forma desarrollada es:",
+            "opciones": [
+                "Information System for Indexing.",
+                "Institute for Scientific Information.",
+                "Institute for Information Sciences.",
+                "Index of Scientific Information."
+            ],
+            "correcta": 1,
+            "explicacion": "ISI es el Institute for Scientific Information, fundado por Eugene Garfield, productor de los índices de citas. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 19",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La indización por descriptores es una técnica aplicada especialmente en:",
+            "opciones": [
+                "Centros de documentación.",
+                "Bibliotecas universitarias.",
+                "Bibliotecas públicas.",
+                "Bibliotecas escolares."
+            ],
+            "correcta": 0,
+            "explicacion": "La indización por descriptores es propia de los centros de documentación, que analizan en profundidad documentos especializados. Respuesta oficial: centros de documentación; se sustituyó el distractor «Todas las respuestas son correctas». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 20",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Google es:",
+            "opciones": [
+                "Un motor de búsqueda que indiza de forma automática.",
+                "Una base de datos documental con resúmenes documentales.",
+                "Una base de datos con texto completo en forma electrónica.",
+                "Un directorio especializado de Biblioteconomía en Internet."
+            ],
+            "correcta": 0,
+            "explicacion": "Google es un motor de búsqueda que recorre la web con robots e indiza las páginas de forma automática. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 21",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si clasificamos un documento utilizando la CDU, estamos haciendo:",
+            "opciones": [
+                "Una indización.",
+                "Un análisis de contenido.",
+                "Una síntesis documental.",
+                "Una catalogación descriptiva."
+            ],
+            "correcta": 1,
+            "explicacion": "Clasificar con la CDU consiste en representar la materia del documento, por lo que es un análisis de contenido. Respuesta oficial: un análisis de contenido; se sustituyó el distractor «Las respuestas a) y b) son ciertas». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 22",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La elaboración de un resumen se desarrolla en varias etapas: selección del documento, análisis formal, análisis de contenido y:",
+            "opciones": [
+                "Elaboración de la referencia bibliográfica.",
+                "Edición del resumen.",
+                "Síntesis.",
+                "Indización por descriptores."
+            ],
+            "correcta": 2,
+            "explicacion": "Tras analizar el contenido, la última etapa es la síntesis, en la que se redacta el resumen con la información seleccionada. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 23",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La indización por descriptores se aplica especialmente:",
+            "opciones": [
+                "Al libro antiguo.",
+                "A los artículos de publicaciones periódicas.",
+                "A los metadatos.",
+                "A los documentos inéditos."
+            ],
+            "correcta": 1,
+            "explicacion": "La indización por descriptores se aplica sobre todo a artículos de revistas y otros documentos especializados que tratan temas muy concretos. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 24",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Una característica esencial del resumen documental es:",
+            "opciones": [
+                "La relevancia en la colección de la biblioteca.",
+                "La objetividad del autor.",
+                "La relación coste/beneficio.",
+                "El punto de vista del resumidor."
+            ],
+            "correcta": 1,
+            "explicacion": "El resumen documental debe ser objetivo, sin interpretación ni crítica de quien lo elabora. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 25",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El desarrollo de los resúmenes documentales está relacionado con:",
+            "opciones": [
+                "La Archivística.",
+                "La Biblioteconomía.",
+                "La Informática.",
+                "La Documentación."
+            ],
+            "correcta": 3,
+            "explicacion": "Los resúmenes documentales nacieron y se desarrollaron con la Documentación como disciplina, ligada al crecimiento de la información científica. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 26",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "La elaboración de resúmenes es una de las tareas más importantes de:",
+            "opciones": [
+                "Los archivos administrativos.",
+                "Las bibliotecas universitarias.",
+                "Los centros de documentación.",
+                "Los centros de informática y comunicaciones."
+            ],
+            "correcta": 2,
+            "explicacion": "El análisis de contenido, con la indización y el resumen, es una tarea central de los centros de documentación. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 27",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "Si el autor de una página web utilizara palabras en los campos meta para describir el contenido, ¿estaríamos hablando de una indización?",
+            "opciones": [
+                "No, porque no la realiza un documentalista.",
+                "Sí, porque describe el contenido.",
+                "No, porque las palabras no estarían normalizadas.",
+                "No, porque los campos meta no son visibles para el usuario."
+            ],
+            "correcta": 1,
+            "explicacion": "Describir el contenido mediante palabras clave es indizar, aunque lo haga el autor y con lenguaje libre. Respuesta oficial: sí, porque describe el contenido; se sustituyó el distractor «Ninguna respuesta es correcta». (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 28",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál de las siguientes afirmaciones es correcta?",
+            "opciones": [
+                "Un motor de búsqueda en Internet realiza una indización automática.",
+                "Un motor de búsqueda en Internet realiza una indización semiautomática.",
+                "Un motor de búsqueda en Internet realiza una indización asistida por ordenador.",
+                "Un motor de búsqueda en Internet realiza una indización humana."
+            ],
+            "correcta": 0,
+            "explicacion": "Los motores de búsqueda indizan mediante programas (robots) sin intervención humana, es decir, de forma automática. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 29",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál de las siguientes afirmaciones es incorrecta?",
+            "opciones": [
+                "Un resumen documental solo lo puede realizar un documentalista.",
+                "Un científico puede realizar un resumen documental.",
+                "Un resumen documental tiene que ser objetivo.",
+                "Algunas bases de datos documentales no ofrecen resúmenes documentales."
+            ],
+            "correcta": 0,
+            "explicacion": "Es falso que solo un documentalista pueda resumir: también los autores o especialistas elaboran resúmenes documentales. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 30",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "El término que utilizaban los romanos para designar a las cartelas colgadas en los rollos de papiro era:",
+            "opciones": [
+                "Contentus.",
+                "Compendium.",
+                "Index.",
+                "Album."
+            ],
+            "correcta": 2,
+            "explicacion": "Los romanos llamaban «index» a la etiqueta colgada del rollo que identificaba su contenido, origen del término índice. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 31",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál de los siguientes es un portal colaborativo de revistas en acceso abierto de América Latina, el Caribe, España y Portugal?",
+            "opciones": [
+                "Inist.",
+                "Dialnet.",
+                "Elsevier.",
+                "Redalyc."
+            ],
+            "correcta": 3,
+            "explicacion": "Redalyc (Red de Revistas Científicas de América Latina y el Caribe, España y Portugal) es un portal colaborativo de revistas en acceso abierto. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 32",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "En la elaboración de un resumen documental hay que evitar una de las siguientes características; indica cuál:",
+            "opciones": [
+                "Entropía.",
+                "Redundancia.",
+                "Pertinencia.",
+                "Coherencia."
+            ],
+            "correcta": 1,
+            "explicacion": "El resumen debe ser breve y preciso, por lo que hay que evitar la redundancia o repetición de información. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 33",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Qué lingüista se considera el descubridor de la «ley de mínimo esfuerzo» y que posteriormente sentó las bases de la indización automática?",
+            "opciones": [
+                "Lancaster.",
+                "Salton.",
+                "Zipf.",
+                "Gil Leiva."
+            ],
+            "correcta": 2,
+            "explicacion": "George K. Zipf formuló la ley del mínimo esfuerzo sobre la frecuencia de las palabras, base de la indización automática. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 34",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
+        },
+        {
+            "pregunta": "¿Cuál es el sistema de indización presentado por Isidoro Gil Leiva?",
+            "opciones": [
+                "ÍnDICEs.",
+                "ISKO.",
+                "WOS.",
+                "SISA."
+            ],
+            "correcta": 3,
+            "explicacion": "Isidoro Gil Leiva presentó SISA, un sistema de indización semiautomática. (Respuesta oficial del test del manual.)",
+            "referencia": "Test MAD nº 26, pregunta 35",
+            "bloque": "Tema 26 (MAD). Análisis documental. Indización y resumen",
+            "tema": "Tema 26 · Test del manual (con soluciones)"
         }
     ],
     "fichas": [
